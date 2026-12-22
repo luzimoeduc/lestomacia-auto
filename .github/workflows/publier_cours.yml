@@ -1,0 +1,102 @@
+name: Publier les cours
+
+on:
+  workflow_dispatch:
+    inputs:
+      publier:
+        description: "Publier sur Cloudflare (decocher = test sans publier)"
+        type: boolean
+        default: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      LOCALAPPDATA: /home/runner/local
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Installer LibreOffice, polices et rclone
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libreoffice-writer libreoffice-impress fonts-liberation fonts-crosextra-carlito fonts-crosextra-caladea rclone
+          rclone version
+
+      - name: Configurer rclone (lecture seule)
+        env:
+          RCLONE_CONFIG_TEXT: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_TEXT" > ~/.config/rclone/rclone.conf
+          rclone lsd od:cours
+
+      - name: Telecharger le code du site depuis OneDrive
+        run: |
+          rclone copy "od:Bureau/I.A/lestomacIA" "$HOME/projet" \
+            --exclude "cache_pdf/**" --exclude "sauvegarde*/**" --exclude "avant_correctifs*/**" \
+            --exclude "__pycache__/**" --exclude ".wrangler/**" --exclude "site_statique/**" \
+            --exclude "config.json" --exclude "token.json" --exclude "client_secret.json" \
+            --transfers 16 --stats 30s --stats-one-line
+          df -h /home/runner | tail -1
+
+      - name: Telecharger les cours de l'annee
+        run: |
+          for d in "3e/3e 2026-2027" "4e/4e 2026-2027" "6e/6e 2026-2027"; do
+            rclone copy "od:cours/$d" "$HOME/cours/$d" --transfers 16 --stats 30s --stats-one-line
+          done
+          du -sh "$HOME/cours" "$HOME/projet"
+
+      - name: Ecrire la configuration du robot
+        run: |
+          python3 - <<'PY'
+          import json, os
+          h = os.path.expanduser('~')
+          cfg = {
+              'onedrive_base': h + '/cours',
+              'site_dir': 'site',
+              'dossiers_classes': {
+                  '3A': '3e/3e 2026-2027', '3B': '3e/3e 2026-2027',
+                  '4B': '4e/4e 2026-2027', '4C': '4e/4e 2026-2027',
+                  '6C': '6e/6e 2026-2027',
+              },
+          }
+          json.dump(cfg, open(h + '/projet/config.json', 'w'), ensure_ascii=False, indent=2)
+          PY
+
+      - name: Restaurer le cache des apercus PDF
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/local/lestomacia_cache_apercus
+          key: apercus-${{ github.run_id }}
+          restore-keys: apercus-
+
+      - name: Installer les modules Python
+        working-directory: /home/runner/projet
+        run: |
+          grep -v -i pyqt6 requirements.txt > req_cloud.txt
+          pip install -r req_cloud.txt
+
+      - name: Exporter le site
+        working-directory: /home/runner/projet
+        run: python lancer_export.py
+
+      - name: Publier sur Cloudflare Pages
+        if: ${{ inputs.publier }}
+        working-directory: /home/runner/projet
+        run: python envoyer_site.py
+
+      - name: Resume du test (sans publication)
+        if: ${{ !inputs.publier }}
+        run: |
+          echo "Test termine : le site a ete exporte mais PAS publie."
+          du -sh /home/runner/local/lestomacia_site_statique || true
+          find /home/runner/local/lestomacia_site_statique -type f | wc -l
