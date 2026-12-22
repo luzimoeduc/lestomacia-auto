@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T15:15:36+00:00",
+ "maj": "2026-12-22T13:58:54+01:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -715,42 +715,6 @@
      "duree": "12 min",
      "url": "https://www.radiofrance.fr/francemusique/podcasts/histoires-de-musique/la-lettre-au-pere-de-kafka-3743170",
      "audio": "https://media.radiofrance-podcast.net/podcast09/19751-09.06.2024-ITEMA_23767551-2024M32809E0019-25.m4a"
-    },
-    {
-     "titre": "La chasse aux sorcières",
-     "serie": "",
-     "date": "2024-06-02T04:49:00.000Z",
-     "resume": "",
-     "duree": "11 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/histoires-de-musique/la-chasse-aux-sorcieres-2165520",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/19751-02.06.2024-ITEMA_23760375-2024M32809E0018-25.m4a"
-    },
-    {
-     "titre": "Peter Pan, l’enfant qui ne voulait pas grandir",
-     "serie": "",
-     "date": "2024-05-19T04:49:00.000Z",
-     "resume": "\" Tous les enfants, hormis un seul, grandissent. Ils savent très tôt qu’ils doivent grandir \". \nRetour sur l'un des enfants les plus célèbres de la littérature anglaise et sur son auteur James Matthieu Barrie.",
-     "duree": "11 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/histoires-de-musique/peter-pan-l-enfant-qui-ne-voulait-pas-grandir-6446480",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/19751-19.05.2024-ITEMA_23746080-2024M32809E0017-25.m4a"
-    },
-    {
-     "titre": "Qu’a dit Ninon ?",
-     "serie": "",
-     "date": "2024-05-12T04:49:00.000Z",
-     "resume": "Belle, intelligente et libertine, Ninon de Lenclos est une femme totalement libre dans un XVII ème siècle épris de rigueur et d’ordre. Louis XIV ne peut se rendre chez Ninon, mais il s’interroge sur les opinions de la courtisane : « Qu’à dit Ninon ? » a-t-il usage de demander.",
-     "duree": "10 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/histoires-de-musique/qu-a-dit-ninon-8858510",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/19751-12.05.2024-ITEMA_23738692-2024M32809E0016-25.m4a"
-    },
-    {
-     "titre": "1922, ou la lecture de Stendhal en Chine…",
-     "serie": "",
-     "date": "2024-04-28T04:49:00.000Z",
-     "resume": "Stendhal : « Je vois dans nos livres autant de billets de loterie. Ils n’ont réellement pas plus de valeur. La postérité, en oubliant les uns, et réimprimant les autres, déclarera les billets gagnants. »",
-     "duree": "12 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/histoires-de-musique/1922-ou-la-lecture-de-stendhal-en-chine-1736363",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/19751-28.04.2024-ITEMA_23724477-2024M32809E0015-21.mp3"
     }
    ]
   },
@@ -768,76 +732,12 @@
    "description": "La désinformation n'est pas un phénomène nouveau. Patrice Gélinet et ses invités analysent les grandes affaires d'\"infox\" qui ont marqué l'Histoire. Un podcast Fondation Descartes en partenariat avec franceinfo.",
    "episodes": [
     {
-     "titre": "24 Août 1572, les mystères d'un crime d'état, le massacre de la Saint Barthélémy",
-     "serie": "",
-     "date": "2025-06-23T10:04:11.000Z",
-     "resume": "L'historien Jérémie Foa, auteur du livre \"Tous ceux qui tombent\", revient sur le massacre de la Saint-Barthélemy en 1572. De l'espoir d'un mariage royal au carnage généralisé, l'épisode explore les conflits religieux, les complots et l'énigme d'un crime d'État ayant fait 10 000 morts.",
-     "duree": "25 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/episode-8-24-aout-1572-les-mysteres-d-un-crime-d-etat-le-massacre-de-la-saint-barthelemy-4636568",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/23068-23.06.2025-ITEMA_24177619-2025I47616E0008-NET_MFO_9B4618BA-0E68-40E5-AE89-5587553FE45F-25.m4a"
-    },
-    {
-     "titre": "1994, RTLM, la radio des Mille Collines : l'instrument du génocide au Rwanda",
-     "serie": "",
-     "date": "2025-06-23T10:03:42.000Z",
-     "resume": "L'historien Florent Piton révèle comment RTLM, la radio des Mille Collines, fut l'instrument du génocide rwandais de 1994. Elle a incité à la haine des Tutsi et fourni les noms des victimes aux tueurs, jouant un rôle clé dans le massacre de plus de 800 000 personnes.",
-     "duree": "26 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/episode-7-1994-rtlm-la-radio-des-mille-collines-l-instrument-du-genocide-au-rwanda-4466118",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/23068-23.06.2025-ITEMA_24177619-2025I47616E0007-NET_MFO_EE098CA4-3B8B-4E6A-9408-35B79E380255-25.m4a"
-    },
-    {
-     "titre": "Berlin, 27 février 1933 : l'incendie du Reichstag, la fin de la démocratie en Allemagne",
-     "serie": "",
-     "date": "2025-06-23T10:02:54.000Z",
-     "resume": "L'historien Fabrice d'Almeida revient sur l'incendie du Reichstag, en 1933. Adolf Hitler l'exploite pour accuser les communistes et instaurer sa dictature. Le procès révèle deux \"infox\" majeures : complot communiste ou machination nazie, avec un seul coupable isolé, Marinus van der Lubbe.",
-     "duree": "25 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/episode-6-berlin-27-fevrier-1933-l-incendie-du-reichstag-la-fin-de-la-democratie-en-allemagne-2055409",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/23068-23.06.2025-ITEMA_24177619-2025I47616E0006-NET_MFO_DC2D35D8-973D-40C0-A67D-EC125862CBDB-25.m4a"
-    },
-    {
-     "titre": "1920-1994 : Histoire d'une imposture, la fausse Anastasia",
-     "serie": "",
-     "date": "2025-06-23T10:02:17.000Z",
-     "resume": "Jean-Christophe Buisson, directeur adjoint du Figaro Magazine, explore la \"grande infox\" d'Anna Anderson. Cette ouvrière polonaise a incarné l'imposture pendant 60 ans, surfant sur un mensonge d'État soviétique, avant que l'ADN ne révèle toute la vérité sur la fille du Tsar Nicolas II.",
-     "duree": "25 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/episode-5-1920-1994-histoire-d-une-imposture-la-fausse-anastasia-3315167",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/23068-23.06.2025-ITEMA_24177619-2025I47616E0005-NET_MFO_778FD541-3E74-4860-ADEC-A372D75AA430-25.m4a"
-    },
-    {
-     "titre": "1972-1974 : l'affaire du Watergate, les mensonges de Richard Nixon",
-     "serie": "",
-     "date": "2025-06-23T10:00:54.000Z",
-     "resume": "Aux côtés de Maud Quessard, directrice de recherche à l'IRSEM, l'épisode décrypte comment les mensonges du président ont mené au plus grand scandale politique américain. Du cambriolage initial à sa démission, découvrez l'escalade d'une affaire qui a secoué la Maison Blanche.",
-     "duree": "26 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/episode-4-1972-1974-l-affaire-du-watergate-les-mensonges-de-richard-nixon-5976087",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/23068-23.06.2025-ITEMA_24177619-2025I47616E0004-NET_MFO_616E129F-4EF6-4081-91E6-ED568CB1B0CF-25.m4a"
-    },
-    {
-     "titre": "Histoire d'une manipulation, l'industrie du tabac",
-     "serie": "",
-     "date": "2025-06-23T09:59:38.000Z",
-     "resume": "Marc Lomazzi, journaliste et auteur de \"Comment la mafia du tabac nous manipule\" (Flammarion), raconte comment l'industrie a dissimulé les dangers et combattu les lois antitabac pour maintenir la consommation malgré les révélations scientifiques.",
-     "duree": "26 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/episode-3-histoire-d-une-manipulation-l-industrie-du-tabac-2446817",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/23068-23.06.2025-ITEMA_24177619-2025I47616E0003-NET_MFO_D311C84C-D477-40A7-9267-AA09BF03E101-25.m4a"
-    },
-    {
-     "titre": "La Bible contre Darwin, 1925 : le procès du singe",
-     "serie": "",
-     "date": "2025-06-23T09:58:18.000Z",
-     "resume": "Jean-Baptiste de Panafieu, biologiste, décrypte le Procès du singe, un conflit emblématique entre la théorie de Darwin et la lecture littérale de la Bible. Il explique les raisons du scandale et la persistance du créationnisme aux États-Unis, soulignant l'importance de distinguer science et foi.",
-     "duree": "26 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/episode-2-la-bible-contre-darwin-1925-le-proces-du-singe-2353900",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/23068-23.06.2025-ITEMA_24177619-2025I47616E0002-NET_MFO_B3A7DD1A-FB32-41A8-8923-8F4985134CE6-25.m4a"
-    },
-    {
-     "titre": "Une rumeur qui a la vie dure : le nuage de Tchernobyl s'est arrêté à la frontière",
-     "serie": "",
-     "date": "2025-06-23T09:56:15.000Z",
-     "resume": "L'épisode s'attaque à une rumeur tenace qui entoure la catastrophe de Tchernobyl en France : celle d'un nuage radioactif qui se serait \"arrêté à la frontière\". Pour démêler le vrai du faux, Patrice Gélinet reçoit François-Marie Bréon, physicien, climatologue et porte-parole de l'Afis.",
-     "duree": "25 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/episode-1-une-rumeur-qui-a-la-vie-dure-le-nuage-de-tchernobyl-s-est-arrete-a-la-frontiere-3247949",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/23068-23.06.2025-ITEMA_24177619-2025I47616E0001-NET_MFO_D72EB192-A98C-4DF6-87A3-89CCAD6E0027-25.m4a"
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire",
+     "audio": ""
     }
    ]
   },
@@ -865,8 +765,8 @@
    ]
   },
   {
-   "id": "auto-serie-les-odyssees-a-l-ecole-des-sorciers",
-   "titre": "Les Odyssées à l'école des sorciers : un podcast à écouter en ligne",
+   "id": "auto-serie-les-odyssees-enquetes-au-pays-de-l-etrange",
+   "titre": "Les odyssees enquetes au pays de l'etrange",
    "chaine": "France Inter",
    "age": "",
    "matiere": "Histoire",
@@ -874,45 +774,22 @@
     "6e",
     "5e"
    ],
-   "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-a-l-ecole-des-sorciers",
-   "description": "Les Odyssées de Laure Grandbesançon se parent de magie ! Sorcières, enchanteurs, fées et magiciens vous entraînent dans sept aventures où légendes, histoire et merveilleux se rencontrent. Une sélection ensorcelante.",
+   "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-enquetes-au-pays-de-l-etrange",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
      "date": "",
      "resume": "",
      "duree": "",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-a-l-ecole-des-sorciers",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-serie-le-livre-d-histoires",
-   "titre": "Le livre d'histoires : un podcast à écouter en ligne",
-   "chaine": "France Musique",
-   "age": "",
-   "matiere": "Histoire",
-   "niveaux": [
-    "4e",
-    "3e"
-   ],
-   "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-livre-d-histoires",
-   "description": "Pour les endormir le soir, Papa, Oncle Steve et Sacha le Chat racontent plein d'histoires musicales à Tintinnabule et Timothée. De quoi faire de beaux rêves en musique !",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-livre-d-histoires",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-enquetes-au-pays-de-l-etrange",
      "audio": ""
     }
    ]
   },
   {
    "id": "auto-serie-tina-et-le-serpent-a-plumes",
-   "titre": "Tina et le serpent à plumes : un podcast à écouter en ligne",
+   "titre": "Tina et le serpent a plumes",
    "chaine": "France Inter",
    "age": "",
    "matiere": "Histoire",
@@ -921,7 +798,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-tina-et-le-serpent-a-plumes",
-   "description": "En vacances au Mexique, Tina et Mouss assistent impuissant au vol d'un trésor aztèque par l’insaisissable Harding.",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -935,7 +812,7 @@
   },
   {
    "id": "auto-serie-tina-et-le-tresor-de-nefertiti",
-   "titre": "Tina et le trésor de Néfertiti : un podcast à écouter en ligne",
+   "titre": "Tina et le tresor de nefertiti",
    "chaine": "France Inter",
    "age": "",
    "matiere": "Histoire",
@@ -944,7 +821,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-tina-et-le-tresor-de-nefertiti",
-   "description": "Tina a 10 ans, elle retrouve son père en Égypte pour les vacances. Ce dernier est un archéologue de renom qui voyage beaucoup et qui vient de découvrir le très convoité tombeau de Néfertiti. En l’ouvrant, il a réveillé l’esprit de sa momie.",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -952,6 +829,52 @@
      "resume": "",
      "duree": "",
      "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-tina-et-le-tresor-de-nefertiti",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-les-histoires-du-pince-oreille",
+   "titre": "Les histoires du pince oreille",
+   "chaine": "France Culture",
+   "age": "",
+   "matiere": "Histoire",
+   "niveaux": [
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/franceculture/podcasts/les-histoires-du-pince-oreille",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/les-histoires-du-pince-oreille",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-serie-les-odyssees-symphonique-la-vie-de-mozart",
+   "titre": "Les odyssees symphonique la vie de mozart",
+   "chaine": "France Inter",
+   "age": "",
+   "matiere": "Histoire",
+   "niveaux": [
+    "6e",
+    "5e"
+   ],
+   "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-symphonique-la-vie-de-mozart",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-symphonique-la-vie-de-mozart",
      "audio": ""
     }
    ]
@@ -998,98 +921,6 @@
      "resume": "",
      "duree": "",
      "url": "https://www.radiofrance.fr/franceculture/podcasts/serie-l-histoire-de-la-petite-sirene",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-les-histoires-du-pince-oreille",
-   "titre": "Les histoires du pince oreille",
-   "chaine": "France Culture",
-   "age": "",
-   "matiere": "Histoire",
-   "niveaux": [
-    "4e",
-    "3e"
-   ],
-   "page": "https://www.radiofrance.fr/franceculture/podcasts/les-histoires-du-pince-oreille",
-   "description": "Podcast Radio France ajouté automatiquement.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/les-histoires-du-pince-oreille",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-serie-les-odyssees-enquetes-au-pays-de-l-etrange",
-   "titre": "Les odyssees enquetes au pays de l'etrange",
-   "chaine": "France Inter",
-   "age": "",
-   "matiere": "Histoire",
-   "niveaux": [
-    "6e",
-    "5e"
-   ],
-   "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-enquetes-au-pays-de-l-etrange",
-   "description": "Podcast Radio France ajouté automatiquement.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-enquetes-au-pays-de-l-etrange",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-serie-odyssees-foot",
-   "titre": "Odyssees foot",
-   "chaine": "France Inter",
-   "age": "",
-   "matiere": "Histoire",
-   "niveaux": [
-    "6e",
-    "5e"
-   ],
-   "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-odyssees-foot",
-   "description": "Podcast Radio France ajouté automatiquement.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-odyssees-foot",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-serie-les-odyssees-symphonique-la-vie-de-mozart",
-   "titre": "Les odyssees symphonique la vie de mozart",
-   "chaine": "France Inter",
-   "age": "",
-   "matiere": "Histoire",
-   "niveaux": [
-    "6e",
-    "5e"
-   ],
-   "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-symphonique-la-vie-de-mozart",
-   "description": "Podcast Radio France ajouté automatiquement.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-les-odyssees-symphonique-la-vie-de-mozart",
      "audio": ""
     }
    ]
@@ -1297,6 +1128,75 @@
      "resume": "",
      "duree": "",
      "url": "https://www.radiofrance.fr/franceinter/podcasts/president-c-est-comment",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-serie-le-journal-intime-de-josephine-baker",
+   "titre": "Le journal intime de josephine baker",
+   "chaine": "France Musique",
+   "age": "",
+   "matiere": "Histoire",
+   "niveaux": [
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-journal-intime-de-josephine-baker",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-journal-intime-de-josephine-baker",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-serie-le-journal-intime-d-edith-piaf",
+   "titre": "Le journal intime d'edith piaf",
+   "chaine": "France Musique",
+   "age": "",
+   "matiere": "Histoire",
+   "niveaux": [
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-journal-intime-d-edith-piaf",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-journal-intime-d-edith-piaf",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-serie-le-journal-intime-de-nina-simone",
+   "titre": "Le journal intime de nina simone",
+   "chaine": "France Musique",
+   "age": "",
+   "matiere": "Histoire",
+   "niveaux": [
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-journal-intime-de-nina-simone",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-journal-intime-de-nina-simone",
      "audio": ""
     }
    ]
@@ -1685,6 +1585,29 @@
    ]
   },
   {
+   "id": "histoires-merveilleuses",
+   "titre": "Des histoires merveilleuses",
+   "chaine": "France Culture",
+   "age": "dès 12 ans",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e",
+    "5e"
+   ],
+   "page": "https://www.radiofrance.fr/franceculture/podcasts/selection-des-histoires-merveilleuses",
+   "description": "Des classiques de la littérature à écouter en famille.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/selection-des-histoires-merveilleuses",
+     "audio": ""
+    }
+   ]
+  },
+  {
    "id": "instant-poesie",
    "titre": "L'Instant poésie",
    "chaine": "France Culture",
@@ -2024,187 +1947,8 @@
    ]
   },
   {
-   "id": "auto-les-contes-de-la-maison-ronde",
-   "titre": "Les Contes de la Maison Ronde : histoires pour enfants gratuites",
-   "chaine": "France Musique",
-   "age": "",
-   "matiere": "Français et littérature",
-   "niveaux": [
-    "6e",
-    "5e"
-   ],
-   "page": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde",
-   "description": "France Musique vous invite à écouter gratuitement les plus belles histoires et contes pour enfants mis en musique par les fabuleux orchestres de Radio France.",
-   "episodes": [
-    {
-     "titre": "La Jeune Fille et le Magicien",
-     "serie": "Contes et merveilles de Brocéliande",
-     "date": "2026-06-16T08:05:00.000Z",
-     "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 1/6 : La Jeune Fille et le Magicien. Une série inédite proposée par France Musique. Écoutez La Jeune Fille et le Magicien, et découvrez nos podcasts en ligne.",
-     "duree": "7 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-1-la-jeune-fille-et-le-magicien-1157086",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0008-ITE_00159947_RSCE-25-de342c6a444f1150d66b955698740e22.m4a"
-    },
-    {
-     "titre": "La Fontaine aux fiancés",
-     "serie": "Contes et merveilles de Brocéliande",
-     "date": "2026-06-16T08:04:00.000Z",
-     "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 2/6 : La Fontaine aux fiancés. Une série inédite proposée par France Musique. Écoutez La Fontaine aux fiancés, et découvrez nos podcasts en ligne.",
-     "duree": "7 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-2-la-fontaine-aux-fiances-8072111",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0009-ITE_00159948_RSCE-25-fed0842042849d88fb88afa022067f9b.m4a"
-    },
-    {
-     "titre": "Le Val sans retour",
-     "serie": "Contes et merveilles de Brocéliande",
-     "date": "2026-06-16T08:03:00.000Z",
-     "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 3/6 : Le Val sans retour. Une série inédite proposée par France Musique. Écoutez Le Val sans retour, et découvrez nos podcasts en ligne.",
-     "duree": "7 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-3-le-val-sans-retour-7402712",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0010-ITE_00159949_RSCE-25-68e9281551aeb36500c75feba0db9e04.m4a"
-    },
-    {
-     "titre": "Le Festin magique",
-     "serie": "Contes et merveilles de Brocéliande",
-     "date": "2026-06-16T08:02:00.000Z",
-     "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 4/6 : Le Festin magique. Une série inédite proposée par France Musique. Écoutez Le Festin magique, et découvrez nos podcasts en ligne.",
-     "duree": "8 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0011-ITE_00159950_RSCE-25-a909fa41fdd6bd706dced1dcb83feaf0.m4a"
-    },
-    {
-     "titre": "La naissance de Rama",
-     "serie": "Les aventures du Prince Rama",
-     "date": "2026-01-28T15:06:00.000Z",
-     "resume": "AUDIO Les aventures du Prince Rama, épisode 1 : La naissance de Rama. Une série inédite proposée par France Musique. Écoutez La naissance de Rama, et découvrez nos podcasts en ligne.",
-     "duree": "8 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-1-la-naissance-de-rama-4713842",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0001-ITE_00156640_RSCE-25-9aa7a0f859464ceb8568559b4e17f9bd.m4a"
-    },
-    {
-     "titre": "Sita, fille de la terre",
-     "serie": "Les aventures du Prince Rama",
-     "date": "2026-01-28T15:05:00.000Z",
-     "resume": "AUDIO Les aventures du Prince Rama, épisode 2 : Sita, fille de la terre. Une série inédite proposée par France Musique. Écoutez Sita, fille de la terre, et découvrez nos podcasts en ligne.",
-     "duree": "8 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-2-sita-fille-de-la-terre-2611784",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0002-ITE_00156641_RSCE-25-ca1b2361fefacbfb074ff4d7c41491b3.m4a"
-    },
-    {
-     "titre": "L'exil",
-     "serie": "Les aventures du Prince Rama",
-     "date": "2026-01-28T15:04:00.000Z",
-     "resume": "AUDIO Les aventures du Prince Rama, épisode 3 : L'exil. Une série inédite proposée par France Musique. Écoutez L'exil, et découvrez nos podcasts en ligne.",
-     "duree": "6 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-3-l-exil-2518856",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0003-ITE_00156642_RSCE-25-af4fe79914122e7601de56030614498e.m4a"
-    },
-    {
-     "titre": "La forêt de Dandaka",
-     "serie": "Les aventures du Prince Rama",
-     "date": "2026-01-28T15:03:00.000Z",
-     "resume": "AUDIO Les aventures du Prince Rama, épisode 4 : La forêt de Dandaka. Une série inédite proposée par France Musique. Écoutez La forêt de Dandaka, et découvrez nos podcasts en ligne.",
-     "duree": "5 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-4-la-foret-de-dandaka-7108730",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0004-ITE_00156643_RSCE-25-4a75f2185be71b046d91d6ba3ecdd230.m4a"
-    }
-   ]
-  },
-  {
-   "id": "auto-serie-concert-fiction-cendrillon-de-guillaume-poix-d-apres-l",
-   "titre": "Concert-fiction : \"Cendrillon\" de Guillaume Poix, d’après le conte de Charles Perrault : un podcast à écouter en ligne",
-   "chaine": "France Culture",
-   "age": "",
-   "matiere": "Français et littérature",
-   "niveaux": [
-    "6e",
-    "5e"
-   ],
-   "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-concert-fiction-cendrillon-de-guillaume-poix-d-apres-le-conte-de-charles-perrault",
-   "description": "Avec Cendrillon, le merveilleux reprend ses droits dans un concert fiction qui nous transporte d’une mansarde à un palais, d’une marâtre à un prince, d’une citrouille à un carrosse. Et après les douze coups de minuit, il reste une pantoufle de verre, preuve que la magie a bel et bien existé !",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/serie-concert-fiction-cendrillon-de-guillaume-poix-d-apres-le-conte-de-charles-perrault",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-serie-contes-de-noel-de-charles-dickens",
-   "titre": "\"Conte de Noël\" de Charles Dickens : un podcast à écouter en ligne",
-   "chaine": "France Culture",
-   "age": "",
-   "matiere": "Français et littérature",
-   "niveaux": [
-    "6e",
-    "5e"
-   ],
-   "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-contes-de-noel-de-charles-dickens",
-   "description": "Scrooge, un vieil homme acariâtre, reçoit le 24 décembre au soir la visite du fantôme de son défunt associé. Celui-ci lui fait vivre trois moments de sa vie passée, présente et future pour lui faire prendre conscience que se consacrer aux autres est source de bonheur.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/serie-contes-de-noel-de-charles-dickens",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-serie-les-contes-en-musique",
-   "titre": "Les contes en musique : un podcast à écouter en ligne",
-   "chaine": "France Musique",
-   "age": "",
-   "matiere": "Français et littérature",
-   "niveaux": [
-    "6e",
-    "5e"
-   ],
-   "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-les-contes-en-musique",
-   "description": "Tataouine est incroyable c'est le magicien des sons : avec lui, les musiques voyagent, se cassent, se réparent, et on peut même les recoudre !",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-les-contes-en-musique",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-serie-le-gros-rhume-de-tintinnabule",
-   "titre": "Le gros rhume de Tintinnabule : un podcast à écouter en ligne",
-   "chaine": "France Musique",
-   "age": "",
-   "matiere": "Français et littérature",
-   "niveaux": [
-    "6e",
-    "5e"
-   ],
-   "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-gros-rhume-de-tintinnabule",
-   "description": "C'est l'hiver, Tintinnabule a pris froid. Elle a un gros rhume, mal à la tête et des frissons. Elle se niche dans son lit, bien au chaud, et fait des rêves en musiques.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-gros-rhume-de-tintinnabule",
-     "audio": ""
-    }
-   ]
-  },
-  {
    "id": "auto-serie-le-tresor-de-rackham-le-rouge-les-aventures-de-tintin",
-   "titre": "Le Trésor de Rackham le Rouge : les Aventures de Tintin : un podcast à écouter en ligne",
+   "titre": "Le tresor de rackham le rouge les aventures de tintin",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2213,7 +1957,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-le-tresor-de-rackham-le-rouge-les-aventures-de-tintin",
-   "description": "Deuxième volet du diptyque commencé avec \"Le Secret de la Licorne\", \"Le Trésor de Rackham le Rouge\" suit le périple de Tintin, Milou et du capitaine Haddock dans l’Océan Atlantique, en quête du trésor que l’aïeul de ce dernier aurait laissé après le naufrage de son bateau La Licorne.",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2227,7 +1971,7 @@
   },
   {
    "id": "auto-serie-le-secret-de-la-licorne-les-aventures-de-tintin",
-   "titre": "Écouter Le Secret de La Licorne – Podcast Les Aventures de Tintin",
+   "titre": "Le secret de la licorne les aventures de tintin",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2236,7 +1980,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-le-secret-de-la-licorne-les-aventures-de-tintin",
-   "description": "PODCAST. Les Aventures de Tintin : Le Secret de La Licorne. Écoutez gratuitement sur France Culture une série audio qui plaira à toute la famille",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2250,7 +1994,7 @@
   },
   {
    "id": "auto-serie-les-aventures-de-tintin-les-cigares-du-pharaon",
-   "titre": "Écouter Les Cigares du pharaon – Podcast Les Aventures de Tintin",
+   "titre": "Les aventures de tintin les cigares du pharaon",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2259,7 +2003,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-les-aventures-de-tintin-les-cigares-du-pharaon",
-   "description": "PODCAST. Les Aventures de Tintin : Les Cigares du pharaon. Écoutez gratuitement sur France Culture des séries audio qui plaisent à toute la famille.",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2273,7 +2017,7 @@
   },
   {
    "id": "auto-serie-les-aventures-de-tintin-le-lotus-bleu",
-   "titre": "Écouter Le Lotus bleu – Podcast Les Aventures de Tintin",
+   "titre": "Les aventures de tintin le lotus bleu",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2282,7 +2026,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-les-aventures-de-tintin-le-lotus-bleu",
-   "description": "PODCAST. Les Aventures de Tintin : Le Lotus bleu. Écoutez gratuitement sur France Culture des séries audio qui plaisent aux petits comme aux grands !",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2296,7 +2040,7 @@
   },
   {
    "id": "auto-serie-les-aventures-de-tintin-les-bijoux-de-la-castafiore",
-   "titre": "Écouter Les Bijoux de la Castafiore – Podcast Les Aventures de Tintin",
+   "titre": "Les aventures de tintin les bijoux de la castafiore",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2305,7 +2049,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-les-aventures-de-tintin-les-bijoux-de-la-castafiore",
-   "description": "PODCAST. Les Aventures de Tintin : Les Bijoux de la Castafiore. Écoutez gratuitement sur France Culture une série audio qui plaira à toute la famille !",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2319,7 +2063,7 @@
   },
   {
    "id": "auto-serie-les-aventures-de-tintin-les-7-boules-de-cristal",
-   "titre": "Écouter Les 7 Boules de cristal – Podcast Les Aventures de Tintin",
+   "titre": "Les aventures de tintin les 7 boules de cristal",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2328,7 +2072,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-les-aventures-de-tintin-les-7-boules-de-cristal",
-   "description": "PODCAST. Les Aventures de Tintin : Les 7 Boules de cristal. Écoutez gratuitement sur France Culture une série audio qui plaira à toute la famille !",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2342,7 +2086,7 @@
   },
   {
    "id": "auto-serie-les-aventures-de-tintin-le-temple-du-soleil",
-   "titre": "Écouter Le Temple du Soleil – Podcast Les Aventures de Tintin",
+   "titre": "Les aventures de tintin le temple du soleil",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2351,7 +2095,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-les-aventures-de-tintin-le-temple-du-soleil",
-   "description": "PODCAST. Les Aventures de Tintin : Le Temple du Soleil. Écoutez gratuitement sur France Culture une série audio qui plaira à toute la famille !",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2365,7 +2109,7 @@
   },
   {
    "id": "auto-serie-tintin-au-tibet-les-aventures-de-tintin",
-   "titre": "Tintin au Tibet : les Aventures de Tintin : un podcast à écouter en ligne",
+   "titre": "Tintin au tibet les aventures de tintin",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2374,7 +2118,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-tintin-au-tibet-les-aventures-de-tintin",
-   "description": "Un avion de ligne s'est écrasé dans l'Himalaya et Tchang, l'ami que Tintin a connu en Chine, est au nombre des disparus. Accompagné par le capitaine Haddock, il s'embarque aussitôt pour le Népal.",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2388,7 +2132,7 @@
   },
   {
    "id": "auto-serie-contes-et-merveilles-de-broceliande",
-   "titre": "Contes et merveilles de Brocéliande : un podcast à écouter en ligne",
+   "titre": "Contes et merveilles de broceliande",
    "chaine": "France Musique",
    "age": "",
    "matiere": "Français et littérature",
@@ -2397,7 +2141,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-contes-et-merveilles-de-broceliande",
-   "description": "Plongez au cœur des légendes de Brocéliande pour suivre les aventures de Merlin l'enchanteur et de Viviane, devenue fée.",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2411,7 +2155,7 @@
   },
   {
    "id": "auto-serie-le-petit-poucet",
-   "titre": "Le Petit Poucet : un podcast à écouter en ligne",
+   "titre": "Le petit poucet",
    "chaine": "France Musique",
    "age": "",
    "matiere": "Français et littérature",
@@ -2420,7 +2164,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-petit-poucet",
-   "description": "(Re) découvrez l'histoire du Petit Poucet, ce petit bonhomme très malin qui déjoua l'horrible sort que leur réservait leur parent en les abandonnant lui et ses frères dans la sombre forêt. Mais leur route sera semée d'embûches en rencontrant un ogre affamé et sa famille. Que vont-ils faire ?",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2481,6 +2225,29 @@
    ]
   },
   {
+   "id": "auto-serie-contes-et-legendes",
+   "titre": "Contes et legendes",
+   "chaine": "France Inter",
+   "age": "",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e",
+    "5e"
+   ],
+   "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-contes-et-legendes",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-contes-et-legendes",
+     "audio": ""
+    }
+   ]
+  },
+  {
    "id": "auto-serie-belle-belle-ou-le-chevalier-fortune-un-conte-de-madame",
    "titre": "Belle belle ou le chevalier fortune un conte de madame d'aulnoy",
    "chaine": "France Culture",
@@ -2499,6 +2266,29 @@
      "resume": "",
      "duree": "",
      "url": "https://www.radiofrance.fr/franceculture/podcasts/serie-belle-belle-ou-le-chevalier-fortune-un-conte-de-madame-d-aulnoy",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-serie-les-contes-musicaux",
+   "titre": "Les contes musicaux",
+   "chaine": "France Musique",
+   "age": "",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e",
+    "5e"
+   ],
+   "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-les-contes-musicaux",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-les-contes-musicaux",
      "audio": ""
     }
    ]
@@ -2640,6 +2430,75 @@
      "duree": "",
      "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-chat-botte",
      "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-les-contes-de-la-maison-ronde",
+   "titre": "Les contes de la maison ronde",
+   "chaine": "France Musique",
+   "age": "",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e",
+    "5e"
+   ],
+   "page": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
+    {
+     "titre": "La naissance de Rama",
+     "serie": "Les aventures du Prince Rama",
+     "date": "2026-01-28T15:06:00.000Z",
+     "resume": "AUDIO Les aventures du Prince Rama, épisode 1 : La naissance de Rama. Une série inédite proposée par France Musique. Écoutez La naissance de Rama, et découvrez nos podcasts en ligne.",
+     "duree": "8 min",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-1-la-naissance-de-rama-4713842",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0001-ITE_00156640_RSCE-25-9aa7a0f859464ceb8568559b4e17f9bd.m4a"
+    },
+    {
+     "titre": "Sita, fille de la terre",
+     "serie": "Les aventures du Prince Rama",
+     "date": "2026-01-28T15:05:00.000Z",
+     "resume": "AUDIO Les aventures du Prince Rama, épisode 2 : Sita, fille de la terre. Une série inédite proposée par France Musique. Écoutez Sita, fille de la terre, et découvrez nos podcasts en ligne.",
+     "duree": "8 min",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-2-sita-fille-de-la-terre-2611784",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0002-ITE_00156641_RSCE-25-ca1b2361fefacbfb074ff4d7c41491b3.m4a"
+    },
+    {
+     "titre": "L'exil",
+     "serie": "Les aventures du Prince Rama",
+     "date": "2026-01-28T15:04:00.000Z",
+     "resume": "AUDIO Les aventures du Prince Rama, épisode 3 : L'exil. Une série inédite proposée par France Musique. Écoutez L'exil, et découvrez nos podcasts en ligne.",
+     "duree": "6 min",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-3-l-exil-2518856",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0003-ITE_00156642_RSCE-25-af4fe79914122e7601de56030614498e.m4a"
+    },
+    {
+     "titre": "La forêt de Dandaka",
+     "serie": "Les aventures du Prince Rama",
+     "date": "2026-01-28T15:03:00.000Z",
+     "resume": "AUDIO Les aventures du Prince Rama, épisode 4 : La forêt de Dandaka. Une série inédite proposée par France Musique. Écoutez La forêt de Dandaka, et découvrez nos podcasts en ligne.",
+     "duree": "5 min",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-4-la-foret-de-dandaka-7108730",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0004-ITE_00156643_RSCE-25-4a75f2185be71b046d91d6ba3ecdd230.m4a"
+    },
+    {
+     "titre": "L'enlèvement de Sita",
+     "serie": "Les aventures du Prince Rama",
+     "date": "2026-01-28T15:02:00.000Z",
+     "resume": "AUDIO Les aventures du Prince Rama, épisode 5 : L'enlèvement de Sita. Une série inédite proposée par France Musique. Écoutez L'enlèvement de Sita, et découvrez nos podcasts en ligne.",
+     "duree": "5 min",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/l-enlevement-de-sita-4467266",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0005-ITE_00156644_RSCE-25-ef949106e80da5bcf991d0c5086b5cdf.m4a"
+    },
+    {
+     "titre": "Hanuman, la lumière de l'amitié",
+     "serie": "Les aventures du Prince Rama",
+     "date": "2026-01-28T15:01:00.000Z",
+     "resume": "AUDIO Les aventures du Prince Rama, épisode 6 : Hanuman, la lumière de l'amitié. Une série inédite proposée par France Musique. Écoutez Hanuman, la lumière de l'amitié, et découvrez nos podcasts en ligne.",
+     "duree": "7 min",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/hanuman-la-lumiere-de-l-amitie-1469499",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0006-ITE_00156645_RSCE-25-6ce8dd66d3aae16f7492ad7b45cc8190.m4a"
     }
    ]
   },
@@ -3159,100 +3018,11 @@
    "description": "L’atterrissage du robot Perseverance marque une étape importante dans la recherche de traces de vie sur Mars. Olivier Emond et ses intervenants vous proposent un voyage vers la planète rouge, en partenariat avec la Cité de l’espace.",
    "episodes": [
     {
-     "titre": "Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2)",
-     "serie": "Mercure, la planète mystère",
-     "date": "2026-12-07T09:01:00.000Z",
-     "resume": "AUDIO Mercure, la planète mystère, épisode 2/2 : Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2). Une série inédite proposée par franceinfo. Écoutez Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2), et découvrez nos podcasts en ligne.",
-     "duree": "25 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/be-picolombo-une-mission-inedite-5374769",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/28941-08.12.2026-ITEMA_24783586-2026I43371E0002-NET_MFO_F57BC0EE-A57C-4498-9EFE-2BAA6F8FAD0A-21-eb46fa9a50c66f2048ce1228eba21bf3.mp3"
-    },
-    {
-     "titre": "Mercure, la planète mystère : un voyage compliqué (1/2)",
-     "serie": "Mercure, la planète mystère",
-     "date": "2026-12-07T09:00:00.000Z",
-     "resume": "AUDIO Mercure, la planète mystère, épisode 1/2 : Mercure, la planète mystère : un voyage compliqué (1/2). Une série inédite proposée par franceinfo. Écoutez Mercure, la planète mystère : un voyage compliqué (1/2), et découvrez nos podcasts en ligne.",
-     "duree": "18 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/un-voyage-complique-5594175",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/28941-08.12.2026-ITEMA_24783586-2026I43371E0001-NET_MFO_2BD6EF05-C14B-4080-8005-5A9D7DEE98E4-21-49316fc1ac4aae2b8404fecca9115032.mp3"
-    },
-    {
-     "titre": "L'astre permanent",
-     "serie": "Au centre, le Soleil",
-     "date": "2025-12-15T11:05:00.000Z",
-     "resume": "AUDIO Au centre, le Soleil, épisode 1/6 : L'astre permanent. Une série inédite proposée par franceinfo. Écoutez L'astre permanent, et découvrez nos podcasts en ligne.",
-     "duree": "20 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-1-4749885",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/21997-15.12.2025-ITEMA_24338758-2025I43371E0001-NET_MFO_E3DFB3F7-AE5C-431E-8055-23B340A831C4-25-acf4bb3ff19a8710c25006b8f62b3f2d.m4a"
-    },
-    {
-     "titre": "Une étoile est née",
-     "serie": "Au centre, le Soleil",
-     "date": "2025-12-15T11:04:00.000Z",
-     "resume": "AUDIO Au centre, le Soleil, épisode 2/6 : Une étoile est née. Une série inédite proposée par franceinfo. Écoutez Une étoile est née, et découvrez nos podcasts en ligne.",
-     "duree": "17 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-2-4006400",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/21997-15.12.2025-ITEMA_24338758-2025I43371E0002-NET_MFO_8C005C1B-9F20-446E-BE81-B383B86D5050-25-f0eb9c2e1c5892586e1dc398fbd14785.m4a"
-    },
-    {
-     "titre": "Un peu plus près de l'étoile",
-     "serie": "Au centre, le Soleil",
-     "date": "2025-12-15T11:03:00.000Z",
-     "resume": "AUDIO Au centre, le Soleil, épisode 3/6 : Un peu plus près de l'étoile. Une série inédite proposée par franceinfo. Écoutez Un peu plus près de l'étoile, et découvrez nos podcasts en ligne.",
-     "duree": "20 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-3-5696283",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/21997-15.12.2025-ITEMA_24338758-2025I43371E0003-NET_MFO_A8CF9542-C9BF-4990-9148-43D5AF1AF4A0-25-baf33acab3fe172d07e40c97b4692c24.m4a"
-    },
-    {
-     "titre": "Soleil-Terre, une relation magnétique",
-     "serie": "Au centre, le Soleil",
-     "date": "2025-12-15T11:02:00.000Z",
-     "resume": "AUDIO Au centre, le Soleil, épisode 4/6 : Soleil-Terre, une relation magnétique. Une série inédite proposée par franceinfo. Écoutez Soleil-Terre, une relation magnétique, et découvrez nos podcasts en ligne.",
-     "duree": "22 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-4-5747128",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/21997-15.12.2025-ITEMA_24338758-2025I43371E0004-NET_MFO_9968F41B-572A-4756-8DBD-95A8DAE06C6F-25-91bb7b94557a45862c2b84f85a5e37e1.m4a"
-    },
-    {
-     "titre": "Un Soleil parmi les étoiles",
-     "serie": "Au centre, le Soleil",
-     "date": "2025-12-15T11:01:00.000Z",
-     "resume": "AUDIO Au centre, le Soleil, épisode 5/6 : Un Soleil parmi les étoiles. Une série inédite proposée par franceinfo. Écoutez Un Soleil parmi les étoiles, et découvrez nos podcasts en ligne.",
-     "duree": "16 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-5-7789764",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/21997-15.12.2025-ITEMA_24338758-2025I43371E0005-NET_MFO_A2736919-0213-420F-BBA7-6D9BA2A88DD9-25-1bf98969321f18e4be8e07dc941ee427.m4a"
-    },
-    {
-     "titre": "Le Soleil et les hommes",
-     "serie": "Au centre, le Soleil",
-     "date": "2025-12-15T11:00:00.000Z",
-     "resume": "AUDIO Au centre, le Soleil, épisode 6/6 : Le Soleil et les hommes. Une série inédite proposée par franceinfo. Écoutez Le Soleil et les hommes, et découvrez nos podcasts en ligne.",
-     "duree": "20 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-6-7823269",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/21997-15.12.2025-ITEMA_24338758-2025I43371E0006-NET_MFO_E9F650EE-B986-4F1D-8EDF-B042906970C0-25-976077051826bdc438150f0ffc9c78f6.m4a"
-    }
-   ]
-  },
-  {
-   "id": "auto-serie-l-escargot-a-lunettes",
-   "titre": "L'escargot à lunettes : un podcast à écouter en ligne",
-   "chaine": "France Musique",
-   "age": "",
-   "matiere": "Géographie et environnement",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-l-escargot-a-lunettes",
-   "description": "Timothée s'est fait un nouveau copain : un escargot à lunettes, qui cache bien des musiques dans sa coquille. Viens jouer avec eux !",
-   "episodes": [
-    {
      "titre": "Écouter les derniers épisodes",
      "date": "",
      "resume": "",
      "duree": "",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-l-escargot-a-lunettes",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee",
      "audio": ""
     }
    ]
@@ -3478,6 +3248,31 @@
      "resume": "",
      "duree": "",
      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-mondes-de-chloe-a-la-belle-etoile",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-le-ciel-et-l-espace-expliques-aux-enfants",
+   "titre": "Le ciel et l'espace expliques aux enfants",
+   "chaine": "France Inter",
+   "age": "",
+   "matiere": "Géographie et environnement",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/franceinter/podcasts/le-ciel-et-l-espace-expliques-aux-enfants",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/le-ciel-et-l-espace-expliques-aux-enfants",
      "audio": ""
     }
    ]
@@ -3974,76 +3769,12 @@
    "description": "Prendre la parole en public, se préparer au “grand oral”, débattre, raconter une histoire, déclarer sa flamme, s'indigner… Bien parler, et savoir se faire entendre, ça s’apprend. Suivez notre entraînement intensif avec les meilleurs maîtres du discours – avocats, rappeurs, ou politiques.",
    "episodes": [
     {
-     "titre": "Placer sa voix",
-     "serie": "Comment trouver sa voix, avec Hervé Pata",
-     "date": "2025-03-20T06:04:00.000Z",
-     "resume": "AUDIO Comment trouver sa voix, avec Hervé Pata, épisode 1/5 : Placer sa voix. Une série inédite proposée par France Culture. Écoutez Placer sa voix, et découvrez nos podcasts en ligne.",
-     "duree": "14 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/ma-parole/placer-sa-voix-9103375",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/24760-19.03.2025-ITEMA_24036874-2024C52990E0028-ITE_00146281_RSCE-21.mp3"
-    },
-    {
-     "titre": "Travailler son souffle",
-     "serie": "Comment trouver sa voix, avec Hervé Pata",
-     "date": "2025-03-20T06:03:00.000Z",
-     "resume": "AUDIO Comment trouver sa voix, avec Hervé Pata, épisode 2/5 : Travailler son souffle. Une série inédite proposée par France Culture. Écoutez Travailler son souffle, et découvrez nos podcasts en ligne.",
-     "duree": "10 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/ma-parole/travailler-son-souffle-8709942",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/24760-19.03.2025-ITEMA_24036874-2024C52990E0029-ITE_00146282_RSCE-21.mp3"
-    },
-    {
-     "titre": "Améliorer sa prononciation",
-     "serie": "Comment trouver sa voix, avec Hervé Pata",
-     "date": "2025-03-20T06:02:00.000Z",
-     "resume": "AUDIO Comment trouver sa voix, avec Hervé Pata, épisode 3/5 : Améliorer sa prononciation. Une série inédite proposée par France Culture. Écoutez Améliorer sa prononciation, et découvrez nos podcasts en ligne.",
-     "duree": "11 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/ma-parole/ameliorer-sa-prononciation-6507869",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/24760-19.03.2025-ITEMA_24036874-2024C52990E0030-ITE_00146283_RSCE-21.mp3"
-    },
-    {
-     "titre": "Contrôler son débit de parole",
-     "serie": "Comment trouver sa voix, avec Hervé Pata",
-     "date": "2025-03-20T06:01:00.000Z",
-     "resume": "AUDIO Comment trouver sa voix, avec Hervé Pata, épisode 4/5 : Contrôler son débit de parole. Une série inédite proposée par France Culture. Écoutez Contrôler son débit de parole, et découvrez nos podcasts en ligne.",
-     "duree": "10 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/ma-parole/controler-son-debit-de-parole-1613060",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/24760-19.03.2025-ITEMA_24036874-2024C52990E0031-ITE_00146284_RSCE-21.mp3"
-    },
-    {
-     "titre": "Enrichir sa prosodie",
-     "serie": "Comment trouver sa voix, avec Hervé Pata",
-     "date": "2025-03-20T06:00:00.000Z",
-     "resume": "AUDIO Comment trouver sa voix, avec Hervé Pata, épisode 5/5 : Enrichir sa prosodie. Une série inédite proposée par France Culture. Écoutez Enrichir sa prosodie, et découvrez nos podcasts en ligne.",
-     "duree": "13 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/ma-parole/enrichir-sa-prosodie-2903244",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/24760-19.03.2025-ITEMA_24036874-2024C52990E0032-ITE_00146285_RSCE-21.mp3"
-    },
-    {
-     "titre": "Bande-annonce",
-     "serie": "Comment trouver sa voix, avec Hervé Pata",
-     "date": "2025-02-21T15:00:00.000Z",
-     "resume": "AUDIO Comment trouver sa voix, avec Hervé Pata, épisode  : Bande-annonce. Une série inédite proposée par France Culture. Écoutez Bande-annonce, et découvrez nos podcasts en ligne.",
-     "duree": "1 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/ma-parole/ma-parole-comment-trouver-sa-voix-bande-annonce-4273964",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/24760-04.03.2025-ITEMA_24036873-2024C52990E0033-ITE_00146286_RSCE-21.mp3"
-    },
-    {
-     "titre": "Se mettre à nu",
-     "serie": "Comment déclarer sa flamme, avec Younès Boucif",
-     "date": "2025-02-05T10:05:00.000Z",
-     "resume": "AUDIO Comment déclarer sa flamme, avec Younès Boucif, épisode 5 : Se mettre à nu. Une série inédite proposée par France Culture. Écoutez Se mettre à nu, et découvrez nos podcasts en ligne.",
-     "duree": "12 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/ma-parole/comment-declarer-sa-flamme-5-5-se-mettre-a-nu-8959895",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/24760-05.02.2025-ITEMA_23995934-2024C52990E0025-ITE_00145587_RSCE-21.mp3"
-    },
-    {
-     "titre": "Exprimer la douleur de l'absence",
-     "serie": "Comment déclarer sa flamme, avec Younès Boucif",
-     "date": "2025-02-05T10:04:00.000Z",
-     "resume": "AUDIO Comment déclarer sa flamme, avec Younès Boucif, épisode 4 : Exprimer la douleur de l'absence. Une série inédite proposée par France Culture. Écoutez Exprimer la douleur de l'absence, et découvrez nos podcasts en ligne.",
-     "duree": "13 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/ma-parole/comment-declarer-sa-flamme-4-5-exprimer-la-douleur-de-l-absence-5744751",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/24760-05.02.2025-ITEMA_23995934-2024C52990E0024-ITE_00145586_RSCE-21.mp3"
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/ma-parole",
+     "audio": ""
     }
    ]
   },
@@ -4063,76 +3794,62 @@
    "description": "Chaque matin, avec Sarah Calamand, retrouvez un shot d'actualité : les informations importantes du jour expliquées en 5 minutes chrono ! Pour participer, laisse-nous un vocal ici : https://voxm.io/p/uJNmI",
    "episodes": [
     {
-     "titre": "Le climat en 2026, ça dit quoi ?",
-     "serie": "",
-     "date": "2026-12-22T06:00:00.000Z",
-     "resume": "Ce mardi 22 décembre, l'année 2026 a été marquée par les conséquences du réchauffement climatique. En France comme dans le monde, des épisodes extrêmes se sont enchaînés, avec parfois de lourds bilans humains.",
-     "duree": "6 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-8805335",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-22.12.2026-ITEMA_24803132-2026I51870S0356-NET_MFO_44112FBA-B6EF-43E8-8369-7418FE0C4BBC-21-e23b034d6444cac0d367d1a23f623385.mp3"
-    },
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-franceinfo-junior-livres",
+   "titre": "Franceinfo junior livres",
+   "chaine": "franceinfo",
+   "age": "",
+   "matiere": "EMC et actualité",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior-livres",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
     {
-     "titre": "Le calendrier de la présidentielle, ça dit quoi ?",
-     "serie": "",
-     "date": "2026-12-21T06:00:00.000Z",
-     "resume": "Ce lundi 21 décembre, un épisode pratique pour l'élection présidentielle qui arrive : quelles sont les prochaines étapes avant le scrutin de 2027 ?",
-     "duree": "6 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9324380",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-21.12.2026-ITEMA_24801574-2026I51870S0355-NET_MFO_9A35D497-56BD-4DA7-ADEA-9DDFB4982C24-21-10bff8742235275d349eea7b77c5c95d.mp3"
-    },
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior-livres",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-serie-la-regence-que-la-fete-commence-junior",
+   "titre": "La regence que la fete commence junior",
+   "chaine": "France Musique",
+   "age": "",
+   "matiere": "EMC et actualité",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-la-regence-que-la-fete-commence-junior",
+   "description": "Podcast Radio France ajouté automatiquement.",
+   "episodes": [
     {
-     "titre": "Maladies à Gaza, Trump Vs Congrès et Pixar récompensée par PETA : ça dit quoi ce 18 décembre ?",
-     "serie": "",
-     "date": "2026-12-18T06:00:00.000Z",
-     "resume": "Ce vendredi 18 décembre, reportage  sur la situation sanitaire préoccupante dans la bande de Gaza, le Congrès américain s'oppose au véto de Donald Trump et Pixar élu \"entreprise de l'année\" par l'association de protection des animaux PETA.",
-     "duree": "6 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-6084620",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-18.12.2026-ITEMA_24798482-2026I51870S0352-NET_MFO_7AB7CCBD-60D3-433E-933B-33CBF614A12B-21-aacd319912eca855929843213c09d0fb.mp3"
-    },
-    {
-     "titre": "Doomsday \"pire film Marvel\", avenir judiciaire de Marine Le Pen et journalistes en prison : ça dit quoi ce 17 décembre ?",
-     "serie": "",
-     "date": "2026-12-17T06:00:00.000Z",
-     "resume": "Ce jeudi 17 décembre, le film \"Avengers : Doomsday” se fait étriller par les critiques et spectateurs aux quatre coins du monde, Marine Le Pen tente des QPC et le Comité pour la Protection des Journalistes publie son rapport sur le nombre de journalistes emprisonnés dans le monde.",
-     "duree": "7 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5119546",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-17.12.2026-ITEMA_24796728-2026I51870S0351-NET_MFO_7ED2CAE6-D28F-41B8-8453-8C38473DE89E-21-2a49f02aab48f6b6b49e1a9a63b1efb3.mp3"
-    },
-    {
-     "titre": "Fin du G20, voitures autonomes et “Dunesday” : ça dit quoi ce 16 décembre ?",
-     "serie": "",
-     "date": "2026-12-16T06:00:00.000Z",
-     "resume": "Ce mercredi 16 décembre, on revient sur la fin d’un G20 très Trumpien, l’Union européenne donne son feu vert aux voitures qui se conduisent presque toutes seules et “Dunesday” : Dune contre Avengers au cinéma.",
-     "duree": "7 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4117688",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-16.12.2026-ITEMA_24795363-2026I51870S0350-NET_MFO_E9A9EA99-192C-4CCC-9CC6-37661408C28C-21-73ace88ac1cc5c715d3e7270c8bc12d9.mp3"
-    },
-    {
-     "titre": "Mort de Raoni, Poutine vs Europe au G20 et fin de la 2G : ça dit quoi ce mardi 15 décembre ?",
-     "serie": "",
-     "date": "2026-12-15T06:00:00.000Z",
-     "resume": "Ce mardi 15 décembre, on revient sur la mort du cacique Raoni Metuktire, figure emblématique de la défense de l'Amazonie, à Miami, Donald Trump invite Vladimir Poutine en visioconférence au G20 et le réseau 2G s'éteint définitivement aujourd'hui.",
-     "duree": "7 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5542279",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-15.12.2026-ITEMA_24793887-2026I51870S0349-NET_MFO_EF12139F-E529-462D-AB0B-9A0F2611F315-21-dbc2ccdef93d92169bd8c3caafb8f827.mp3"
-    },
-    {
-     "titre": "Partiels à la fac, David Lisnard en meeting, Nekfeu sur l'album d'Alpha Wann : ça dit quoi ce lundi 14 décembre ?",
-     "serie": "",
-     "date": "2026-12-14T06:00:00.000Z",
-     "resume": "Ce lundi 14 décembre, les partiels débutent à l'université, David Lisnard envisage de dépasser Jean-Luc Mélenchon au premier tour de la présidentielle, et Alpha Wann invite Nekfeu sur son dernier album.",
-     "duree": "5 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-1222291",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-14.12.2026-ITEMA_24791925-2026I51870S0348-NET_MFO_C8340C50-AB96-4692-9E86-D5B3D025BB22-21-615866ebad9e4e0558178c5fb0f1deb9.mp3"
-    },
-    {
-     "titre": "343 000 sans-domicile, saisie record dans les Antilles et pas de surprise pour le GOTY : ça dit quoi ce 11 décembre ?",
-     "serie": "",
-     "date": "2026-12-11T06:00:00.000Z",
-     "resume": "Ce vendredi 11 décembre, le nombre de personnes sans domicile a plus que doublé depuis 2012, plus de 7 tonnes de cocaïne ont été récupérées par l'armée française et GTA est le jeu de l'année 2026.",
-     "duree": "6 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5704331",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-11.12.2026-ITEMA_24788782-2026I51870S0345-NET_MFO_771BE2AB-C1FF-4ECF-B587-F879AD0D150F-21-7f17884033b9b91253ada75c33737a88.mp3"
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-la-regence-que-la-fete-commence-junior",
+     "audio": ""
     }
    ]
   }
@@ -4148,29 +3865,27 @@
   "Tina et les boucliers de Mars : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Les Aventures de Tintin : huit histoires à écouter : aucun épisode repéré sur la page",
   "\"Les Malheurs de Sophie, une comédie musicale\" de Sabine Zovighian et Michael Liot - Saison 2 : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Les Odyssées à l'école des sorciers : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Concert-fiction : \"Cendrillon\" de Guillaume Poix, d’après le conte de Charles Perrault : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "\"Conte de Noël\" de Charles Dickens : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Les contes en musique : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Le livre d'histoires : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "L'escargot à lunettes : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Le gros rhume de Tintinnabule : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Tina et le serpent à plumes : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Tina et le trésor de Néfertiti : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Le Trésor de Rackham le Rouge : les Aventures de Tintin : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Écouter Le Secret de La Licorne – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
-  "Écouter Les Cigares du pharaon – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
-  "Écouter Le Lotus bleu – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
-  "Écouter Les Bijoux de la Castafiore – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
-  "Écouter Les 7 Boules de cristal – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
-  "Écouter Le Temple du Soleil – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
-  "Tintin au Tibet : les Aventures de Tintin : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Contes et merveilles de Brocéliande : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Le Petit Poucet : un podcast à écouter en ligne : aucun épisode repéré sur la page",
+  "Les odyssees enquetes au pays de l'etrange : aucun épisode repéré sur la page",
+  "Le tresor de rackham le rouge les aventures de tintin : aucun épisode repéré sur la page",
+  "Le secret de la licorne les aventures de tintin : aucun épisode repéré sur la page",
+  "Les aventures de tintin les cigares du pharaon : aucun épisode repéré sur la page",
+  "Les aventures de tintin le lotus bleu : aucun épisode repéré sur la page",
+  "Les aventures de tintin les bijoux de la castafiore : aucun épisode repéré sur la page",
+  "Les aventures de tintin les 7 boules de cristal : aucun épisode repéré sur la page",
+  "Les aventures de tintin le temple du soleil : aucun épisode repéré sur la page",
+  "Tintin au tibet les aventures de tintin : aucun épisode repéré sur la page",
+  "Tina et le serpent a plumes : aucun épisode repéré sur la page",
+  "Tina et le tresor de nefertiti : aucun épisode repéré sur la page",
+  "Les histoires du pince oreille : aucun épisode repéré sur la page",
+  "Contes et merveilles de broceliande : aucun épisode repéré sur la page",
+  "Le petit poucet : aucun épisode repéré sur la page",
   "Le voyage d'ulysse : aucun épisode repéré sur la page",
   "Neuf contes d'andersen : aucun épisode repéré sur la page",
+  "Contes et legendes : aucun épisode repéré sur la page",
+  "Les odyssees symphonique la vie de mozart : aucun épisode repéré sur la page",
   "Belle belle ou le chevalier fortune un conte de madame d'aulnoy : aucun épisode repéré sur la page",
   "La guerre des boutons de louis pergaud : aucun épisode repéré sur la page",
+  "Les contes musicaux : aucun épisode repéré sur la page",
   "La reine des neiges de pierre senges librement adapte du conte de hans christian andersen : aucun épisode repéré sur la page",
   "Sindbad le marin : aucun épisode repéré sur la page",
   "L'histoire de la petite sirene : aucun épisode repéré sur la page",
@@ -4178,11 +3893,7 @@
   "Les classiques de la litterature jeunesse par guillaume galienne : aucun épisode repéré sur la page",
   "Les malheurs de sophie lus par sylvie joly : aucun épisode repéré sur la page",
   "Le chat botte : aucun épisode repéré sur la page",
-  "Les histoires du pince oreille : aucun épisode repéré sur la page",
-  "Les odyssees enquetes au pays de l'etrange : aucun épisode repéré sur la page",
-  "Odyssees foot : aucun épisode repéré sur la page",
   "Jane goodall une vie a observer les chimpanzes : aucun épisode repéré sur la page",
-  "Les odyssees symphonique la vie de mozart : aucun épisode repéré sur la page",
   "L'histoire des etats unis pour les kids : aucun épisode repéré sur la page",
   "Sacagawea et l'expedition lewis et clark : aucun épisode repéré sur la page",
   "Les odyssees d'alexandre dumas : aucun épisode repéré sur la page",
@@ -4204,10 +3915,14 @@
   "La grande galerie de l'evolution : aucun épisode repéré sur la page",
   "Thomas pesquet dans les p tits bateaux : aucun épisode repéré sur la page",
   "Au dela de la planete rouge : aucun épisode repéré sur la page",
-  "President c'est comment : aucun épisode repéré sur la page"
+  "President c'est comment : aucun épisode repéré sur la page",
+  "Le journal intime de josephine baker : aucun épisode repéré sur la page",
+  "Le journal intime d'edith piaf : aucun épisode repéré sur la page",
+  "La regence que la fete commence junior : aucun épisode repéré sur la page",
+  "Le journal intime de nina simone : aucun épisode repéré sur la page"
  ],
  "lecteur": {
-  "avec": 226,
-  "total": 295
+  "avec": 188,
+  "total": 261
  }
 }

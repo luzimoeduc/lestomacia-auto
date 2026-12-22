@@ -574,14 +574,14 @@
   }
  },
  "135157-000-A": {
-  "_ts": 1797952174.490933,
+  "_ts": 1797430902.5982792,
   "v": {
    "id": "135157-000-A",
    "titre": "Haendel : Le Messie",
    "sous_titre": "Elbphilharmonie de Hambourg",
    "resume": "En 1789, le mécène viennois Gottfried van Swieten confie à Mozart le soin d’écrire un arrangement de l’oratorio \"Le Messie\" de Haendel. Fidèle au goût musical de son époque, le compositeur autrichien étoffe l’instrumentation baroque sans pour autant gommer le caractère spirituel de cette œuvre. Haendel et son sens de la dramaturgie, Mozart et la richesse des timbres… Ce concert célèbre la rencontr",
    "duree": 141,
-   "image": "https://api-cdn.arte.tv/img/v2/image/oLcWXtGR5UUkFHRUszYDsn/940x530",
+   "image": "https://api-cdn.arte.tv/img/v2/image/oiCtqiEtoKnewhG6ur6Y3Z/940x530",
    "fin": "2027-02-06",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135157-000-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/135157-000-A/"
@@ -700,7 +700,7 @@
   }
  },
  "135166-006-A": {
-  "_ts": 1797952175.5684066,
+  "_ts": 1796886048.3351722,
   "v": {
    "id": "135166-006-A",
    "titre": "Imany",
@@ -1274,7 +1274,7 @@
   }
  },
  "130514-010-A": {
-  "_ts": 1797952189.7692988,
+  "_ts": 1797503150.2399976,
   "v": {
    "id": "130514-010-A",
    "titre": "\"Olé\", ce mot espagnol que les Français ont déformé",
@@ -1302,14 +1302,14 @@
   }
  },
  "113610-000-A": {
-  "_ts": 1797952190.9236484,
+  "_ts": 1796886072.031698,
   "v": {
    "id": "113610-000-A",
    "titre": "Frères et sœurs pour la vie",
    "sous_titre": "",
    "resume": "Dans certaines fratries, unies par un lien puissant, la proximité des uns et des autres stimule la créativité. Cinq duos de célébrités se livrent ici sur leur relation avec un frère ou une soeur et sur le bénéfice qu'ils en tirent dans leur processus créatif.",
    "duree": 52,
-   "image": "https://api-cdn.arte.tv/img/v2/image/xmm6L3q9SRpkzf7eyQaSnR/940x530",
+   "image": "https://api-cdn.arte.tv/img/v2/image/KFizoi5ob8iBSNGazbcuoj/940x530",
    "fin": "2027-01-30",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F113610-000-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/113610-000-A/"
@@ -1344,7 +1344,7 @@
   }
  },
  "126484-038-A": {
-  "_ts": 1797952194.6234624,
+  "_ts": 1797669942.140793,
   "v": {
    "id": "126484-038-A",
    "titre": "Tracks",
@@ -1358,7 +1358,7 @@
   }
  },
  "130517-022-A": {
-  "_ts": 1797952195.6634872,
+  "_ts": 1797072636.9751797,
   "v": {
    "id": "130517-022-A",
    "titre": "Tracks",
@@ -2422,7 +2422,7 @@
   }
  },
  "130043-000-A": {
-  "_ts": 1797952173.4141355,
+  "_ts": 1797669910.2834854,
   "v": {
    "id": "130043-000-A",
    "titre": "Jean-Michel Jarre",
@@ -2534,14 +2534,14 @@
   }
  },
  "075193-000-A": {
-  "_ts": 1797952185.865013,
+  "_ts": 1797584976.7161014,
   "v": {
    "id": "075193-000-A",
    "titre": "Paris : flâner à travers la Belle Époque",
    "sous_titre": "",
    "resume": "Une incroyable collection de photographies de \"petites gens\" du Paris de la fin du XIXe siècle, vient d'être redécouverte. Ces étonnantes prises de vue, notamment de nombreux commerçants, témoignent des balbutiements de la société de consommation, de l’optimisme de la Belle Époque et du quotidien du Paris populaire.",
    "duree": 26,
-   "image": "https://api-cdn.arte.tv/img/v2/image/HVPLCqU9vmVzRjTWZMVHcV/940x530",
+   "image": "https://api-cdn.arte.tv/img/v2/image/ZUmqMqH2jGZUrxTL4gDbP5/940x530",
    "fin": "2027-03-13",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F075193-000-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/075193-000-A/"
@@ -3707,314 +3707,6 @@
    "fin": "2029-12-20",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127246-024-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/127246-024-A/"
-  }
- },
- "131575-000-A": {
-  "_ts": 1797952152.0837688,
-  "v": {
-   "id": "131575-000-A",
-   "titre": "François d’Assise - L’exigence de la foi",
-   "sous_titre": "",
-   "resume": "Fils de marchand devenu ascète, François d'Assise a fait de la pauvreté un idéal et bouleversé les codes religieux de son temps. Comment cette radicalité a-t-elle façonné ce saint emblématique de l'Église catholique dont l'héritage persiste huit siècles après la mort ?",
-   "duree": 87,
-   "image": "https://api-cdn.arte.tv/img/v2/image/8Aj9B3QSXrZCT3GhMPUJAX/940x530",
-   "fin": "2027-10-03",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F131575-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/131575-000-A/"
-  }
- },
- "106658-000-A": {
-  "_ts": 1797952153.1979418,
-  "v": {
-   "id": "106658-000-A",
-   "titre": "Bon voyage camarades ! La RDA part en croisière",
-   "sous_titre": "",
-   "resume": "Quand le luxe s'invitait au paradis du socialisme... Pendant trois décennies, l'Allemagne de l'Est a récompensé ses citoyens exemplaires en les \"menant en bateau\".",
-   "duree": 52,
-   "image": "https://api-cdn.arte.tv/img/v2/image/445xd8wGxQfN7TdqP9qRmE/940x530",
-   "fin": "2027-01-31",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F106658-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/106658-000-A/"
-  }
- },
- "135425-000-A": {
-  "_ts": 1797952154.1072614,
-  "v": {
-   "id": "135425-000-A",
-   "titre": "Île de la cité, histoire du berceau de la France",
-   "sous_titre": "",
-   "resume": "C'est un événement archéologique extraordinaire qui a été filmé par les caméras d'ARTE/TSVP le 31 juillet 2026. Les équipes de tournage étaient présentes lors de la découverte par les archéologues de la ville de Paris d'un mur d'enceinte gaulois de 20 mètres au cœur de la cour de l'Hôtel Dieu, sur l’île de la Cité. Ce mur correspondrait à celui de l’oppidum de Lutèce, décrit par Jules César dans s",
-   "duree": 5,
-   "image": "https://api-cdn.arte.tv/img/v2/image/nJHXqGDeAr3CsTXe9QBcFm/940x530",
-   "fin": "2031-12-07",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135425-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/135425-000-A/"
-  }
- },
- "115532-000-A": {
-  "_ts": 1797952155.1188626,
-  "v": {
-   "id": "115532-000-A",
-   "titre": "Machocratie - La fabrique du mâle",
-   "sous_titre": "",
-   "resume": "Sois fort. Sois courageux. Sois viril. Ces injonctions traversent les siècles sans faiblir. De l'Antiquité gréco-romaine aux réseaux sociaux contemporains, retour sur la mécanique d'un système qui a su se réinventer pour maintenir son emprise. Tout ça sous les yeux de Samuel, un mec ordinaire en pleine séance de sport nocturne, dont l'esprit va chauffer autant que les muscles.",
-   "duree": 52,
-   "image": "https://api-cdn.arte.tv/img/v2/image/xtsiRgRjbPXUwzesSMQ6MV/940x530",
-   "fin": "2031-08-10",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115532-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/115532-000-A/"
-  }
- },
- "127454-004-A": {
-  "_ts": 1797952156.2115574,
-  "v": {
-   "id": "127454-004-A",
-   "titre": "Est-il vrai que les messages cryptés ont modifié l’histoire ?",
-   "sous_titre": "",
-   "resume": "Du cryptogramme de César à la machine Enigma, des intrigues de la Renaissance à nos paiements en ligne, l'art d'encoder et de décrypter les informations a évolué au fil des siècles. Guerres, conspirations, révolutions : la science secrète de la cryptologie a marqué l'histoire bien plus qu'on pourrait l'imaginer.",
-   "duree": 25,
-   "image": "https://api-cdn.arte.tv/img/v2/image/936q7kaEnSVNi5Yda6TAxH/940x530",
-   "fin": "2031-08-14",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127454-004-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/127454-004-A/"
-  }
- },
- "131033-011-A": {
-  "_ts": 1797952176.7415001,
-  "v": {
-   "id": "131033-011-A",
-   "titre": "Benjamin Britten : War Requiem",
-   "sous_titre": "Avec Mirga Gražinytė-Tyla",
-   "resume": "Compositeur, pianiste et chef d’orchestre britannique, Benjamin Britten est l’un des musiciens les plus importants du XXe siècle. 2026 marquant le cinquantième anniversaire de sa disparition, la cheffe Mirga Gražinytė-Tyla lui rend un vibrant hommage aux côtés de l’Orchestre Philharmonique de Radio France.",
-   "duree": 87,
-   "image": "https://api-cdn.arte.tv/img/v2/image/D8zb4Zt3PapiuSQPcXUmbn/940x530",
-   "fin": "2030-11-29",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F131033-011-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/131033-011-A/"
-  }
- },
- "129412-000-A": {
-  "_ts": 1797952177.7623906,
-  "v": {
-   "id": "129412-000-A",
-   "titre": "Thibaut Garcia joue le Concerto d'Aranjuez",
-   "sous_titre": "Avec Yutaka Sado",
-   "resume": "Pour célébrer le Nouvel An 2026, l’Orchestre National de France et le chef Yutaka Sado nous emmènent en Espagne à travers les pages de Rimski-Korsakov, Bizet et Joaquín Rodrigo.",
-   "duree": 44,
-   "image": "https://api-cdn.arte.tv/img/v2/image/fS5qEBQFFPJ2meDMQZC6Tg/940x530",
-   "fin": "2026-12-29",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F129412-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/129412-000-A/"
-  }
- },
- "134476-009-A": {
-  "_ts": 1797952178.811648,
-  "v": {
-   "id": "134476-009-A",
-   "titre": "Fatoumata Diawara",
-   "sous_titre": "Festival de jazz de Leverkusen 2026",
-   "resume": "Originaire du Mali, la chanteuse, guitariste et comédienne Fatoumata Diawara mêle traditions musicales ouest-africaines, afrobeat et sonorités pop-rock. Sa carrière l'a menée des théâtres de Bamako et de Paris aux scènes internationales, aux côtés d'Herbie Hancock, de Dee Dee Bridgewater et de Mulatu Astatke.",
-   "duree": 68,
-   "image": "https://api-cdn.arte.tv/img/v2/image/4c2XKq2jtqHbSFANsDDgnZ/940x530",
-   "fin": "2027-02-24",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F134476-009-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/134476-009-A/"
-  }
- },
- "111070-000-A": {
-  "_ts": 1797952181.35008,
-  "v": {
-   "id": "111070-000-A",
-   "titre": "Vivaldi et Mozart au Musée du Louvre",
-   "sous_titre": "",
-   "resume": "Sous la verrière de la cour Marly au musée du Louvre, les statues semblent prêter l’oreille au Concert de la Loge, à la beauté de son programme musical dédié à Vivaldi et Mozart sous l'impulsion du chef Julien Chauvin.",
-   "duree": 43,
-   "image": "https://api-cdn.arte.tv/img/v2/image/4777HrvRjSfC34sFtWjcg5/940x530",
-   "fin": "2028-04-29",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F111070-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/111070-000-A/"
-  }
- },
- "127025-000-A": {
-  "_ts": 1797952182.6420257,
-  "v": {
-   "id": "127025-000-A",
-   "titre": "En masse, by Circa",
-   "sous_titre": "",
-   "resume": "Mêlant cirque contemporain et musique classique, la compagnie Circa livre un show ébouriffant sur des airs de Schubert et Stravinsky, dans l’écrin prestigieux de la Philharmonie de Paris.",
-   "duree": 84,
-   "image": "https://api-cdn.arte.tv/img/v2/image/QjJ8vdJUaHKD23tADdkqLY/940x530",
-   "fin": "2028-01-22",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127025-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/127025-000-A/"
-  }
- },
- "127507-006-A": {
-  "_ts": 1797952183.8399417,
-  "v": {
-   "id": "127507-006-A",
-   "titre": "Baxter Dury",
-   "sous_titre": "ARTE Concert Festival 2025",
-   "resume": "Le dandy britannique Baxter Dury profite de son passage au ARTE Concert Festival 2025 pour interpréter avec son flegme légendaire ses plus grands tubes ainsi que quelques extraits de son neuvième album Allbarone.",
-   "duree": 78,
-   "image": "https://api-cdn.arte.tv/img/v2/image/x6jLZ9mvMxG239kYd6XoUo/940x530",
-   "fin": "2027-04-23",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127507-006-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/127507-006-A/"
-  }
- },
- "121404-000-A": {
-  "_ts": 1797952187.0727801,
-  "v": {
-   "id": "121404-000-A",
-   "titre": "Fascination bandonéon",
-   "sous_titre": "",
-   "resume": "Aux côtés de musiciens et mélomanes passionnés, une exploration de la riche et étonnante histoire du bandonéon, l'instrument phare du tango argentin, qui connaît un regain de popularité.",
-   "duree": 57,
-   "image": "https://api-cdn.arte.tv/img/v2/image/pB2TJug8ficgABtBzvCaxN/940x530",
-   "fin": "2028-11-29",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F121404-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/121404-000-A/"
-  }
- },
- "126484-036-A": {
-  "_ts": 1797952196.714053,
-  "v": {
-   "id": "126484-036-A",
-   "titre": "Tracks",
-   "sous_titre": "La lo-fi, condamnée à être une musique de fond ?",
-   "resume": "Pas de stars, pas d’albums et pas d’artistes phares, le lo-fi hip-hop cumule pourtant des millions d’auditeurs par jour. Connue du grand public par le biais de playlists sur Spotify ou de chaînes Youtube telle que Lofi Girl, cette musique est écoutée massivement… sans l’être vraiment. À l’heure de la musique IA et des algorithmes, peut-on encore trouver de la lo-fi artisanale ?",
-   "duree": 19,
-   "image": "https://api-cdn.arte.tv/img/v2/image/vjRiHvFpAUn4bMg7eZ8hC7/940x530",
-   "fin": "2029-09-17",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-036-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-036-A/"
-  }
- },
- "130517-013-A": {
-  "_ts": 1797952197.7277129,
-  "v": {
-   "id": "130517-013-A",
-   "titre": "Tracks",
-   "sous_titre": "Alleycat : le cyclisme de l'underground",
-   "resume": "Nées de la culture des coursiers à vélo à New York et San Francisco, les alleycats font aujourd’hui des adeptes dans le monde entier. Pas de parcours balisé, de fédération qui fait sa loi, ni de gros budget : juste une course cycliste endiablée. Entre fixies, système D et communauté IRL, cette pratique interroge la notion de liberté dans l’espace urbain : à qui appartient la ville ?",
-   "duree": 19,
-   "image": "https://api-cdn.arte.tv/img/v2/image/BCGPLvAErtw6NrTDfaX3cA/940x530",
-   "fin": "2031-09-09",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130517-013-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/130517-013-A/"
-  }
- },
- "126484-037-A": {
-  "_ts": 1797952198.778018,
-  "v": {
-   "id": "126484-037-A",
-   "titre": "Tracks",
-   "sous_titre": "Le roller quad à l'assaut des rues de Londres",
-   "resume": "Depuis la pandémie de Covid-19, le \"roller quad\" - aussi appelé patin à roulettes - revient en force dans la capitale britannique. Dans une ville frappée par la gentrification, des jeunes se réapproprient les parkings et les rues de Londres pour en faire des pistes de “roller quad”. \"Tracks\" est allé rouler en ville aux côtés de ceux qui font revivre cette discipline.",
-   "duree": 17,
-   "image": "https://api-cdn.arte.tv/img/v2/image/CgBoL3NmpBjxEdEWEbH77V/940x530",
-   "fin": "2029-09-03",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-037-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-037-A/"
-  }
- },
- "126484-057-A": {
-  "_ts": 1797952199.8360744,
-  "v": {
-   "id": "126484-057-A",
-   "titre": "Tracks",
-   "sous_titre": "Brutalismus 3000 : le duo qui secoue la techno berlinoise",
-   "resume": "“La scène techno a besoin de plus d’audace.” Brutalismus 3000 est né d’un match Tinder entre Theo Zeitner et Victoria Vassiliki Daldas. C’est un coup de foudre amoureux et artistique pour le duo au son “nu-gabber-post-techno-punk”, qui cherche à se distancier d’une scène berlinoise “toxique”. \"Tracks\" les a suivis avant la release party survoltée de leur nouvel album “Harmony”.",
-   "duree": 12,
-   "image": "https://api-cdn.arte.tv/img/v2/image/cgFSmKtRXwRdP5Fg2f8VUK/940x530",
-   "fin": "2029-07-27",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-057-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-057-A/"
-  }
- },
- "126484-035-A": {
-  "_ts": 1797952200.9636505,
-  "v": {
-   "id": "126484-035-A",
-   "titre": "Tracks",
-   "sous_titre": "Comment le rap marocain s'est reconnecté à ses émotions",
-   "resume": "Ils s’appellent Furelise, Valerieblud ou encore Kartman. Et ils font partie d’une nouvelle génération de rappeurs marocains prête à parler d’intimité et d’émotions, des sujets tabous pour leurs prédécesseurs. Avec le collectif Dosei, ils forment une scène rap plus vulnérable mais tout aussi contestataire et controversée au Maroc. Tracks les a rencontrés.",
-   "duree": 21,
-   "image": "https://api-cdn.arte.tv/img/v2/image/jmoZGjJjWTWMVyYuH8hzgZ/940x530",
-   "fin": "2029-08-20",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-035-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-035-A/"
-  }
- },
- "126484-003-A": {
-  "_ts": 1797952202.0356002,
-  "v": {
-   "id": "126484-003-A",
-   "titre": "Tracks",
-   "sous_titre": "Faut-il réapprendre à écouter de la musique ?",
-   "resume": "Les plateformes de streaming ont bouleversé la manière dont on découvre et dont on écoute de la musique. On remplace les albums par des playlists, on fait confiance à des algorithmes et à des “New Music Friday” pour trouver de nouveaux sons, et on considère que la musique — toute la musique — devrait être accessible partout, tout le temps.",
-   "duree": 18,
-   "image": "https://api-cdn.arte.tv/img/v2/image/CESh6dxueuCD9kDsSBCtxb/940x530",
-   "fin": "2028-09-28",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-003-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-003-A/"
-  }
- },
- "126484-010-A": {
-  "_ts": 1797952203.1651416,
-  "v": {
-   "id": "126484-010-A",
-   "titre": "Tracks",
-   "sous_titre": "Le zouk n’est pas mort, vive le zouk",
-   "resume": "Des millions de personnes écoutent du zouk tous les jours… Sans le savoir. Caché sous l'étiquette “pop urbaine” quand Aya Nakamura l'emmène au top des charts, ce style musical rendu célèbre dans les années 1980 par le groupe antillais Kassav’ a été invisibilisé par l’industrie musicale française. Réduit au “zouk love” dans les années 2000, devenu ringard pour beaucoup... On lui préfère des genres ",
-   "duree": 17,
-   "image": "https://api-cdn.arte.tv/img/v2/image/PwseoH3P8aDXUR9vCgPhJ7/940x530",
-   "fin": "2028-10-12",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-010-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-010-A/"
-  }
- },
- "126484-011-A": {
-  "_ts": 1797952204.2773926,
-  "v": {
-   "id": "126484-011-A",
-   "titre": "Tracks",
-   "sous_titre": "Ce que la trap en créole raconte des Antilles",
-   "resume": "En Martinique et en Guadeloupe, la trap et la drill cassent l’image de carte postale des Antilles. Nés aux États-Unis, ces sous-genres très violents du rap se sont imposés comme une forme d’expression pour les jeunes des quartiers défavorisés dans les territoires d’Outre-Mer, où beaucoup se considèrent oubliés par la France. Comment cette scène de rap en créole raconte-t-elle la face cachée des An",
-   "duree": 15,
-   "image": "https://api-cdn.arte.tv/img/v2/image/LRYtSNfh5QfdvDkqByZKsH/940x530",
-   "fin": "2028-11-03",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-011-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-011-A/"
-  }
- },
- "126484-025-A": {
-  "_ts": 1797952205.3989105,
-  "v": {
-   "id": "126484-025-A",
-   "titre": "Tracks",
-   "sous_titre": "Free party : la teuf est-elle vraiment finie ?",
-   "resume": "Depuis près de 40 ans, les free parties existent en Europe comme des soirées techno anti-système et autogérées. Alors que la France vient d'adopter une loi très stricte dans la lignée d'un décret anti-rave mis en place par l’extrême droite italienne, les teufeurs s’inquiètent. \"Tracks\" est allée les rencontrer au Teknival français du 1er mai et en Italie.",
-   "duree": 28,
-   "image": "https://api-cdn.arte.tv/img/v2/image/c9RTLzMVRUETKWRajhpqaP/940x530",
-   "fin": "2029-07-14",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-025-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-025-A/"
-  }
- },
- "130517-008-A": {
-  "_ts": 1797952206.4873865,
-  "v": {
-   "id": "130517-008-A",
-   "titre": "Tracks",
-   "sous_titre": "La musique microtonale l'avenir de la musique",
-   "resume": "La microtonalité a le vent en poupe ! En quête d’harmonies et de rythmes nouveaux, des artistes s’affranchissent du système tonal occidental pour s’inspirer des traditions extra-européennes, où les micro-intervalles sont omniprésents. Une façon de se démarquer des titres hyper-formatés générés par IA. Au risque de l’appropriation culturelle ?",
-   "duree": 18,
-   "image": "https://api-cdn.arte.tv/img/v2/image/ptZ9m6rcd8t443rawUacyf/940x530",
-   "fin": "2031-07-01",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130517-008-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/130517-008-A/"
   }
  }
 }

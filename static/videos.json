@@ -1,6 +1,410 @@
 {
- "maj": "2026-12-22T15:09:16+00:00",
+ "maj": "2026-12-22T15:55:05+01:00",
  "videos": [
+  {
+   "id": "115019-001-A",
+   "titre": "Le 1er mai",
+   "sous_titre": "Le 1er mai",
+   "resume": "Le 1er mai, bien plus qu'une simple \"Fête du Travail\", puise ses racines dans les luttes ouvrières dès 1889 à Paris. Ses emblèmes comme le triangle rouge, représentatif de la répartition égale du temps dans une journée, ou l’aubépine, à consonnance plus tragique, sont des marques d’un rêve d’émancipation mais aussi de désillusion. Aujourd’hui encore, il résonne dans les rues du monde entier.",
+   "duree": 52,
+   "image": "https://api-cdn.arte.tv/img/v2/image/Tz9Ji6byynHWWUiD4MQtpe/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-001-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-001-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-002-A",
+   "titre": "212 - L'édit de Caracala",
+   "sous_titre": "212 - L'édit de Caracala",
+   "resume": "En 212 de notre ère, la loi impériale dite édit de Caracalla élargit la citoyenneté romaine à tous les habitants libres de l'Empire. C’est une loi fondamentale de l’Empire romain tardif, qui pose les principes fondamentaux d’identité et de citoyenneté. Que raconte cet événement sur la Rome du IIIe siècle ? Avec Audrey Bertrand.",
+   "duree": 52,
+   "image": "https://api-cdn.arte.tv/img/v2/image/UmoFe37bkGFvhF6Kup6ymg/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-002-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-002-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-003-A",
+   "titre": "1816 - Frankenstein",
+   "sous_titre": "1816 - Frankenstein",
+   "resume": "La créature de Frankenstein, née de l’imagination de Mary Shelley durant l’été 1816 sur les bords du lac Léman, incarne notre hantise face à un progrès scientifique incontrôlé débouchant sur une déshumanisation du monde et de la vie. Comment un mythe fondateur de la modernité peut-il faire date ? Avec Jeanette Winterson.",
+   "duree": 53,
+   "image": "https://api-cdn.arte.tv/img/v2/image/JSxfsVTZe2xHCPmMZ9XPMF/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-003-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-003-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-004-A",
+   "titre": "1521 - La conquête de Mexico",
+   "sous_titre": "1521 - La conquête de Mexico",
+   "resume": "Le 13 août 1521, à l'issue d'un long siège, Tenochtitlán-Mexico, la capitale de l'Empire aztèque, tombe entre les mains d'Hernán Cortés. Le conquistador s'empare d'une des plus grandes villes du monde, pivot de la cosmogonie aztèque. Cette histoire n'est pas seulement une histoire du Mexique, c'est aussi celle de la mauvaise conscience européenne. Avec l'historien Romain Bertrand.",
+   "duree": 53,
+   "image": "https://api-cdn.arte.tv/img/v2/image/Sr6gJZCTTPiY2vnC9RjHTE/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-004-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-004-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-005-A",
+   "titre": "30 juin 1936 - Le discours d'Haïlé Sélassié à la SDN",
+   "sous_titre": "30 juin 1936 - Le discours d'Haïlé Sélassié à la SDN",
+   "resume": "En dénonçant l’invasion de son pays par l’Italie à la tribune de la Société des nations, le négus d’Éthiopie vient rappeler aux nations leurs engagements et leurs devoirs, au regard du droit international. Mais le cynisme des grandes puissances fait de la crise éthiopienne le laboratoire des renoncements politiques conduisant au pire. Comment enrayer la mécanique inéluctable qui mène à la guerre ?",
+   "duree": 53,
+   "image": "https://api-cdn.arte.tv/img/v2/image/xqq9ym3wrDMeWDFyp9sRXj/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-005-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-005-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-006-A",
+   "titre": "1720 - La faillite de Law",
+   "sous_titre": "1720 - La faillite de Law",
+   "resume": "La banqueroute du système financier imaginé par l’écossais John Law pour liquider la dette colossale laissée par le règne de Louis XIV est le premier grand krach de l’histoire européenne. Mais est-ce la faillite de la banque à billets qui fait date, ou ce qu’elle révèle du fonctionnement de la monarchie française en un moment crucial, celui de la Régence ? Avec l'historien et économiste Arnaud Ora",
+   "duree": 53,
+   "image": "https://api-cdn.arte.tv/img/v2/image/QNJNrm4z5qE2pgPKCo7oEJ/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-006-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-006-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-007-A",
+   "titre": "14 octobre 1066 - La bataille de Hastings",
+   "sous_titre": "14 octobre 1066 - La bataille de Hastings",
+   "resume": "À Hastings, le 14 octobre 1066, le sort de l'Europe a basculé. Cette bataille décisive est éclairée par un document exceptionnel : la \"tapisserie\" de Bayeux, qui permet de saisir l’expansion féodale des aristocraties normandes en Angleterre et en Sicile, mais aussi la fin du monde viking. Avec Martin Bostal.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/XK69Zi8TPtYCMTY9qLfHXk/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-007-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-007-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-008-A",
+   "titre": "1143 - La traduction du Coran",
+   "sous_titre": "1143 - La traduction du Coran",
+   "resume": "Lorsque Pierre le Vénérable, abbé de Cluny, à l'occasion d'un voyage en Espagne, commande la première traduction latine du livre sacré des musulmans, c’est pour mieux comprendre ce qu’il doit combattre. Voici l’histoire des croisades et des traductions en Méditerranée, à égale distance des mythes du choc des civilisations et de la tolérance andalouse. Avec les éclairages de l'historien John Tolan.",
+   "duree": 53,
+   "image": "https://api-cdn.arte.tv/img/v2/image/L6jdTiVNYwXNBvuYABBQhc/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-008-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-008-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-009-A",
+   "titre": "Le déluge",
+   "sous_titre": "Le déluge",
+   "resume": "Le déluge est le mythe de l'origine le plus partagé dans l'histoire de l'humanité. Il fait date dans l'histoire des hommes et sépare les temps en deux. Les découvertes archéologiques, telles que celles de George Smith au XIXe siècle, ont révélé des récits plus anciens que la Bible. Petit exercice de mythologie comparée.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/beEihLBK4oYdXjvTRvh9KL/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-009-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-009-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-010-A",
+   "titre": "1648 - La paix de Westphalie",
+   "sous_titre": "1648 - La paix de Westphalie",
+   "resume": "Le 24 octobre 1648 dans deux villes de Westphalie, Münster et Osnabrück, sont signés les traités qui mettent fin à la guerre de Trente Ans. Ces traités, en établissant des principes de souveraineté étatique et de liberté religieuse, sont considérés comme le fondement d'un nouvel ordre international, celui de l’Europe moderne.",
+   "duree": 53,
+   "image": "https://api-cdn.arte.tv/img/v2/image/nj2QLBqKuWVcFngCiDWKyC/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-010-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-010-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-011-A",
+   "titre": "1er juin 1310 - Marguerite Porete au bûcher",
+   "sous_titre": "1er juin 1310 - Marguerite Porete au bûcher",
+   "resume": "Mystique et béguine, Marguerite Porete est condamnée et exécutée par le feu à Paris en 1310 pour avoir écrit un livre jugé hérétique par l'Église. Dans le contexte des grands procès politiques de Philippe le Bel, l’exécution de Marguerite Porete est-il le prélude à la chasse aux sorcières ?",
+   "duree": 52,
+   "image": "https://api-cdn.arte.tv/img/v2/image/LjfwyqwQCGDx3d9hAeoQ2b/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-011-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-011-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "115019-012-A",
+   "titre": "1er janvier 1804 - L'indépendance d'Haïti",
+   "sous_titre": "1er janvier 1804 - L'indépendance d'Haïti",
+   "resume": "Le 1er janvier 1804 marque la fin de l'esclavage à Saint-Domingue, qui devient Haïti, séparant ainsi son histoire de sa puissance colonisatrice, la France. Et c’est bien ce qui fait date, non seulement dans l’histoire américaine ou dans l’histoire française, mais aussi dans l’histoire mondiale. Mais le prix de la liberté a été exorbitant, et le pays le paye encore aujourd’hui…",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/3UwG6rSkWxLwey2q2E6mmP/940x530",
+   "fin": "2028-12-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F115019-012-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/115019-012-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "Quand l'histoire fait dates",
+   "note": "Patrick Boucheron revient sur les grandes dates des manuels : 1492, 1789, Hiroshima…"
+  },
+  {
+   "id": "044397-001-A",
+   "titre": "14 : des armes et des mots (1/8)",
+   "sous_titre": "Le gouffre",
+   "resume": "Début août 1914, la guerre est déclarée. Marina Yurlova, 14 ans, part seule pour le front pour retrouver son père, un officier cosaque. L’artiste berlinoise Käthe Kollwitz et son mari Karl ne peuvent empêcher leur fils de 17 ans de s’engager dans l’armée. Le paysan autrichien Karl Kasser est mobilisé en dépit d’une blessure qui lui avait d’abord valu d’être exempté. Yves Congar, 10 ans, vit dans u",
+   "duree": 52,
+   "image": "https://api-cdn.arte.tv/img/v2/image/XbmyLrrmk5gUHvak7TeYC9/940x530",
+   "fin": "2029-09-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F044397-001-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/044397-001-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "14 : des armes et des mots",
+   "note": "La Grande Guerre racontée par quatorze destins, à travers lettres et journaux intimes."
+  },
+  {
+   "id": "044397-002-A",
+   "titre": "14 : des armes et des mots (2/8)",
+   "sous_titre": "L'assaut",
+   "resume": "Pour Charles Edward Montague, un Britannique de 48 ans, cette guerre est un face à face entre la barbarie allemande et la civilisation occidentale. Partie à la recherche de son père, Marina Yurlova fait la rencontre d’un autre officier cosaque, Kosjol, qui lui donne un uniforme et l’enrôle dans son régiment. où elle s’occupera des chevaux. Appelé à rejoindre le front franco-allemand, Louis Barthas",
+   "duree": 51,
+   "image": "https://api-cdn.arte.tv/img/v2/image/4Rp23HqESUfyjTL7BYCfV/940x530",
+   "fin": "2029-09-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F044397-002-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/044397-002-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "14 : des armes et des mots",
+   "note": "La Grande Guerre racontée par quatorze destins, à travers lettres et journaux intimes."
+  },
+  {
+   "id": "044397-003-A",
+   "titre": "14 : des armes et des mots (3/8)",
+   "sous_titre": "L'angoisse",
+   "resume": "Elfriede Kuhr vient prêter main-forte à sa grand-mère au camp de la Croix-Rouge installé dans la gare de Schneidemühl. Comme tant d’autres Écossaises, Sarah Mac Naughtan part au front afin d’y soutenir l’armée britannique. En avril 1915, la ville belge d’Ypres est le théâtre de la première attaque au gaz toxique de l’histoire. Marina Yurlova a été engagée comme enfant-soldat au sein d’une unité de",
+   "duree": 51,
+   "image": "https://api-cdn.arte.tv/img/v2/image/hvKBhbrjdCsDg39kVN3p2H/940x530",
+   "fin": "2029-09-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F044397-003-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/044397-003-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "14 : des armes et des mots",
+   "note": "La Grande Guerre racontée par quatorze destins, à travers lettres et journaux intimes."
+  },
+  {
+   "id": "044397-004-A",
+   "titre": "14 : des armes et des mots (4/8)",
+   "sous_titre": "La nostalgie",
+   "resume": "L’artiste Käthe Kollwitz a perdu son fils Peter, quelques jours seulement après le début de la guerre. Marie Pireaud, 24 ans, pense à son mari Paul et ne trouve de réconfort que dans ses lettres. Elfriede Kuhr fête son quatorzième anniversaire à Schneidemühl, où de jeunes pilotes sont formés afin d’être envoyés directement en mission au front. L'écrivain Ernst Jünger rencontre en secret la Françai",
+   "duree": 52,
+   "image": "https://api-cdn.arte.tv/img/v2/image/uyXbDaQ9hEwmmJf6WvahvH/940x530",
+   "fin": "2029-09-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F044397-004-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/044397-004-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "14 : des armes et des mots",
+   "note": "La Grande Guerre racontée par quatorze destins, à travers lettres et journaux intimes."
+  },
+  {
+   "id": "044397-005-A",
+   "titre": "14 : des armes et des mots (5/8)",
+   "sous_titre": "Le désastre",
+   "resume": "En 1916, l’unité du journaliste londonien Charles Edward Montague, maintenant âgé de 50 ans, est de celles appelées à combattre dans la Somme. À 16 ans, Marina Yurlova porte déjà la Croix de Saint-Georges, la plus prestigieuse décoration militaire octroyée par l’Empire russe. Vétéran de la Croix-Rouge, Sarah Mac Naughtan retourne en Russie. En chemin, elle assiste aux atrocités du génocide arménie",
+   "duree": 52,
+   "image": "https://api-cdn.arte.tv/img/v2/image/fUaJfBQd3nybp5MP9ZXV8h/940x530",
+   "fin": "2029-09-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F044397-005-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/044397-005-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "14 : des armes et des mots",
+   "note": "La Grande Guerre racontée par quatorze destins, à travers lettres et journaux intimes."
+  },
+  {
+   "id": "044397-006-A",
+   "titre": "14 : des armes et des mots (6/8)",
+   "sous_titre": "La patrie",
+   "resume": "L’Australienne Ethel Cooper est professeur de piano. Elle vit à Leipzig depuis de nombreuses années, mais la guerre fait d'elle une ennemie dans sa patrie d'adoption. L’Autrichien Karl Kasser, prisonnier des Russes, est jeté dans un train à destination de la Sibérie. En Angleterre, Gabrielle West, obligée de gagner son pain, elle est engagée comme cuisinière dans une usine d'armement. À Sedan, le ",
+   "duree": 50,
+   "image": "https://api-cdn.arte.tv/img/v2/image/X2pvJCShAJ4g5gRVgpFfV7/940x530",
+   "fin": "2029-09-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F044397-006-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/044397-006-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "14 : des armes et des mots",
+   "note": "La Grande Guerre racontée par quatorze destins, à travers lettres et journaux intimes."
+  },
+  {
+   "id": "044397-007-A",
+   "titre": "14 : des armes et des mots (7/8)",
+   "sous_titre": "L'insurrection",
+   "resume": "Avant-dernier épisode d'une bouleversante saga documentaire qui restitue le cataclysme de la Grande Guerre à travers quatorze destins singuliers, racontés par des lettres et des journaux intimes.",
+   "duree": 52,
+   "image": "https://api-cdn.arte.tv/img/v2/image/FPBMAUhz48uvUzMPmg5sFc/940x530",
+   "fin": "2029-09-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F044397-007-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/044397-007-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "14 : des armes et des mots",
+   "note": "La Grande Guerre racontée par quatorze destins, à travers lettres et journaux intimes."
+  },
+  {
+   "id": "044397-008-A",
+   "titre": "14 : des armes et des mots (8/8)",
+   "sous_titre": "Les ruines",
+   "resume": "Alors que son père est envoyé au travail forcé en Allemagne, Yves Congar vit la fin de la guerre dans la cave de sa maison. Ernst Jünger retourne en Allemagne quand la révolution éclate dans son pays. Trop vieux pour le service actif, Charles Edward Montague est chargé d’organiser des séances photo de prisonniers allemands pour la presse américaine. Marina Yurlova passe son 18e anniversaire dans u",
+   "duree": 52,
+   "image": "https://api-cdn.arte.tv/img/v2/image/wQ5Vo49L5XjZeZRTjsjNZB/940x530",
+   "fin": "2029-09-30",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F044397-008-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/044397-008-A/",
+   "source": "ARTE",
+   "matiere": "Histoire",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Documentaire",
+   "serie": "14 : des armes et des mots",
+   "note": "La Grande Guerre racontée par quatorze destins, à travers lettres et journaux intimes."
+  },
   {
    "id": "133177-011-A",
    "titre": "Pakistan : une puissance montante",
@@ -160,6 +564,386 @@
    "type": "Documentaire",
    "serie": "Le dessous des cartes",
    "note": "Le monde expliqué par les cartes, en 13 minutes."
+  },
+  {
+   "id": "080116-011-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "À la recherche d'Ulysse",
+   "resume": "Dix ans après le massacre de Troie par l’armée grecque, Zeus est seul sur l’Olympe, dans un palais vidé des dieux. Seule sa fille Athéna demeure à ses côtés. Elle tente de convaincre son père qu’il faut aider Ulysse, le dernier combattant grec à n’être pas rentré chez lui, à Ithaque. Là-bas, sa femme Pénélope subit la pression des prétendants qui rêvent de s’emparer du trône.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/qqEpacNR2zSMVFpQ68XzFL/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-011-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-011-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-012-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "L'homme qui défiait les Dieux",
+   "resume": "Retour dix ans plus tôt, alors que les guerriers grecs viennent d’anéantir Troie. Dévasté par cette guerre \"pour rien\", qui a fait tant de morts, Ulysse s’indigne contre les dieux, coupables d’avoir laissé faire ce carnage. Il ne veut plus qu’une chose : rentrer dans son royaume, l’île d’Ithaque.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/8QVvcwumDQxPqYuMUMwoC8/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-012-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-012-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-013-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "La malédiction du Cyclope",
+   "resume": "Ulysse et ses compagnons, enfermés dans la grotte du Cyclope, arrivent à s’enfuir par la ruse. Une fois à l’abri de son bateau, Ulysse laisse éclater sa colère et dévoile son nom au Cyclope, qui en appelle à son père, le dieu des mers Poséidon, pour le venger. Immédiatement, une tempête éclate.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/rRBJnirSL8HBN5GY3MJpEg/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-013-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-013-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-014-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "Circé, la magicienne",
+   "resume": "À Ithaque, Pénélope subit la présence des prétendants qui convoitent sa main et le trône de son mari Ulysse, disparu il y a plus de dix ans. Elle leur annonce qu'elle épousera l'un d'entre eux lorsqu'elle aura terminé le tissage d'un linceul pour le vieux Laërte, le père d'Ulysse.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/mmD4CNBoRFpQeyVFizJpmK/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-014-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-014-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-015-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "Le voyage aux Enfers",
+   "resume": "Un an est passé. Il est temps pour Ulysse et ses hommes de quitter l’île de la magicienne Circé et de rentrer à Ithaque. Pour cela, ils doivent aller rencontrer le devin Tiresias aux Enfers. Lui seul est capable de leur indiquer la suite de leur trajet. Ils partent donc au pays des Cimmériens où, après avoir fait un sacrifice pour attirer l’âme de Tirésias, ils sont bientôt assaillis par les spect",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/kVwFvVCP4oqKivnDTmSNpB/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-015-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-015-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-016-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "Le chant des sirènes",
+   "resume": "Fébrile et curieux, Ulysse s’enfonce enfin dans les profondeurs des Enfers où il rencontre les âmes des héros grecs qui se sont battus à ses côtés dans la cité de Troie. Agamemnon, d’abord, qui lui raconte sa terrible mort. Puis le héros Achille, dont on chantera encore longtemps les exploits.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/TWBYqU7kiXpAdwgasy96W8/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-016-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-016-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-017-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "Le châtiment de Zeus",
+   "resume": "La flotte d’Ulysse tente d’éviter Charybde, le monstre marin prêt à les avaler, mais Scylla, horrible créature à plusieurs têtes détruit trois de ses bateaux. La lutte contre ces assaillants est éprouvante, et les marins souhaitent enfin se reposer sur l’île d’Hélios qu’ils aperçoivent au loin.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/LqSPZSVReW3Y36v5L6dSWK/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-017-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-017-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-018-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "Cap sur Ithaque",
+   "resume": "Depuis sept ans, Ulysse partage avec Calypso des jours paisibles. Mais la nostalgie l’envahit. Sa femme, son fils, son île ne cessent de se rappeler à lui. Hermès, envoyé par Zeus, sous la pression d’Athéna, vient demander à Calypso de laisser le roi d’Ithaque partir. Mais Poséidon, le Dieu des mers, toujours obsédé par sa vengeance, détruit le bateau d’Ulysse qui se retrouve une nouvelle fois seu",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/BhqziKdMEFDqsBNKUTVmqf/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-018-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-018-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-019-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "La cicatrice du roi",
+   "resume": "Les prétendants, alertés par Mélantho, l’une des servantes de Pénélope, ont appris que la reine les avait dupés et décident de l’enfermer dans le gynécée. Pendant ce temps-là, Athéna apparaît face à Ulysse et lui apprend qu’il est enfin bien arrivé à Ithaque. La joie fait place à la colère contre celle qui l’a, selon lui, abandonné.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/e9HDb8i4Y4uufJcBEx5svj/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-019-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-019-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-020-A",
+   "titre": "Les grands mythes - L'Odyssée",
+   "sous_titre": "Le crépuscule des dieux",
+   "resume": "Pénélope est contrainte désormais de choisir un mari parmi les Prétendants. Elle leur propose une épreuve pour les départager : avec l’arc d’Ulysse, ils doivent remporter une épreuve d’adresse au tir à l’arc. Télémaque, puis les Prétendants s’y essaient sans succès, avant que le mendiant propose lui aussi de tenter sa chance. Il y parvient, et dévoile son véritable visage : il est Ulysse, le roi l",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/VetY8oiUywtGeug4QmZGRZ/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-020-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-020-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-001-A",
+   "titre": "Les grands mythes - L'Iliade (1/10)",
+   "sous_titre": "La pomme de la discorde",
+   "resume": "François Busnel revisite l’\"Iliade\", épopée homérique contant la guerre de Troie. Éris, la déesse de la Discorde, envoie sur l’Olympe une pomme d’or frappée de l’inscription \"Pour la plus belle\". Aphrodite, Héra et Athéna revendiquant ce titre, Zeus confie à Pâris, un mortel, le soin de trancher...",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/RrTgdEJhCJhZPHLrctvvgn/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-001-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-001-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-002-A",
+   "titre": "Les grands mythes - L'Iliade (2/10)",
+   "sous_titre": "L'heure des sacrifices",
+   "resume": "Conçue par François Busnel, la série documentaire qui revisite la mythologie grecque se penche sur la guerre de Troie. L'armée grecque, qui se prépare à voguer pour Troie, est bientôt rejointe par Ulysse, puis par Achille, deux rois qui ne voulaient pas faire cette guerre.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/XQpMRqvFUpVAJg8R6mr4XP/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-002-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-002-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-003-A",
+   "titre": "Les grands mythes - L'Iliade (3/10)",
+   "sous_titre": "La colère d'Achille",
+   "resume": "Après dix ans de guerre, Troie résiste toujours. Lorsqu'Achille apprend qu'Apollon sème la mort dans le camp grec parce qu'Agamemnon retient la fille de son grand prêtre, il exige du roi de Mycènes qu'il la libère. En échange, Agamemnon oblige Achille à se séparer de sa protégée. Fou de rage, Achille jure qu'il ne combattra plus…",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/tnVapiKZgPHuMSf9VwXmdA/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-003-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-003-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-004-A",
+   "titre": "Les grands mythes - L'Iliade (4/10)",
+   "sous_titre": "Le sang de la déesse",
+   "resume": "François Busnel revisite la mythologie grecque. Ménélas, le mari d'Hélène, et Pâris, qui lui a dérobé sa femme, s'affrontent en duel. Aphrodite sauve alors le second d'une mort certaine. Malgré la mise en garde de Zeus, les dieux se mêlent à la bataille. Athéna manipule le jeune Diomède, qui finit par blesser Aphrodite et le dieu de la guerre Arès.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/JJT4XuKeEVWkR8L3MswtNk/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-004-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-004-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-005-A",
+   "titre": "Les grands mythes - L'Iliade (5/10)",
+   "sous_titre": "Le glaive et la balance",
+   "resume": "Après les victoires grecques, les Troyens, aidés par Zeus, prennent le dessus. Même Hector, à Troie, reprend confiance. Les Grecs ont besoin de leur héros, le grand Achille. Si Agamemnon accepte de lui présenter ses excuses, Achille consentira-t-il à revenir au combat ?",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/6476Y3A4B5JbJNnPwhtgoT/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-005-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-005-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-006-A",
+   "titre": "Les grands mythes - L'Iliade (6/10)",
+   "sous_titre": "La ruse d'Héra",
+   "resume": "François Busnel revisite la mythologie grecque. Sans Achille, les Grecs perdent du terrain, et les rois sont blessés. Le mur qui protège leurs bateaux est brisé. Héra invente alors une ruse pour endormir Zeus et provoquer l'intervention de Poséidon. Le retour des Grecs est prodigieux, et Hector est tué par Achille.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/zGGfgb737YM27zedPVPQQD/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-006-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-006-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-007-A",
+   "titre": "Les grands mythes - L'Iliade (7/10)",
+   "sous_titre": "Patrocle et les Myrmidons",
+   "resume": "François Busnel revisite la mythologie grecque. Hector sauvé, les Troyens sont prêts à mettre le feu aux nefs des Grecs. Achille accepte alors que Patrocle, son ami d'enfance, conduise son armée à sa place. Après avoir repoussé les Troyens, Patrocle est tué par Hector. Désespéré, Achille jure de le venger.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/t5X28fUGzKFQyB3uep9LQ8/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-007-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-007-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-008-A",
+   "titre": "Les grands mythes - L'Iliade (8/10)",
+   "sous_titre": "La vengeance d'Achille",
+   "resume": "François Busnel revisite la mythologie grecque. Muni des armes sublimes d'Héphaïstos, Achille part venger Patrocle. De son côté, Hector rassure sa femme Andromaque, qui le supplie de ne pas combattre. Achille est incontrôlable. Devant le massacre, le fleuve Scamandre se révolte et emporte Achille dans ses flots. Le héros sera-t-il sauvé ?",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/w5RRfQNL8vYZNYFCtJVTH4/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-008-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-008-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-009-A",
+   "titre": "Les grands mythes - L'Iliade (9/10)",
+   "sous_titre": "Vaincre ou mourir",
+   "resume": "Les dieux s’affrontent tandis qu’Achille continue son massacre. Avec l’aide d’Athéna, ce dernier tue Hector et traîne son corps jusqu’au campement grec. Priam vient lui réclamer la dépouille de son fils. Ulysse a une idée pour enfin mettre un terme à cette guerre... François Busnel revisite la mythologie grecque.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/nJaNsM3G3MegegM4TatWGW/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-009-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-009-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
+  },
+  {
+   "id": "080116-010-A",
+   "titre": "Les grands mythes - L'Iliade (10/10)",
+   "sous_titre": "Le cheval de Troie",
+   "resume": "Les Troyens découvrent que les Grecs sont partis en laissant un cheval de bois sur le rivage. Priam décide de le rapporter dans la cité. À la nuit tombée, des guerriers grecs en sortent et massacrent les habitants. Au matin, Ulysse reprend la mer, sans aucun sentiment de triomphe... François Busnel revisite la mythologie grecque.",
+   "duree": 26,
+   "image": "https://api-cdn.arte.tv/img/v2/image/epocxBsR9iN5crsftQsNJB/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F080116-010-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/080116-010-A/",
+   "source": "ARTE",
+   "matiere": "Français et littérature",
+   "niveaux": [
+    "6e"
+   ],
+   "type": "Documentaire",
+   "serie": "Les grands mythes : L'Iliade et l'Odyssée",
+   "note": "La guerre de Troie et le retour d'Ulysse en animation, d'après Homère."
   },
   {
    "id": "133252-014-A",
@@ -452,6 +1236,64 @@
    "type": "Actualité",
    "serie": "Le dessous des cartes - L'essentiel",
    "note": "L'actualité géopolitique de la semaine en quatre minutes."
+  },
+  {
+   "id": "041958-000-A",
+   "titre": "Le goût des autres",
+   "sous_titre": "",
+   "resume": "Un industriel bourru s'éprend d'une comédienne... Le premier film d'Agnès Jaoui démonte les barrières culturelles avec tendresse et cruauté. Avec Jean-Pierre Bacri, Anne Alvaro, Gérard Lanvin, Alain Chabat et Agnès Jaoui.",
+   "duree": 107,
+   "image": "https://api-cdn.arte.tv/img/v2/image/WGyXM842W3gjGqZShpWEJF/940x530",
+   "fin": "2027-03-09",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F041958-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/041958-000-A/",
+   "source": "ARTE",
+   "matiere": "Films",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Film",
+   "serie": "Français et littérature",
+   "note": "Film en lien avec les programmes (français et littérature)."
+  },
+  {
+   "id": "127960-000-A",
+   "titre": "Flow",
+   "sous_titre": "",
+   "resume": "Dans un monde où les humains ont disparu, un petit matou noir, fuyant des inondations dévastatrices, se retrouve sur une embarcation de fortune peuplée d’animaux avec lesquels il va devoir collaborer pour survivre… Merveille d’animation, une odyssée sensorielle qui a remporté l’Oscar du meilleur film d’animation et un immense succès public.",
+   "duree": 81,
+   "image": "https://api-cdn.arte.tv/img/v2/image/jGtLNU4J853ywyMGUvceSD/940x530",
+   "fin": "2027-01-10",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127960-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/127960-000-A/",
+   "source": "ARTE",
+   "matiere": "Films",
+   "niveaux": [
+    "6e",
+    "5e"
+   ],
+   "type": "Film",
+   "serie": "Français et littérature",
+   "note": "Film en lien avec les programmes (français et littérature)."
+  },
+  {
+   "id": "036191-000-A",
+   "titre": "Le vieil homme et l'enfant",
+   "sous_titre": "",
+   "resume": "Pendant la Seconde Guerre mondiale, un petit garçon juif est placé chez un couple de personnes âgées, pétainistes et antisémites... Le premier film (quasi autobiographique) de Claude Berri, avec Michel Simon bouleversant.",
+   "duree": 84,
+   "image": "https://api-cdn.arte.tv/img/v2/image/cmU2LskMfjfD8N9Akn9Mfg/940x530",
+   "fin": "2027-03-15",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F036191-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/036191-000-A/",
+   "source": "ARTE",
+   "matiere": "Films",
+   "niveaux": [
+    "3e"
+   ],
+   "type": "Film",
+   "serie": "Histoire",
+   "note": "Film en lien avec les programmes (histoire)."
   },
   {
    "id": "130432-081-A",
@@ -932,451 +1774,7 @@
    "type": "Magazine",
    "serie": "Blow up",
    "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
-  },
-  {
-   "id": "133673-000-A",
-   "titre": "Feu! Chatterton dans la carrière Sarragan",
-   "sous_titre": "Passengers",
-   "resume": "Feu! Chatterton ajoute sa patte rock-pop, poétique et électrique à la collection \"Passengers\" : une session live unique, sans public, filmée au cœur de la carrière Sarragan, aux Baux-de-Provence.",
-   "duree": 48,
-   "image": "https://api-cdn.arte.tv/img/v2/image/KCbiuUaTkYg2CCPeeS6Cbj/940x530",
-   "fin": "2028-12-08",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133673-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/133673-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Passengers",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "127032-000-A",
-   "titre": "Hommage à David Bowie",
-   "sous_titre": "Heroes Never Die",
-   "resume": "The Molotovs, Anna Calvi feat. Isobel Waller-Bridge, Jeanne Added, Peter Doherty et Carl Barât, The Divine Comedy… En huit reprises intenses, la voix de Bowie résonne à travers celles d'artistes singuliers qui évoquent son immense influence sur leur musique.",
-   "duree": 52,
-   "image": "https://api-cdn.arte.tv/img/v2/image/8tmbBQY9BKXqmVJUpDsuGm/940x530",
-   "fin": "2027-02-15",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127032-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/127032-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Heroes Never Die",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "133230-000-A",
-   "titre": "Angus & Julia Stone",
-   "sous_titre": "ARTE Folk You au Château d'Hérouville",
-   "resume": "Propulsé par le tube “Big Jet Plane” au mi-temps des années 2000, le duo australien Angus & Julia Stone a profité du cadre luxuriant du château d’Hérouville pour un concert sensible et plein de vie au cœur du domaine.",
-   "duree": 64,
-   "image": "https://api-cdn.arte.tv/img/v2/image/VFi2HjTrCWKXXi8x7kBaZB/940x530",
-   "fin": "2028-12-13",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133230-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/133230-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "ARTE Folk You au Château d'Hérouville",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "130043-000-A",
-   "titre": "Jean-Michel Jarre",
-   "sous_titre": "Live in Sevilla",
-   "resume": "Jean-Michel Jarre dévoile un concert-spectacle immersif au cœur de la somptueuse Plaza de España de Séville, transformée en écrin scénique d’exception le temps d’une soirée.",
-   "duree": 92,
-   "image": "https://api-cdn.arte.tv/img/v2/image/dewX6XLJjVbcgkR3U2tak5/940x530",
-   "fin": "2027-12-14",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130043-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/130043-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Live in Sevilla",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "135157-000-A",
-   "titre": "Haendel : Le Messie",
-   "sous_titre": "Elbphilharmonie de Hambourg",
-   "resume": "En 1789, le mécène viennois Gottfried van Swieten confie à Mozart le soin d’écrire un arrangement de l’oratorio \"Le Messie\" de Haendel. Fidèle au goût musical de son époque, le compositeur autrichien étoffe l’instrumentation baroque sans pour autant gommer le caractère spirituel de cette œuvre. Haendel et son sens de la dramaturgie, Mozart et la richesse des timbres… Ce concert célèbre la rencontr",
-   "duree": 141,
-   "image": "https://api-cdn.arte.tv/img/v2/image/oLcWXtGR5UUkFHRUszYDsn/940x530",
-   "fin": "2027-02-06",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135157-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/135157-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Elbphilharmonie de Hambourg",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "135166-006-A",
-   "titre": "Imany",
-   "sous_titre": "Baloise Session 2026",
-   "resume": "Imany associe soul, folk et pop pour créer un son singulier. Avec sa voix chaude et rocailleuse, ses textes émouvants et sa présence scénique expressive, la chanteuse franco-comorienne séduit un public international. Depuis sa percée en 2016, elle convainc par sa polyvalence musicale et son intensité authentique.",
-   "duree": 76,
-   "image": "https://api-cdn.arte.tv/img/v2/image/q7HNM34Ddftv4GptnUwJDD/940x530",
-   "fin": "2027-03-30",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135166-006-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/135166-006-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Baloise Session 2026",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "131033-011-A",
-   "titre": "Benjamin Britten : War Requiem",
-   "sous_titre": "Avec Mirga Gražinytė-Tyla",
-   "resume": "Compositeur, pianiste et chef d’orchestre britannique, Benjamin Britten est l’un des musiciens les plus importants du XXe siècle. 2026 marquant le cinquantième anniversaire de sa disparition, la cheffe Mirga Gražinytė-Tyla lui rend un vibrant hommage aux côtés de l’Orchestre Philharmonique de Radio France.",
-   "duree": 87,
-   "image": "https://api-cdn.arte.tv/img/v2/image/D8zb4Zt3PapiuSQPcXUmbn/940x530",
-   "fin": "2030-11-29",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F131033-011-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/131033-011-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Avec Mirga Gražinytė-Tyla",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "134476-009-A",
-   "titre": "Fatoumata Diawara",
-   "sous_titre": "Festival de jazz de Leverkusen 2026",
-   "resume": "Originaire du Mali, la chanteuse, guitariste et comédienne Fatoumata Diawara mêle traditions musicales ouest-africaines, afrobeat et sonorités pop-rock. Sa carrière l'a menée des théâtres de Bamako et de Paris aux scènes internationales, aux côtés d'Herbie Hancock, de Dee Dee Bridgewater et de Mulatu Astatke.",
-   "duree": 68,
-   "image": "https://api-cdn.arte.tv/img/v2/image/4c2XKq2jtqHbSFANsDDgnZ/940x530",
-   "fin": "2027-02-24",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F134476-009-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/134476-009-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Festival de jazz de Leverkusen 2026",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "132676-000-A",
-   "titre": "Raye & guests",
-   "sous_titre": "Montreux Jazz Festival 2026",
-   "resume": "Pour ouvrir la 60e édition du Montreux Jazz Festival, la chanteuse Raye a invité nulle autre qu'Alicia Keys et Mark Ronson à la rejoindre sur scène le temps d'un concert unique, évoquant les artistes légendaires qui ont façonné la réputation du festival suisse.",
-   "duree": 115,
-   "image": "https://api-cdn.arte.tv/img/v2/image/ysRJqvRDWr2PhBSPwQ2X2h/940x530",
-   "fin": "2027-07-02",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F132676-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/132676-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Montreux Jazz Festival 2026",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "133234-006-A",
-   "titre": "Gaia Banfi",
-   "sous_titre": "Europavox Sessions 2026",
-   "resume": "Gaia Banfi tisse un univers entre chanson italienne, ambient et expérimentations électroniques. Une figure émergente de la scène art-pop italienne à découvrir à l’occasion du festival Europavox.",
-   "duree": 45,
-   "image": "https://api-cdn.arte.tv/img/v2/image/q95GLni38WUjckjNxaBvRB/940x530",
-   "fin": "2029-06-27",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133234-006-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/133234-006-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Europavox Sessions 2026",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "088454-001-F",
-   "titre": "Le \"Requiem\" de Mozart",
-   "sous_titre": "Festival d'Aix-en-Provence 2019",
-   "resume": "Au Festival d'Aix-en-Provence 2019, le chef d'orchestre Raphaël Pichon et le metteur en scène Romeo Castellucci proposent une vision ensorcelante de l'ultime chef-d'œuvre de Mozart : un rituel pour le repos des morts, mais aussi une célébration des forces de vie.",
-   "duree": 99,
-   "image": "https://api-cdn.arte.tv/img/v2/image/s8pTpC9tLr8JGhTurL295C/940x530",
-   "fin": "2027-01-01",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F088454-001-F&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/088454-001-F/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Festival d'Aix-en-Provence 2019",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "133234-003-A",
-   "titre": "Aby Coulibaly",
-   "sous_titre": "Europavox Sessions 2026",
-   "resume": "Entre néo-soul, R&B et influences pop, Aby Coulibaly développe un univers intime nourri par ses racines et son quotidien. Une trajectoire indépendante et sincère, qui après l’Irlande, vient faire vibrer le festival Europavox.",
-   "duree": 37,
-   "image": "https://api-cdn.arte.tv/img/v2/image/ma45RbB4ZNVWqVocgVXKsk/940x530",
-   "fin": "2029-06-25",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133234-003-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/133234-003-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Europavox Sessions 2026",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "133234-004-A",
-   "titre": "Super|tronica",
-   "sous_titre": "Europavox Sessions 2026",
-   "resume": "Fruit d’une rencontre entre le collectif auvergnat Super Parquet et les Lituaniens de Sutartronica, SUPER|TRONICA mêle polyphonies traditionnelles et musiques électroniques. Une création transfrontalière née à Clermont-Ferrand, qui illustre pleinement l’esprit de circulation culturelle porté par Europavox.",
-   "duree": 45,
-   "image": "https://api-cdn.arte.tv/img/v2/image/nggqXarCpbbYE6RNHU6ZMG/940x530",
-   "fin": "2029-06-26",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133234-004-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/133234-004-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Europavox Sessions 2026",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "131561-000-A",
-   "titre": "Grieg : Concerto pour piano en la mineur",
-   "sous_titre": "Nobuyuki Tsujii à Paris",
-   "resume": "Œuvre emblématique du romantisme nordique, le Concerto de Grieg déploie une énergie saisissante et un lyrisme intense. Dans le cadre d'europiano, sous la direction de Klaus Mäkelä, le pianiste Nobuyuki Tsujii en livre une interprétation à la fois virtuose et profondément habitée, entre élans passionnés et résonances populaires.",
-   "duree": 45,
-   "image": "https://api-cdn.arte.tv/img/v2/image/AX56omQSL957acQ5crHvNB/940x530",
-   "fin": "2027-03-20",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F131561-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/131561-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Nobuyuki Tsujii à Paris",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "124382-000-A",
-   "titre": "\"Requiem\" de Mozart à la basilique de la Sagrada Família",
-   "sous_titre": "",
-   "resume": "Quand un monument de la musique sacrée résonne dans un écrin architectural spectaculaire : l’Orchestre et le Choeur du Gran Teatre del Liceu livrent une interprétation grandiose du \"Requiem\" de Mozart entre les murs de la Sagrada Família de Barcelone.",
-   "duree": 48,
-   "image": "https://api-cdn.arte.tv/img/v2/image/Qt5NxfEYLFyArS7GSVihVC/940x530",
-   "fin": "2028-01-20",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F124382-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/124382-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "132141-001-A",
-   "titre": "China Moses",
-   "sous_titre": "Jazz sous les Pommiers 2026",
-   "resume": "Grande nouvelle : la très charismatique China Moses est de retour après un hiatus de huit ans loin des studios ! Au festival Jazz sous les Pommiers, elle se présente les bras chargés de nouveautés issues de It's Complicated…, son septième album.",
-   "duree": 74,
-   "image": "https://api-cdn.arte.tv/img/v2/image/KQacnGYT6qnP9DBfUobco/940x530",
-   "fin": "2028-05-07",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F132141-001-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/132141-001-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Jazz sous les Pommiers 2026",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "127507-004-A",
-   "titre": "Camille Yembe",
-   "sous_titre": "ARTE Concert Festival 2025",
-   "resume": "A l’aide d’une performance immersive spécialement pensée pour la salle immersive de la Gaîté Lyrique, Camille Yembe plonge le ARTE Concert Festival dans la pop sincère et obsédante de Plastique, son premier EP.",
-   "duree": 37,
-   "image": "https://api-cdn.arte.tv/img/v2/image/MwM4HJCdKfLSXZosvKAbGX/940x530",
-   "fin": "2027-04-23",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127507-004-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/127507-004-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "ARTE Concert Festival 2025",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "111070-000-A",
-   "titre": "Vivaldi et Mozart au Musée du Louvre",
-   "sous_titre": "",
-   "resume": "Sous la verrière de la cour Marly au musée du Louvre, les statues semblent prêter l’oreille au Concert de la Loge, à la beauté de son programme musical dédié à Vivaldi et Mozart sous l'impulsion du chef Julien Chauvin.",
-   "duree": 43,
-   "image": "https://api-cdn.arte.tv/img/v2/image/4777HrvRjSfC34sFtWjcg5/940x530",
-   "fin": "2028-04-29",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F111070-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/111070-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "127025-000-A",
-   "titre": "En masse, by Circa",
-   "sous_titre": "",
-   "resume": "Mêlant cirque contemporain et musique classique, la compagnie Circa livre un show ébouriffant sur des airs de Schubert et Stravinsky, dans l’écrin prestigieux de la Philharmonie de Paris.",
-   "duree": 84,
-   "image": "https://api-cdn.arte.tv/img/v2/image/QjJ8vdJUaHKD23tADdkqLY/940x530",
-   "fin": "2028-01-22",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127025-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/127025-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "127507-006-A",
-   "titre": "Baxter Dury",
-   "sous_titre": "ARTE Concert Festival 2025",
-   "resume": "Le dandy britannique Baxter Dury profite de son passage au ARTE Concert Festival 2025 pour interpréter avec son flegme légendaire ses plus grands tubes ainsi que quelques extraits de son neuvième album Allbarone.",
-   "duree": 78,
-   "image": "https://api-cdn.arte.tv/img/v2/image/x6jLZ9mvMxG239kYd6XoUo/940x530",
-   "fin": "2027-04-23",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127507-006-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/127507-006-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "ARTE Concert Festival 2025",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   }
  ],
- "erreurs": [
-  "Quand l'histoire fait dates : aucune vidéo disponible repérée",
-  "14 : des armes et des mots : aucune vidéo disponible repérée",
-  "Les grands mythes : L'Iliade et l'Odyssée : aucune vidéo disponible repérée"
- ]
+ "erreurs": []
 }
