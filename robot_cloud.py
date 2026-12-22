@@ -87,7 +87,7 @@ def titre_url(d):
     lien = ""
     for k in ("page", "url", "lien", "href"):
         v = minus.get(k)
-        if isinstance(v, str) and (v.startswith("/") or v.startswith("http")):
+        if isinstance(v, str) and v.startswith("/"):
             lien = v
             break
     ident = str(next((minus[k] for k in CLE_IDENT if minus.get(k)), titre))
