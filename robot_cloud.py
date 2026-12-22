@@ -16,7 +16,7 @@ RETIRES = {"histoires-merveilleuses"}
 CLE_TITRE = ("titre", "title", "nom", "name")
 CLE_IDENT = ("id", "url", "audio", "mp3", "embed", "page")
 CLE_DATE = ("date", "pubdate", "published", "publie", "pub", "created", "date_pub", "timestamp", "ts", "_ts")
-PAGES = {"videos": "/videos", "podcasts": "/podcasts"}
+PAGES = {"videos": "/#videos", "podcasts": "/#podcast"}
 
 
 def lire(chemin, defaut=None):
