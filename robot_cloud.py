@@ -16,6 +16,7 @@ RETIRES = {"histoires-merveilleuses"}
 CLE_TITRE = ("titre", "title", "nom", "name")
 CLE_IDENT = ("id", "url", "audio", "mp3", "embed", "page")
 CLE_DATE = ("date", "pubdate", "published", "publie", "pub", "created", "date_pub", "timestamp", "ts", "_ts")
+PAGES = {"videos": "/videos", "podcasts": "/podcasts"}
 
 
 def lire(chemin, defaut=None):
@@ -86,7 +87,7 @@ def titre_url(d):
     lien = ""
     for k in ("page", "url", "lien", "href"):
         v = minus.get(k)
-        if isinstance(v, str) and v.startswith("/"):
+        if isinstance(v, str) and (v.startswith("/") or v.startswith("http")):
             lien = v
             break
     ident = str(next((minus[k] for k in CLE_IDENT if minus.get(k)), titre))
@@ -106,7 +107,7 @@ def nouveautes():
             cle = f"{rub}|{ident}"
             if cle not in journal:
                 journal[cle] = today
-            out.append({"t": titre, "u": lien, "d": vraie_date(d) or journal[cle], "i": i})
+            out.append({"t": titre, "u": lien or PAGES[rub], "d": vraie_date(d) or journal[cle], "i": i})
         out.sort(key=lambda x: (x["d"], -x["i"]), reverse=True)
         sortie[rub] = [{k: v for k, v in x.items() if k != "i"} for x in out[:8]]
     ecrire("nouveautes_cache.json", journal)
