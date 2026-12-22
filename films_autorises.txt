@@ -1,0 +1,4 @@
+# Films que vous autorisez, même si le filtre automatique les écarte.
+# Écrivez le titre (ou un morceau du titre), un par ligne. Les lignes qui commencent par # sont ignorées.
+# Exemple :
+# La cité disparue
