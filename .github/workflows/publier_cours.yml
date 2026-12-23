@@ -11,6 +11,10 @@ on:
         description: "Ordre avant publication. Cours : classe|sequence|seance (ex. 3A|4|2 ; seance * = sequence entiere). Vie de classe : vdc|3A|fichier. Retrait : ajouter - devant. Vide = aucun"
         type: string
         default: ""
+      video:
+        description: "Video entre deux seances. Ajout : ajout|classe|sequence|apres_seance|identifiant|adresse YouTube|titre. Retrait : retrait|identifiant. Vide = aucun"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -94,11 +98,17 @@ jobs:
           VALIDER: ${{ inputs.valider }}
         run: python3 publication.py appliquer "$HOME/projet/suivi_seances.json" "$VALIDER" "$HOME/projet/vdc_publie.json"
 
+      - name: Enregistrer la video demandee
+        continue-on-error: true
+        env:
+          VIDEO: ${{ inputs.video }}
+        run: python3 inserer_videos.py ordre
+
       - name: Enregistrer l'etat de publication
         run: |
           git config user.name "robot-lestomacia"
           git config user.email "robot@users.noreply.github.com"
-          git add publication_etat.json vdc_etat.json
+          git add publication_etat.json vdc_etat.json videos_seances.json
           git diff --cached --quiet || git commit -m "Publication $(date -u +'%Y-%m-%d %H:%M') UTC"
           git pull --rebase
           git push
@@ -119,6 +129,10 @@ jobs:
       - name: Exporter le site
         working-directory: /home/runner/projet
         run: python lancer_export.py
+
+      - name: Inserer les videos entre les seances
+        continue-on-error: true
+        run: python3 inserer_videos.py inserer
 
       - name: Publier sur Cloudflare Pages
         if: ${{ inputs.publier }}
