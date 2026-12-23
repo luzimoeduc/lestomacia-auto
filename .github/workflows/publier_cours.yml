@@ -8,7 +8,7 @@ on:
         type: boolean
         default: false
       valider:
-        description: "Seance a valider avant publication : classe|sequence|seance (ex. 3A|4|2 ; seance * = toute la sequence). Vide = aucune"
+        description: "Ordre avant publication. Cours : classe|sequence|seance (ex. 3A|4|2 ; seance * = sequence entiere). Vie de classe : vdc|3A|fichier. Retrait : ajouter - devant. Vide = aucun"
         type: string
         default: ""
 
@@ -68,6 +68,10 @@ jobs:
           done
           du -sh "$HOME/cours" "$HOME/projet"
 
+      - name: Telecharger la vie de classe
+        run: |
+          rclone copy "od:cours/3e vie de classe" "$HOME/cours/3e vie de classe" --transfers 8 --stats 30s --stats-one-line || echo "Pas de dossier vie de classe"
+
       - name: Ecrire la configuration du robot
         run: |
           python3 - <<'PY'
@@ -85,16 +89,16 @@ jobs:
           json.dump(cfg, open(h + '/projet/config.json', 'w'), ensure_ascii=False, indent=2)
           PY
 
-      - name: Appliquer la publication par classe et par seance
+      - name: Appliquer la publication (cours et vie de classe)
         env:
           VALIDER: ${{ inputs.valider }}
-        run: python3 publication.py appliquer "$HOME/projet/suivi_seances.json" "$VALIDER"
+        run: python3 publication.py appliquer "$HOME/projet/suivi_seances.json" "$VALIDER" "$HOME/projet/vdc_publie.json"
 
       - name: Enregistrer l'etat de publication
         run: |
           git config user.name "robot-lestomacia"
           git config user.email "robot@users.noreply.github.com"
-          git add publication_etat.json
+          git add publication_etat.json vdc_etat.json
           git diff --cached --quiet || git commit -m "Publication $(date -u +'%Y-%m-%d %H:%M') UTC"
           git pull --rebase
           git push

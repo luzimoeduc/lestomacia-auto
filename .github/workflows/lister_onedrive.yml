@@ -33,12 +33,13 @@ jobs:
           printf '%s\n' "$RCLONE_CONFIG_TEXT" > ~/.config/rclone/rclone.conf
           rclone lsd od:cours
 
-      - name: Lister les cours de l'annee
+      - name: Lister les cours de l'annee et la vie de classe
         run: |
           for d in "3e/3e 2026-2027" "4e/4e 2026-2027" "6e/6e 2026-2027"; do
             n=$(echo "$d" | cut -c1-2)
             rclone lsjson -R --files-only --no-mimetype "od:cours/$d" > "/tmp/ls_$n.json"
           done
+          rclone lsjson -R --files-only --no-mimetype "od:cours/3e vie de classe/3e vdc 2026-2027" > /tmp/ls_vdc.json || echo "[]" > /tmp/ls_vdc.json
 
       - name: Construire le catalogue
         run: |
@@ -54,6 +55,7 @@ jobs:
               'genere': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'),
               'classes': {'3A': '3e', '3B': '3e', '4B': '4e', '4C': '4e', '6C': '6e'},
               'niveaux': {},
+              'vdc': {},
           }
           for niv in ('3e', '4e', '6e'):
               seqs = {}
@@ -71,8 +73,18 @@ jobs:
                   {'nom': k, 'fichiers': sorted(v, key=lambda f: f['n'].lower())}
                   for k, v in sorted(seqs.items(), key=lambda kv: sa(kv[0]))
               ]
+          fich = []
+          for it in json.load(open('/tmp/ls_vdc.json')):
+              p = it['Path']
+              parts = p.split('/')
+              if any(sa(x) in ('prive', 'anciens cours') or x.startswith(('.', '~')) for x in parts):
+                  continue
+              if os.path.splitext(p)[1].lower() not in EXT:
+                  continue
+              fich.append({'n': p, 'm': it['ModTime'][:10], 't': it['Size']})
+          sortie['vdc']['3A'] = sorted(fich, key=lambda f: f['n'].lower())
           json.dump(sortie, open('static/catalogue_cours.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-          print({k: sum(len(s['fichiers']) for s in v) for k, v in sortie['niveaux'].items()})
+          print({k: sum(len(s['fichiers']) for s in v) for k, v in sortie['niveaux'].items()}, 'vdc 3A :', len(fich))
           PY
 
       - name: Enregistrer le catalogue

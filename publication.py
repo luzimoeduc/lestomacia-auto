@@ -1,14 +1,19 @@
-# Publication par classe et par seance.
-# L'etat (sequences et seances visibles pour chaque classe) est dans publication_etat.json,
-# au meme format que suivi_seances.json du site. Il sert de reference : le workflow le copie
-# dans le projet avant l'export, apres avoir applique l'ordre eventuel.
-# Ordres : classe|sequence|seance  = valider ; -classe|sequence|seance = retirer ; seance * = sequence entiere.
+# Publication par classe et par seance, et vie de classe.
+# Etat des cours : publication_etat.json (meme format que suivi_seances.json du site).
+# Etat de la vie de classe : vdc_etat.json (meme format que vdc_publie.json du site : {classe: [fichiers]}).
+# Le workflow copie ces etats dans le projet avant l'export, apres avoir applique l'ordre eventuel.
+# Ordres :
+#   classe|sequence|seance      valider ; seance * = sequence entiere
+#   -classe|sequence|seance     retirer
+#   vdc|classe|fichier          publier un fichier de la vie de classe
+#   -vdc|classe|fichier         retirer un fichier de la vie de classe
 import json
 import os
 import sys
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 ETAT = os.path.join(ICI, 'publication_etat.json')
+ETAT_VDC = os.path.join(ICI, 'vdc_etat.json')
 VIDE = {'sequences_publiees': [], 'seances_publiees': [], 'derniere_seance': None}
 
 
@@ -66,25 +71,58 @@ def retirer(etat, classe, seq, seance):
         c['derniere_seance'] = c['seances_publiees'][-1] if c['seances_publiees'] else None
 
 
-def appliquer(suivi_projet, ordre):
+def vdc_valider(vdc, classe, rel):
+    liste = vdc.setdefault(classe, [])
+    if rel in liste:
+        print('Vie de classe %s : deja publie : %s' % (classe, rel))
+        return
+    liste.append(rel)
+    print('Vie de classe %s : publie : %s' % (classe, rel))
+
+
+def vdc_retirer(vdc, classe, rel):
+    liste = vdc.get(classe, [])
+    if rel not in liste:
+        print('Vie de classe %s : pas publie : %s' % (classe, rel))
+        return
+    vdc[classe] = [x for x in liste if x != rel]
+    print('Vie de classe %s : retire : %s' % (classe, rel))
+
+
+def appliquer(suivi_projet, ordre, vdc_projet=''):
     etat = lire(ETAT)
     if etat is None:
         etat = lire(suivi_projet) or {}
-        print('Etat initial repris de suivi_seances.json (OneDrive)')
+        print('Etat des cours repris de suivi_seances.json (OneDrive)')
+    vdc = lire(ETAT_VDC)
+    if vdc is None:
+        vdc = (lire(vdc_projet) if vdc_projet else None) or {}
+        print('Etat de la vie de classe repris de vdc_publie.json (OneDrive) ou vide')
     ordre = (ordre or '').strip()
     retrait = ordre.startswith('-')
-    p = ordre.lstrip('-').split('|') if ordre else []
-    if len(p) == 3:
-        (retirer if retrait else valider)(etat, p[0].strip().upper(), p[1], p[2])
-    elif ordre:
-        print('Ordre ignore (format [-]classe|sequence|seance attendu) : %s' % ordre)
+    o = ordre.lstrip('-')
+    if o.lower().startswith('vdc|'):
+        p = o.split('|', 2)
+        if len(p) == 3:
+            (vdc_retirer if retrait else vdc_valider)(vdc, p[1].strip().upper(), p[2].strip())
+        else:
+            print('Ordre ignore (format [-]vdc|classe|fichier attendu) : %s' % ordre)
+    else:
+        p = o.split('|') if o else []
+        if len(p) == 3:
+            (retirer if retrait else valider)(etat, p[0].strip().upper(), p[1], p[2])
+        elif ordre:
+            print('Ordre ignore (format [-]classe|sequence|seance attendu) : %s' % ordre)
     ecrire(ETAT, etat)
     ecrire(suivi_projet, etat)
-    print('Etat de publication ecrit pour : %s' % ', '.join(sorted(etat)))
+    ecrire(ETAT_VDC, vdc)
+    if vdc_projet:
+        ecrire(vdc_projet, vdc)
+    print('Etat ecrit : cours pour %s ; vie de classe pour %s' % (', '.join(sorted(etat)), ', '.join(sorted(vdc)) or 'aucune classe'))
 
 
 if __name__ == '__main__':
     if len(sys.argv) > 2 and sys.argv[1] == 'appliquer':
-        appliquer(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else '')
+        appliquer(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else '', sys.argv[4] if len(sys.argv) > 4 else '')
     else:
-        print('usage : appliquer <suivi_seances.json du projet> [[-]classe|sequence|seance]')
+        print('usage : appliquer <suivi_seances.json> [ordre] [vdc_publie.json]')
