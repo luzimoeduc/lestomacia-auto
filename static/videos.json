@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T13:20:45+00:00",
+ "maj": "2026-12-23T19:12:52+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -454,6 +454,66 @@
    "note": "L'actualité géopolitique de la semaine en quatre minutes."
   },
   {
+   "id": "130432-083-A",
+   "titre": "Les B.O. de Shirley MacLaine",
+   "sous_titre": "Blow up",
+   "resume": "Et si l'on terminait cette année 2026 avec l'immense Shirley MacLaine ? Et c'est Thierry Jousse qui nous en parle, en musiques...",
+   "duree": 15,
+   "image": "https://api-cdn.arte.tv/img/v2/image/t5mYRPzRe9f2ZXo5i6tJz8/940x530",
+   "fin": "2029-12-23",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-083-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/130432-083-A/",
+   "source": "ARTE",
+   "matiere": "Blow Up",
+   "niveaux": [
+    "4e",
+    "3e"
+   ],
+   "type": "Magazine",
+   "serie": "Blow up",
+   "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
+  },
+  {
+   "id": "130432-084-A",
+   "titre": "Michael Caine par Laetitia Masson",
+   "sous_titre": "Blow up",
+   "resume": "Disparu il y a quelques semaines, Michael Caine a inspiré à la cinéaste Laetitia Masson une lettre posthume, un film, un ovni...",
+   "duree": 15,
+   "image": "https://api-cdn.arte.tv/img/v2/image/W7pzUYTBLYacsGRtsVb7aZ/940x530",
+   "fin": "2029-12-24",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-084-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/130432-084-A/",
+   "source": "ARTE",
+   "matiere": "Blow Up",
+   "niveaux": [
+    "4e",
+    "3e"
+   ],
+   "type": "Magazine",
+   "serie": "Blow up",
+   "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
+  },
+  {
+   "id": "130432-085-A",
+   "titre": "Merry vorkapich !",
+   "sous_titre": "Blow up",
+   "resume": "En cette période de fêtes de fin d’année, notre inéluctable Trufo a décidé de nous dire tout sur le vorkapich.",
+   "duree": 9,
+   "image": "https://api-cdn.arte.tv/img/v2/image/hmSFycj3n4oKARNyZhk3tn/940x530",
+   "fin": "2029-12-23",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-085-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/130432-085-A/",
+   "source": "ARTE",
+   "matiere": "Blow Up",
+   "niveaux": [
+    "4e",
+    "3e"
+   ],
+   "type": "Magazine",
+   "serie": "Blow up",
+   "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
+  },
+  {
    "id": "130432-081-A",
    "titre": "Génération Timothée Chalamet",
    "sous_titre": "Blow up",
@@ -794,66 +854,6 @@
    "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
   },
   {
-   "id": "130432-071-A",
-   "titre": "Les B.O. de Jacques Rozier",
-   "sous_titre": "Blow up",
-   "resume": "Autre célébration cette semaine dans \"Blow up\" : le centenaire de Jacques Rozier. Et c'est Thierry Jousse qui nous remémore la filmographie du cinéaste français en se concentrant notamment sur ses bandes originales...",
-   "duree": 9,
-   "image": "https://api-cdn.arte.tv/img/v2/image/unxV7d7gB5zrMUBuJUY3zJ/940x530",
-   "fin": "2029-11-11",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-071-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/130432-071-A/",
-   "source": "ARTE",
-   "matiere": "Blow Up",
-   "niveaux": [
-    "4e",
-    "3e"
-   ],
-   "type": "Magazine",
-   "serie": "Blow up",
-   "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
-  },
-  {
-   "id": "130432-069-A",
-   "titre": "C'est quoi Julianne Moore ?",
-   "sous_titre": "Blow up",
-   "resume": "La ressortie toute récente en salles et en Blu-Ray 4K UHD de \"Safe\" de Todd Haynes avec Julianne Moore dans l’un de ses plus grands rôles, nous a donné envie de revenir sur la prestigieuse carrière de l’actrice américaine en dix petite madeleines.",
-   "duree": 23,
-   "image": "https://api-cdn.arte.tv/img/v2/image/v9HWwQCDqzEP54AYswMA8b/940x530",
-   "fin": "2029-11-05",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-069-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/130432-069-A/",
-   "source": "ARTE",
-   "matiere": "Blow Up",
-   "niveaux": [
-    "4e",
-    "3e"
-   ],
-   "type": "Magazine",
-   "serie": "Blow up",
-   "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
-  },
-  {
-   "id": "130432-068-A",
-   "titre": "Les génériques de Kathryn Bigelow",
-   "sous_titre": "Blow up",
-   "resume": "Cela fait longtemps que l'on ne vous avait pas parlé de Kathryn Bigelow dans \"Blow up\". Alors laissons la parole à Alexandre Vuillaume-Tylski, qui lui consacre sa nouvelle chronique sur les génériques de films...",
-   "duree": 11,
-   "image": "https://api-cdn.arte.tv/img/v2/image/fDznzitAWytVGPBfHvgaLU/940x530",
-   "fin": "2029-11-04",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-068-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/130432-068-A/",
-   "source": "ARTE",
-   "matiere": "Blow Up",
-   "niveaux": [
-    "4e",
-    "3e"
-   ],
-   "type": "Magazine",
-   "serie": "Blow up",
-   "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
-  },
-  {
    "id": "130432-067-A",
    "titre": "L'année 1996 au cinéma",
    "sous_titre": "Blow up",
@@ -1000,6 +1000,28 @@
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
+   "id": "135157-000-A",
+   "titre": "Haendel : Le Messie",
+   "sous_titre": "Elbphilharmonie de Hambourg",
+   "resume": "En 1789, le mécène viennois Gottfried van Swieten confie à Mozart le soin d’écrire un arrangement de l’oratorio \"Le Messie\" de Haendel. Fidèle au goût musical de son époque, le compositeur autrichien étoffe l’instrumentation baroque sans pour autant gommer le caractère spirituel de cette œuvre. Haendel et son sens de la dramaturgie, Mozart et la richesse des timbres… Ce concert célèbre la rencontr",
+   "duree": 141,
+   "image": "https://api-cdn.arte.tv/img/v2/image/PwC2g5awNngpZCnuct3Xt9/940x530",
+   "fin": "2027-02-06",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135157-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/135157-000-A/",
+   "source": "ARTE",
+   "matiere": "Musique",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Concert",
+   "serie": "Elbphilharmonie de Hambourg",
+   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
+  },
+  {
    "id": "127032-000-A",
    "titre": "Hommage à David Bowie",
    "sous_titre": "Heroes Never Die",
@@ -1063,72 +1085,6 @@
    ],
    "type": "Concert",
    "serie": "Live in Sevilla",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "135157-000-A",
-   "titre": "Haendel : Le Messie",
-   "sous_titre": "Elbphilharmonie de Hambourg",
-   "resume": "En 1789, le mécène viennois Gottfried van Swieten confie à Mozart le soin d’écrire un arrangement de l’oratorio \"Le Messie\" de Haendel. Fidèle au goût musical de son époque, le compositeur autrichien étoffe l’instrumentation baroque sans pour autant gommer le caractère spirituel de cette œuvre. Haendel et son sens de la dramaturgie, Mozart et la richesse des timbres… Ce concert célèbre la rencontr",
-   "duree": 141,
-   "image": "https://api-cdn.arte.tv/img/v2/image/PwC2g5awNngpZCnuct3Xt9/940x530",
-   "fin": "2027-02-06",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135157-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/135157-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Elbphilharmonie de Hambourg",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "135166-006-A",
-   "titre": "Imany",
-   "sous_titre": "Baloise Session 2026",
-   "resume": "Imany associe soul, folk et pop pour créer un son singulier. Avec sa voix chaude et rocailleuse, ses textes émouvants et sa présence scénique expressive, la chanteuse franco-comorienne séduit un public international. Depuis sa percée en 2016, elle convainc par sa polyvalence musicale et son intensité authentique.",
-   "duree": 76,
-   "image": "https://api-cdn.arte.tv/img/v2/image/q7HNM34Ddftv4GptnUwJDD/940x530",
-   "fin": "2027-03-30",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135166-006-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/135166-006-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Baloise Session 2026",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "131033-011-A",
-   "titre": "Benjamin Britten : War Requiem",
-   "sous_titre": "Avec Mirga Gražinytė-Tyla",
-   "resume": "Compositeur, pianiste et chef d’orchestre britannique, Benjamin Britten est l’un des musiciens les plus importants du XXe siècle. 2026 marquant le cinquantième anniversaire de sa disparition, la cheffe Mirga Gražinytė-Tyla lui rend un vibrant hommage aux côtés de l’Orchestre Philharmonique de Radio France.",
-   "duree": 87,
-   "image": "https://api-cdn.arte.tv/img/v2/image/D8zb4Zt3PapiuSQPcXUmbn/940x530",
-   "fin": "2030-11-29",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F131033-011-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/131033-011-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Avec Mirga Gražinytė-Tyla",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {

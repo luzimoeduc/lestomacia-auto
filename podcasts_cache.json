@@ -2016,13 +2016,13 @@
   "audio": "https://media.radiofrance-podcast.net/podcast09/25670-22.05.2025-ITEMA_24144573-2025F54301E0008-NET_MFI_B9E9D1D6-E285-4F89-930E-74F77FBFFDB5-27.m4a"
  },
  "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280": {
-  "titre": "ETRE ET SAVOIR, le magazine de l'éducation du mercredi 23 décembre 2026",
+  "titre": "Faut-il cesser de gronder nos enfants ?/À quoi sert le Père Noël (pour les enfants et les parents)?",
   "serie": "",
   "date": "2026-12-23T13:00:00.000Z",
-  "resume": "",
-  "duree": "",
+  "resume": "Comment appréhender la colère des enfants et la frustration au quotidien ? Gisèle George et Antoine Guedeney partagent leur expertise dans une première partie d'émission. Puis, Grégory Michel nous aide à comprendre la véritable fonction du Père Noël dans l'imaginaire des enfants.",
+  "duree": "59 min",
   "url": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280",
-  "audio": ""
+  "audio": "https://media.radiofrance-podcast.net/podcast09/27436-23.12.2026-ITEMA_24804615-2026C14993E0004-NET_MFC_A8A13F46-AEB1-4770-9F52-39687F38F583-25-8da10efede9b3b0cac697d701471c910.m4a"
  },
  "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-16-decembre-2026-7016695": {
   "titre": "Si présente dans l’enfance, la honte a-t-elle une fonction? / Les bébés au musée",
@@ -2068,15 +2068,6 @@
   "duree": "60 min",
   "url": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-18-novembre-2026-9588601",
   "audio": "https://media.radiofrance-podcast.net/podcast09/27436-18.11.2026-ITEMA_24757604-2026C14993S0322-NET_MFC_52E20754-57CE-4027-A2EC-19F5AC95F041-25-95a0c140542d9dcb5a0e4b4ac489878c.m4a"
- },
- "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-11-novembre-2026-1973634": {
-  "titre": "Quel sens donner aux commémorations de la Première Guerre mondiale à l'école ? / Comprendre la politisation de la Gen Z",
-  "serie": "",
-  "date": "2026-11-11T13:00:00.000Z",
-  "resume": "Dans une première partie, Louise Tourret s'entretient avec l'historien Emmanuel Saint-Fuscien au sujet de l'instauration d'une nouvelle cérémonie d'hommage aux morts pour la France dans les établissements scolaires. Puis Lennie Stern examine les nouvelles formes d'engagement de la génération Z.",
-  "duree": "59 min",
-  "url": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-11-novembre-2026-1973634",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/27436-11.11.2026-ITEMA_24748059-2026C14993S0315-NET_MFC_D3FAA000-C1C6-4BFB-95BA-962FE1E972E4-25-e48fea532debb25704b8aa20ab61ebb3.m4a"
  },
  "https://www.radiofrance.fr/franceinfo/podcasts/ukraine-une-jeunesse-dans-la-guerre/kiev-l-envie-de-vivre-1-5-9282057": {
   "titre": "Ukraine, une jeunesse dans la guerre : Kiev, l’envie de vivre (1/5)",
@@ -2689,5 +2680,14 @@
   "duree": "7 min",
   "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-3-le-val-sans-retour-7402712",
   "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0010-ITE_00159949_RSCE-25-68e9281551aeb36500c75feba0db9e04.m4a"
+ },
+ "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631": {
+  "titre": "Le Festin magique",
+  "serie": "Contes et merveilles de Brocéliande",
+  "date": "2026-06-16T08:02:00.000Z",
+  "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 4/6 : Le Festin magique. Une série inédite proposée par France Musique. Écoutez Le Festin magique, et découvrez nos podcasts en ligne.",
+  "duree": "8 min",
+  "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0011-ITE_00159950_RSCE-25-a909fa41fdd6bd706dced1dcb83feaf0.m4a"
  }
 }

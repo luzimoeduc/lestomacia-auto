@@ -2,6 +2,27 @@
  "genere": "2026-12-23",
  "videos": [
   {
+   "t": "Les B.O. de Shirley MacLaine — Blow up",
+   "d": "2026-12-23",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-083-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/130432-083-A/"
+  },
+  {
+   "t": "Michael Caine par Laetitia Masson — Blow up",
+   "d": "2026-12-23",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-084-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/130432-084-A/"
+  },
+  {
+   "t": "Merry vorkapich ! — Blow up",
+   "d": "2026-12-23",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-085-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/130432-085-A/"
+  },
+  {
    "t": "Eastwood Symphonic : une affaire de famille",
    "d": "2026-12-23",
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
@@ -14,20 +35,6 @@
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135734-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/135734-000-A/"
-  },
-  {
-   "t": "Imany — Baloise Session 2026",
-   "d": "2026-12-22",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135166-006-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/135166-006-A/"
-  },
-  {
-   "t": "Benjamin Britten : War Requiem — Avec Mirga Gražinytė-Tyla",
-   "d": "2026-12-22",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F131033-011-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/131033-011-A/"
   },
   {
    "t": "Vivaldi et Mozart au Musée du Louvre",
@@ -49,13 +56,6 @@
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127507-006-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/127507-006-A/"
-  },
-  {
-   "t": "2026 : une année contrastée",
-   "d": "2026-12-19",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126925-172-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/126925-172-A/"
   }
  ],
  "podcasts": [
@@ -66,8 +66,9 @@
    "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726"
   },
   {
-   "t": "ETRE ET SAVOIR, le magazine de l'éducation du mercredi 23 décembre 2026",
+   "t": "Faut-il cesser de gronder nos enfants ?/À quoi sert le Père Noël (pour les enfants et les parents)?",
    "d": "2026-12-23",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27436-23.12.2026-ITEMA_24804615-2026C14993E0004-NET_MFC_A8A13F46-AEB1-4770-9F52-39687F38F583-25-8da10efede9b3b0cac697d701471c910.m4a",
    "x": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280"
   },
   {

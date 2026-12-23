@@ -4044,5 +4044,75 @@
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/112249-000-A/"
   }
+ },
+ "130432-083-A": {
+  "_ts": 1798053169.7260616,
+  "v": {
+   "id": "130432-083-A",
+   "titre": "Les B.O. de Shirley MacLaine",
+   "sous_titre": "Blow up",
+   "resume": "Et si l'on terminait cette année 2026 avec l'immense Shirley MacLaine ? Et c'est Thierry Jousse qui nous en parle, en musiques...",
+   "duree": 15,
+   "image": "https://api-cdn.arte.tv/img/v2/image/t5mYRPzRe9f2ZXo5i6tJz8/940x530",
+   "fin": "2029-12-23",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-083-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/130432-083-A/"
+  }
+ },
+ "130432-084-A": {
+  "_ts": 1798053170.51866,
+  "v": {
+   "id": "130432-084-A",
+   "titre": "Michael Caine par Laetitia Masson",
+   "sous_titre": "Blow up",
+   "resume": "Disparu il y a quelques semaines, Michael Caine a inspiré à la cinéaste Laetitia Masson une lettre posthume, un film, un ovni...",
+   "duree": 15,
+   "image": "https://api-cdn.arte.tv/img/v2/image/W7pzUYTBLYacsGRtsVb7aZ/940x530",
+   "fin": "2029-12-24",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-084-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/130432-084-A/"
+  }
+ },
+ "130432-085-A": {
+  "_ts": 1798053171.2675369,
+  "v": {
+   "id": "130432-085-A",
+   "titre": "Merry vorkapich !",
+   "sous_titre": "Blow up",
+   "resume": "En cette période de fêtes de fin d’année, notre inéluctable Trufo a décidé de nous dire tout sur le vorkapich.",
+   "duree": 9,
+   "image": "https://api-cdn.arte.tv/img/v2/image/hmSFycj3n4oKARNyZhk3tn/940x530",
+   "fin": "2029-12-23",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-085-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/130432-085-A/"
+  }
+ },
+ "126484-039-A": {
+  "_ts": 1798053189.4623115,
+  "v": {
+   "id": "126484-039-A",
+   "titre": "Tracks",
+   "sous_titre": "Jeux anticapitalistes : changer les règles pour changer le monde",
+   "resume": "Peut-on changer le monde en changeant les règles des jeux ? Accumulation des ressources, conquête de territoires… De GTA VI à Catan, de nombreux jeux - vidéo ou de plateau - reproduisent les mécanismes du libéralisme économique et de l’impérialisme occidental. Mais certains développeurs veulent changer la donne. Tracks s’invite à Games Transformed, un festival de jeux anticapitalistes.",
+   "duree": 19,
+   "image": "https://api-cdn.arte.tv/img/v2/image/sAj6DXgPHNBcGFgnrtTQBk/940x530",
+   "fin": "2029-12-23",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-039-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/126484-039-A/"
+  }
+ },
+ "126484-060-A": {
+  "_ts": 1798053193.3747594,
+  "v": {
+   "id": "126484-060-A",
+   "titre": "Tracks",
+   "sous_titre": "Raï new gen : comment la diaspora transforme l’héritage algérien",
+   "resume": "La musique la plus emblématique de l'Algérie, c’est le raï. Symbole de liberté et musique du peuple, elle permet d’aborder les sujets les plus tabous depuis près d’un siècle. Aujourd'hui, les jeunes artistes de la diaspora s’en emparent pour faire vivre et réactualiser son héritage. \"Tracks\" part à la rencontre des visages de ce rai new gen : Losez, Zouj, Leila Moon, Mystique, 3headedmamba, Cheikh",
+   "duree": 22,
+   "image": "https://api-cdn.arte.tv/img/v2/image/T9nWGsSsYDqP52BiWfpNQk/940x530",
+   "fin": "2029-05-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-060-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/126484-060-A/"
+  }
  }
 }

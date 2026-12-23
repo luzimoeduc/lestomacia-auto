@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T13:20:45+00:00",
+ "maj": "2026-12-23T19:12:52+00:00",
  "videos": [
   {
    "id": "130517-016-A",
@@ -11,6 +11,19 @@
    "fin": "2031-11-18",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130517-016-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/130517-016-A/",
+   "source": "ARTE",
+   "type": "Culture"
+  },
+  {
+   "id": "126484-039-A",
+   "titre": "Tracks",
+   "sous_titre": "Jeux anticapitalistes : changer les règles pour changer le monde",
+   "resume": "Peut-on changer le monde en changeant les règles des jeux ? Accumulation des ressources, conquête de territoires… De GTA VI à Catan, de nombreux jeux - vidéo ou de plateau - reproduisent les mécanismes du libéralisme économique et de l’impérialisme occidental. Mais certains développeurs veulent changer la donne. Tracks s’invite à Games Transformed, un festival de jeux anticapitalistes.",
+   "duree": 19,
+   "image": "https://api-cdn.arte.tv/img/v2/image/sAj6DXgPHNBcGFgnrtTQBk/940x530",
+   "fin": "2029-12-23",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-039-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/126484-039-A/",
    "source": "ARTE",
    "type": "Culture"
   },
@@ -158,19 +171,6 @@
    "type": "Culture"
   },
   {
-   "id": "113610-000-A",
-   "titre": "Frères et sœurs pour la vie",
-   "sous_titre": "",
-   "resume": "Dans certaines fratries, unies par un lien puissant, la proximité des uns et des autres stimule la créativité. Cinq duos de célébrités se livrent ici sur leur relation avec un frère ou une soeur et sur le bénéfice qu'ils en tirent dans leur processus créatif.",
-   "duree": 52,
-   "image": "https://api-cdn.arte.tv/img/v2/image/xmm6L3q9SRpkzf7eyQaSnR/940x530",
-   "fin": "2027-01-30",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F113610-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/113610-000-A/",
-   "source": "ARTE",
-   "type": "Culture"
-  },
-  {
    "id": "126484-054-A",
    "titre": "Tracks",
    "sous_titre": "La recette du son explosif du Ezra Collective",
@@ -262,19 +262,6 @@
    "type": "Culture"
   },
   {
-   "id": "126484-037-A",
-   "titre": "Tracks",
-   "sous_titre": "Le roller quad à l'assaut des rues de Londres",
-   "resume": "Depuis la pandémie de Covid-19, le \"roller quad\" - aussi appelé patin à roulettes - revient en force dans la capitale britannique. Dans une ville frappée par la gentrification, des jeunes se réapproprient les parkings et les rues de Londres pour en faire des pistes de “roller quad”. \"Tracks\" est allé rouler en ville aux côtés de ceux qui font revivre cette discipline.",
-   "duree": 17,
-   "image": "https://api-cdn.arte.tv/img/v2/image/CgBoL3NmpBjxEdEWEbH77V/940x530",
-   "fin": "2029-09-03",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-037-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-037-A/",
-   "source": "ARTE",
-   "type": "Culture"
-  },
-  {
    "id": "126484-003-A",
    "titre": "Tracks",
    "sous_titre": "Faut-il réapprendre à écouter de la musique ?",
@@ -310,6 +297,19 @@
    "fin": "2031-07-01",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130517-008-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/130517-008-A/",
+   "source": "ARTE",
+   "type": "Culture"
+  },
+  {
+   "id": "126484-060-A",
+   "titre": "Tracks",
+   "sous_titre": "Raï new gen : comment la diaspora transforme l’héritage algérien",
+   "resume": "La musique la plus emblématique de l'Algérie, c’est le raï. Symbole de liberté et musique du peuple, elle permet d’aborder les sujets les plus tabous depuis près d’un siècle. Aujourd'hui, les jeunes artistes de la diaspora s’en emparent pour faire vivre et réactualiser son héritage. \"Tracks\" part à la rencontre des visages de ce rai new gen : Losez, Zouj, Leila Moon, Mystique, 3headedmamba, Cheikh",
+   "duree": 22,
+   "image": "https://api-cdn.arte.tv/img/v2/image/T9nWGsSsYDqP52BiWfpNQk/940x530",
+   "fin": "2029-05-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-060-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/126484-060-A/",
    "source": "ARTE",
    "type": "Culture"
   }
