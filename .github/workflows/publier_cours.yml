@@ -8,7 +8,7 @@ on:
         type: boolean
         default: false
       valider:
-        description: "Seance a valider avant publication : niveau|sequence|groupe (ex. 3e|Sequence 3|S2, groupe * = toute la sequence). Vide = aucune"
+        description: "Seance a valider avant publication : classe|sequence|seance (ex. 3A|4|2 ; seance * = toute la sequence). Vide = aucune"
         type: string
         default: ""
 
@@ -85,10 +85,10 @@ jobs:
           json.dump(cfg, open(h + '/projet/config.json', 'w'), ensure_ascii=False, indent=2)
           PY
 
-      - name: Appliquer la publication par seance
+      - name: Appliquer la publication par classe et par seance
         env:
           VALIDER: ${{ inputs.valider }}
-        run: python3 publication.py appliquer "$HOME/cours" "$HOME/projet/masques.txt" "$VALIDER"
+        run: python3 publication.py appliquer "$HOME/projet/suivi_seances.json" "$VALIDER"
 
       - name: Enregistrer l'etat de publication
         run: |

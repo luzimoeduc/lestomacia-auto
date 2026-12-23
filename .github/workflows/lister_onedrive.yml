@@ -75,14 +75,11 @@ jobs:
           print({k: sum(len(s['fichiers']) for s in v) for k, v in sortie['niveaux'].items()})
           PY
 
-      - name: Creer l'etat initial de publication (si absent)
-        run: python3 publication.py baseline
-
       - name: Enregistrer le catalogue
         run: |
           git config user.name "robot-lestomacia"
           git config user.email "robot@users.noreply.github.com"
-          git add static/catalogue_cours.json publication_etat.json
+          git add static/catalogue_cours.json
           git diff --cached --quiet || git commit -m "Catalogue des cours $(date -u +'%Y-%m-%d %H:%M') UTC"
           git pull --rebase
           git push
