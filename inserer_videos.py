@@ -1,7 +1,7 @@
 # Videos entre les seances.
 # Mode ordre : lit la variable VIDEO (ordre envoye par l'Agent) et met a jour videos_seances.json.
 # Mode inserer : place les lecteurs YouTube dans les pages de sequence du site exporte.
-# Les lecteurs pointent vers YouTube : aucune video n'est copiee.
+# Les lecteurs (YouTube, Genially, Canva) sont integres par adresse : rien n'est copie.
 import html
 import json
 import os
@@ -14,6 +14,8 @@ RE_ID = re.compile('^[a-z0-9]{3,24}$')
 RE_CLASSE = re.compile('^[0-9][A-Z]$')
 RE_STATION = re.compile('<div class="station" id="seance-([0-9]+)">')
 RE_YT = re.compile('^https://(?:www[.]|m[.])?(?:youtube[.]com/(?:watch[?](?:[^#]*&)?v=|embed/|shorts/|live/)|youtu[.]be/|youtube-nocookie[.]com/embed/)([A-Za-z0-9_-]{11})')
+RE_GENIALLY = re.compile('^https://(view[.]genial[.]ly|view[.]genially[.]com)/([0-9A-Za-z]{20,30})')
+RE_CANVA = re.compile('^https://(?:www[.])?canva[.]com/design/([A-Za-z0-9_-]{8,16})(?:/([A-Za-z0-9_-]{10,40}))?/(?:view|watch)')
 CLAP = chr(0x1F3AC)
 NL = chr(10)
 
@@ -38,15 +40,30 @@ def ecrire(videos):
 def embed(url):
     u = (url or '').strip()
     m = RE_YT.match(u)
-    if not m:
-        return None
-    sortie = 'https://www.youtube-nocookie.com/embed/' + m.group(1)
-    q = parse_qs(urlparse(u).query)
-    t = (q.get('t') or q.get('start') or [''])[0]
-    mt = re.match('^([0-9]+)s?$', t)
-    if mt:
-        sortie += '?start=' + mt.group(1)
-    return sortie
+    if m:
+        sortie = 'https://www.youtube-nocookie.com/embed/' + m.group(1)
+        q = parse_qs(urlparse(u).query)
+        t = (q.get('t') or q.get('start') or [''])[0]
+        mt = re.match('^([0-9]+)s?$', t)
+        if mt:
+            sortie += '?start=' + mt.group(1)
+        return sortie
+    m = RE_GENIALLY.match(u)
+    if m:
+        return 'https://' + m.group(1) + '/' + m.group(2)
+    m = RE_CANVA.match(u)
+    if m:
+        jeton = '/' + m.group(2) if m.group(2) else ''
+        return 'https://www.canva.com/design/' + m.group(1) + jeton + '/view?embed'
+    return None
+
+
+def symbole(e):
+    if 'genial' in e:
+        return chr(0x1F9E9)
+    if 'canva' in e:
+        return chr(0x1F3A8)
+    return CLAP
 
 
 def ordre(texte):
@@ -92,9 +109,9 @@ def bloc(v, e):
     modele = ('<div class="station" id="video-%s"><span class="point"></span><h3><small>%s</small>%s</h3><div class="docs">'
               '<div style="position:relative;width:100%%;padding-top:56.25%%;border-radius:14px;overflow:hidden;background:#000">'
               '<iframe src="%s" title="%s" style="position:absolute;top:0;left:0;width:100%%;height:100%%;border:0" '
-              'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
+              'allow="accelerometer; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" '
               'allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div></div>')
-    return (modele % (v['id'], CLAP, t, e, t)) + NL
+    return (modele % (v['id'], symbole(e), t, e, t)) + NL
 
 
 def placer(h, v, b):
