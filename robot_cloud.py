@@ -91,7 +91,15 @@ def titre_url(d):
             lien = v
             break
     ident = str(next((minus[k] for k in CLE_IDENT if minus.get(k)), titre))
-    return titre, lien, ident
+    media, genre = "", ""
+    emb = minus.get("embed")
+    aud = minus.get("audio")
+    if isinstance(emb, str) and emb.startswith("http"):
+        media, genre = emb, "video"
+    elif isinstance(aud, str) and aud.startswith("http"):
+        media, genre = aud, "audio"
+    ext = next((minus[k] for k in ("page", "url", "lien", "href") if isinstance(minus.get(k), str) and minus[k].startswith("http")), "")
+    return titre, lien, ident, media, genre, ext
 
 
 def nouveautes():
@@ -101,13 +109,13 @@ def nouveautes():
     for rub, fichier in (("videos", "videos.json"), ("podcasts", "podcasts.json")):
         out = []
         for i, d in enumerate(feuilles(lire(os.path.join("static", fichier)), [])):
-            titre, lien, ident = titre_url(d)
+            titre, lien, ident, media, genre, ext = titre_url(d)
             if titre.lower().startswith("\u00e9couter les derniers"):
                 continue
             cle = f"{rub}|{ident}"
             if cle not in journal:
                 journal[cle] = today
-            out.append({"t": titre, "u": lien or PAGES[rub], "d": vraie_date(d) or journal[cle], "i": i})
+            out.append({"t": titre, "u": lien or PAGES[rub], "d": vraie_date(d) or journal[cle], "i": i, "m": media, "k": genre, "x": ext})
         out.sort(key=lambda x: (x["d"], -x["i"]), reverse=True)
         sortie[rub] = [{k: v for k, v in x.items() if k != "i"} for x in out[:8]]
     ecrire("nouveautes_cache.json", journal)
