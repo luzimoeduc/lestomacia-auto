@@ -1,0 +1,85 @@
+name: Lister OneDrive
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogue
+  cancel-in-progress: false
+
+jobs:
+  lister:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer rclone
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rclone
+
+      - name: Configurer rclone (lecture seule)
+        env:
+          RCLONE_CONFIG_TEXT: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_TEXT" > ~/.config/rclone/rclone.conf
+          rclone lsd od:cours
+
+      - name: Lister les cours de l'annee
+        run: |
+          for d in "3e/3e 2026-2027" "4e/4e 2026-2027" "6e/6e 2026-2027"; do
+            n=$(echo "$d" | cut -c1-2)
+            rclone lsjson -R --files-only --no-mimetype "od:cours/$d" > "/tmp/ls_$n.json"
+          done
+
+      - name: Construire le catalogue
+        run: |
+          mkdir -p static
+          python3 - <<'PY'
+          import datetime, json, os, unicodedata
+
+          def sa(t):
+              return ''.join(c for c in unicodedata.normalize('NFD', t) if unicodedata.category(c) != 'Mn').lower()
+
+          EXT = {'.pdf', '.docx', '.doc', '.pptx', '.ppt', '.odt', '.odp', '.xlsx', '.txt', '.mp4', '.mp3'}
+          sortie = {
+              'genere': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'),
+              'classes': {'3A': '3e', '3B': '3e', '4B': '4e', '4C': '4e', '6C': '6e'},
+              'niveaux': {},
+          }
+          for niv in ('3e', '4e', '6e'):
+              seqs = {}
+              for it in json.load(open('/tmp/ls_%s.json' % niv)):
+                  p = it['Path']
+                  parts = p.split('/')
+                  if any(sa(x) in ('prive', 'anciens cours') or x.startswith(('.', '~')) for x in parts):
+                      continue
+                  if os.path.splitext(p)[1].lower() not in EXT:
+                      continue
+                  haut = parts[0] if len(parts) > 1 else '(a la racine)'
+                  nom = '/'.join(parts[1:]) if len(parts) > 1 else p
+                  seqs.setdefault(haut, []).append({'n': nom, 'm': it['ModTime'][:10], 't': it['Size']})
+              sortie['niveaux'][niv] = [
+                  {'nom': k, 'fichiers': sorted(v, key=lambda f: f['n'].lower())}
+                  for k, v in sorted(seqs.items(), key=lambda kv: sa(kv[0]))
+              ]
+          json.dump(sortie, open('static/catalogue_cours.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+          print({k: sum(len(s['fichiers']) for s in v) for k, v in sortie['niveaux'].items()})
+          PY
+
+      - name: Enregistrer le catalogue
+        run: |
+          git config user.name "robot-lestomacia"
+          git config user.email "robot@users.noreply.github.com"
+          git add static/catalogue_cours.json
+          git diff --cached --quiet || git commit -m "Catalogue des cours $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase
+          git push
