@@ -2,17 +2,17 @@
  "genere": "2026-12-23",
  "videos": [
   {
+   "t": "Gregory Porter — Opéra Garnier de Monte-Carlo",
+   "u": "/#videos",
+   "d": "2026-12-23"
+  },
+  {
    "t": "Imany — Baloise Session 2026",
    "u": "/#videos",
    "d": "2026-12-22"
   },
   {
    "t": "Benjamin Britten : War Requiem — Avec Mirga Gražinytė-Tyla",
-   "u": "/#videos",
-   "d": "2026-12-22"
-  },
-  {
-   "t": "Fatoumata Diawara — Festival de jazz de Leverkusen 2026",
    "u": "/#videos",
    "d": "2026-12-22"
   },
@@ -43,6 +43,11 @@
   }
  ],
  "podcasts": [
+  {
+   "t": "Les violences faites aux enfants, ça dit quoi ?",
+   "u": "/#podcast",
+   "d": "2026-12-23"
+  },
   {
    "t": "Anges et démons, magie rituelle au Moyen Âge",
    "u": "/#podcast",
@@ -75,11 +80,6 @@
   },
   {
    "t": "\"Le Château fort\" de Victor Hugo, l'ambivalence des forteresses",
-   "u": "/#podcast",
-   "d": "2026-12-18"
-  },
-  {
-   "t": "Des conseils culture pour les vacances, se souvenir de Ginette Kolinka et des Pères Noël verts",
    "u": "/#podcast",
    "d": "2026-12-18"
   }
