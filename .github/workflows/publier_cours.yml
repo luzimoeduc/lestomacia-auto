@@ -7,6 +7,17 @@ on:
         description: "Publier sur Cloudflare (decocher = test sans publier)"
         type: boolean
         default: false
+      valider:
+        description: "Seance a valider avant publication : niveau|sequence|groupe (ex. 3e|Sequence 3|S2, groupe * = toute la sequence). Vide = aucune"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
 
 jobs:
   publier:
@@ -17,6 +28,8 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
+      - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -71,6 +84,20 @@ jobs:
           }
           json.dump(cfg, open(h + '/projet/config.json', 'w'), ensure_ascii=False, indent=2)
           PY
+
+      - name: Appliquer la publication par seance
+        env:
+          VALIDER: ${{ inputs.valider }}
+        run: python3 publication.py appliquer "$HOME/cours" "$HOME/projet/masques.txt" "$VALIDER"
+
+      - name: Enregistrer l'etat de publication
+        run: |
+          git config user.name "robot-lestomacia"
+          git config user.email "robot@users.noreply.github.com"
+          git add publication_etat.json
+          git diff --cached --quiet || git commit -m "Publication $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase
+          git push
 
       - name: Restaurer le cache des apercus PDF
         uses: actions/cache@v4
