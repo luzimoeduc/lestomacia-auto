@@ -2,7 +2,7 @@
   "3A": {
     "derniere_seance": {
       "seance": 1,
-      "sequence": 3
+      "sequence": 4
     },
     "seances_publiees": [
       {
@@ -16,6 +16,10 @@
       {
         "seance": 1,
         "sequence": 3
+      },
+      {
+        "seance": 1,
+        "sequence": 4
       }
     ],
     "sequences_publiees": [
