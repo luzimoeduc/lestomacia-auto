@@ -1,7 +1,8 @@
 # Publication par classe et par seance.
 # L'etat (sequences et seances visibles pour chaque classe) est dans publication_etat.json,
-# au meme format que suivi_seances.json du site. Le workflow le fusionne avec la version
-# d'OneDrive, valide eventuellement une seance, puis l'ecrit dans le projet avant l'export.
+# au meme format que suivi_seances.json du site. Il sert de reference : le workflow le copie
+# dans le projet avant l'export, apres avoir applique l'ordre eventuel.
+# Ordres : classe|sequence|seance  = valider ; -classe|sequence|seance = retirer ; seance * = sequence entiere.
 import json
 import os
 import sys
@@ -24,21 +25,12 @@ def ecrire(chemin, etat):
         json.dump(etat, f, ensure_ascii=False, indent=2, sort_keys=True)
 
 
-def fusion(a, b):
-    out = json.loads(json.dumps(a))
-    for classe, s in b.items():
-        c = out.setdefault(classe, json.loads(json.dumps(VIDE)))
-        c['sequences_publiees'] = sorted(set(c.get('sequences_publiees', [])) | set(s.get('sequences_publiees', [])))
-        for e in s.get('seances_publiees', []):
-            if e not in c['seances_publiees']:
-                c['seances_publiees'].append(e)
-        if not c.get('derniere_seance'):
-            c['derniere_seance'] = s.get('derniere_seance')
-    return out
+def vide():
+    return json.loads(json.dumps(VIDE))
 
 
 def valider(etat, classe, seq, seance):
-    c = etat.setdefault(classe, json.loads(json.dumps(VIDE)))
+    c = etat.setdefault(classe, vide())
     seq = int(seq)
     if seance.strip() == '*':
         if seq not in c['sequences_publiees']:
@@ -52,15 +44,40 @@ def valider(etat, classe, seq, seance):
     print('Valide : %s, sequence %d, seance %s' % (classe, seq, seance))
 
 
+def retirer(etat, classe, seq, seance):
+    c = etat.get(classe)
+    if not c:
+        print('Classe inconnue : %s' % classe)
+        return
+    seq = int(seq)
+    if seance.strip() == '*':
+        c['sequences_publiees'] = [x for x in c['sequences_publiees'] if x != seq]
+        c['seances_publiees'] = [e for e in c['seances_publiees'] if e['sequence'] != seq]
+        print('Retire : %s, sequence %d entiere' % (classe, seq))
+    elif seq in c['sequences_publiees']:
+        print('Sequence %d publiee en entier : retirez la sequence entiere, pas une seance.' % seq)
+        return
+    else:
+        k = int(seance)
+        c['seances_publiees'] = [e for e in c['seances_publiees'] if not (e['sequence'] == seq and e['seance'] == k)]
+        print('Retire : %s, sequence %d, seance %d' % (classe, seq, k))
+    d = c.get('derniere_seance')
+    if d and d not in c['seances_publiees']:
+        c['derniere_seance'] = c['seances_publiees'][-1] if c['seances_publiees'] else None
+
+
 def appliquer(suivi_projet, ordre):
-    depot = lire(ETAT) or {}
-    onedrive = lire(suivi_projet) or {}
-    etat = fusion(depot, onedrive)
-    p = ordre.split('|') if ordre else []
+    etat = lire(ETAT)
+    if etat is None:
+        etat = lire(suivi_projet) or {}
+        print('Etat initial repris de suivi_seances.json (OneDrive)')
+    ordre = (ordre or '').strip()
+    retrait = ordre.startswith('-')
+    p = ordre.lstrip('-').split('|') if ordre else []
     if len(p) == 3:
-        valider(etat, p[0].strip().upper(), p[1], p[2])
+        (retirer if retrait else valider)(etat, p[0].strip().upper(), p[1], p[2])
     elif ordre:
-        print('Ordre ignore (format classe|sequence|seance attendu) : %s' % ordre)
+        print('Ordre ignore (format [-]classe|sequence|seance attendu) : %s' % ordre)
     ecrire(ETAT, etat)
     ecrire(suivi_projet, etat)
     print('Etat de publication ecrit pour : %s' % ', '.join(sorted(etat)))
@@ -70,4 +87,4 @@ if __name__ == '__main__':
     if len(sys.argv) > 2 and sys.argv[1] == 'appliquer':
         appliquer(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else '')
     else:
-        print('usage : appliquer <suivi_seances.json du projet> [classe|sequence|seance]')
+        print('usage : appliquer <suivi_seances.json du projet> [[-]classe|sequence|seance]')
