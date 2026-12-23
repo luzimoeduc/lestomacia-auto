@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T07:37:17+00:00",
+ "maj": "2026-12-23T13:26:35+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -14,6 +14,15 @@
    "page": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire",
    "description": "Du lundi au vendredi, un récit de l'histoire attentif à la recherche. Émission pour adultes : à écouter avec un adulte ou en 3e.",
    "episodes": [
+    {
+     "titre": "Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air",
+     "serie": "Abracadabra ! Histoire de la magie",
+     "date": "2026-12-23T08:00:00.000Z",
+     "resume": "AUDIO Abracadabra ! Histoire de la magie, épisode  : Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air. Une série inédite proposée par France Culture. Écoutez Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air, et découvrez nos podcasts en ligne.",
+     "duree": "59 min",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/26625-23.12.2026-ITEMA_24804632-2026C36128S0357-NET_MFC_8670A778-0BD2-49F6-A5F3-98B4C0D96D62-25-06d2e3a55802cbd99e99d0c9835ced7c.m4a"
+    },
     {
      "titre": "Anges et démons, magie rituelle au Moyen Âge",
      "serie": "Abracadabra ! Histoire de la magie",
@@ -76,15 +85,6 @@
      "duree": "58 min",
      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/archeologie-des-depotoirs-la-poubelle-pour-aller-fouiller-6178310",
      "audio": "https://media.radiofrance-podcast.net/podcast09/26625-14.12.2026-ITEMA_24792008-2026C36128S0348-NET_MFC_1A3D2EAA-4FD5-4088-9FC7-19189CD5364A-25-25a5d366242c61d0a28d6c1ce5508b48.m4a"
-    },
-    {
-     "titre": "Comment expliquer l’arrivée d’Hitler au pouvoir ?",
-     "serie": "Défis des années 1930",
-     "date": "2026-12-10T10:05:00.000Z",
-     "resume": "AUDIO Défis des années 1930, épisode  : Comment expliquer l’arrivée d’Hitler au pouvoir ?. Une série inédite proposée par France Culture. Écoutez Comment expliquer l’arrivée d’Hitler au pouvoir ?, et découvrez nos podcasts en ligne.",
-     "duree": "19 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/comment-expliquer-l-arrivee-d-hitler-au-pouvoir-4943918",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/26625-12.12.2026-ITEMA_24789378-2026C36128E0024-NET_MFC_DF36A3D8-0529-4AFF-B41A-D9C7A7C92F26-25-70c6be4586d1e77ec9797d4f72a0ace4.m4a"
     }
    ]
   },
@@ -2064,15 +2064,6 @@
      "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0010-ITE_00159949_RSCE-25-68e9281551aeb36500c75feba0db9e04.m4a"
     },
     {
-     "titre": "Le Festin magique",
-     "serie": "Contes et merveilles de Brocéliande",
-     "date": "2026-06-16T08:02:00.000Z",
-     "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 4/6 : Le Festin magique. Une série inédite proposée par France Musique. Écoutez Le Festin magique, et découvrez nos podcasts en ligne.",
-     "duree": "8 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0011-ITE_00159950_RSCE-25-a909fa41fdd6bd706dced1dcb83feaf0.m4a"
-    },
-    {
      "titre": "La naissance de Rama",
      "serie": "Les aventures du Prince Rama",
      "date": "2026-01-28T15:06:00.000Z",
@@ -2107,6 +2098,15 @@
      "duree": "5 min",
      "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-4-la-foret-de-dandaka-7108730",
      "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0004-ITE_00156643_RSCE-25-4a75f2185be71b046d91d6ba3ecdd230.m4a"
+    },
+    {
+     "titre": "L'enlèvement de Sita",
+     "serie": "Les aventures du Prince Rama",
+     "date": "2026-01-28T15:02:00.000Z",
+     "resume": "AUDIO Les aventures du Prince Rama, épisode 5 : L'enlèvement de Sita. Une série inédite proposée par France Musique. Écoutez L'enlèvement de Sita, et découvrez nos podcasts en ligne.",
+     "duree": "5 min",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/l-enlevement-de-sita-4467266",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0005-ITE_00156644_RSCE-25-ef949106e80da5bcf991d0c5086b5cdf.m4a"
     }
    ]
   },
@@ -3878,6 +3878,16 @@
    "description": "Être et savoir, le magazine hebdomadaire dédié aux questions qui ont trait à l’éducation et à la transmission des savoirs sous toutes ses formes : à l’école mais aussi au sein de la famille, dans l’éducation populaire, voire l’éducation par la culture, entendue au sens large du terme.",
    "episodes": [
     {
+     "titre": "ETRE ET SAVOIR, le magazine de l'éducation du mercredi 23 décembre 2026",
+     "serie": "",
+     "date": "2026-12-23T13:00:00.000Z",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280",
+     "audio": "",
+     "embed": ""
+    },
+    {
      "titre": "Si présente dans l’enfance, la honte a-t-elle une fonction? / Les bébés au musée",
      "serie": "",
      "date": "2026-12-16T13:00:00.000Z",
@@ -4066,7 +4076,7 @@
      "titre": "Les violences faites aux enfants, ça dit quoi ?",
      "serie": "",
      "date": "2026-12-23T06:00:00.000Z",
-     "resume": "Ce mercredi 23 décembre, du scandale du périscolaire à l'affaire Lyhanna, la protection des enfants a été au centre de l'actualité en 2026. Jusqu'à l'adoption par l'Assemblée nationale d'une loi intégrale au mois d'octobre.",
+     "resume": "Ce mercredi 23 décembre, du scandale du périscolaire à l'affaire Lyhanna, la protection des enfants a été au centre de l'actualité en 2026. Jusqu'à l'adoption par l'Assemblée nationale d'une loi intégrale au mois d'octobre.",
      "duree": "6 min",
      "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5733668",
      "audio": "https://media.radiofrance-podcast.net/podcast09/27027-23.12.2026-ITEMA_24804553-2026I51870S0357-NET_MFO_A93D59E2-34AD-4842-9AA3-EB2D985BEC92-21-7ae99f114e4bffaff0f9dc013f24fdf4.mp3"
@@ -4208,6 +4218,6 @@
  ],
  "lecteur": {
   "avec": 226,
-  "total": 295
+  "total": 296
  }
 }

@@ -98,15 +98,6 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/napoleon-etait-il-superstitieux-9063439",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-13.12.2026-ITEMA_24790886-2025C36128S0302-NET_MFC_43336B3F-EF79-4F2C-A701-E0FDA1323AF1-25-33524378da9e175e3fb6fa4a20d4473e.m4a"
  },
- "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/comment-expliquer-l-arrivee-d-hitler-au-pouvoir-4943918": {
-  "titre": "Comment expliquer l’arrivée d’Hitler au pouvoir ?",
-  "serie": "Défis des années 1930",
-  "date": "2026-12-10T10:05:00.000Z",
-  "resume": "AUDIO Défis des années 1930, épisode  : Comment expliquer l’arrivée d’Hitler au pouvoir ?. Une série inédite proposée par France Culture. Écoutez Comment expliquer l’arrivée d’Hitler au pouvoir ?, et découvrez nos podcasts en ligne.",
-  "duree": "19 min",
-  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/comment-expliquer-l-arrivee-d-hitler-au-pouvoir-4943918",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-12.12.2026-ITEMA_24789378-2026C36128E0024-NET_MFC_DF36A3D8-0529-4AFF-B41A-D9C7A7C92F26-25-70c6be4586d1e77ec9797d4f72a0ace4.m4a"
- },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-de-tina/les-12-anciles-1842060": {
   "titre": "Les 12 anciles",
   "serie": "Tina et les boucliers de Mars",
@@ -1610,6 +1601,15 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/moi-president-6589502",
   "audio": "https://media.radiofrance-podcast.net/podcast09/10078-07.07.2024-ITEMA_23796760-2024C6612S0189-21.mp3"
  },
+ "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726": {
+  "titre": "Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air",
+  "serie": "Abracadabra ! Histoire de la magie",
+  "date": "2026-12-23T08:00:00.000Z",
+  "resume": "AUDIO Abracadabra ! Histoire de la magie, épisode  : Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air. Une série inédite proposée par France Culture. Écoutez Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air, et découvrez nos podcasts en ligne.",
+  "duree": "59 min",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-23.12.2026-ITEMA_24804632-2026C36128S0357-NET_MFC_8670A778-0BD2-49F6-A5F3-98B4C0D96D62-25-06d2e3a55802cbd99e99d0c9835ced7c.m4a"
+ },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",
   "serie": "",
@@ -2014,6 +2014,15 @@
   "duree": "18 min",
   "url": "https://www.radiofrance.fr/franceinter/podcasts/les-explorateurs-de-l-univers/episode-8-c-est-quoi-un-trou-noir-6724960",
   "audio": "https://media.radiofrance-podcast.net/podcast09/25670-22.05.2025-ITEMA_24144573-2025F54301E0008-NET_MFI_B9E9D1D6-E285-4F89-930E-74F77FBFFDB5-27.m4a"
+ },
+ "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280": {
+  "titre": "ETRE ET SAVOIR, le magazine de l'éducation du mercredi 23 décembre 2026",
+  "serie": "",
+  "date": "2026-12-23T13:00:00.000Z",
+  "resume": "",
+  "duree": "",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280",
+  "audio": ""
  },
  "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-16-decembre-2026-7016695": {
   "titre": "Si présente dans l’enfance, la honte a-t-elle une fonction? / Les bébés au musée",
@@ -2550,7 +2559,7 @@
   "titre": "Les violences faites aux enfants, ça dit quoi ?",
   "serie": "",
   "date": "2026-12-23T06:00:00.000Z",
-  "resume": "Ce mercredi 23 décembre, du scandale du périscolaire à l'affaire Lyhanna, la protection des enfants a été au centre de l'actualité en 2026. Jusqu'à l'adoption par l'Assemblée nationale d'une loi intégrale au mois d'octobre.",
+  "resume": "Ce mercredi 23 décembre, du scandale du périscolaire à l'affaire Lyhanna, la protection des enfants a été au centre de l'actualité en 2026. Jusqu'à l'adoption par l'Assemblée nationale d'une loi intégrale au mois d'octobre.",
   "duree": "6 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5733668",
   "audio": "https://media.radiofrance-podcast.net/podcast09/27027-23.12.2026-ITEMA_24804553-2026I51870S0357-NET_MFO_A93D59E2-34AD-4842-9AA3-EB2D985BEC92-21-7ae99f114e4bffaff0f9dc013f24fdf4.mp3"
@@ -2680,14 +2689,5 @@
   "duree": "7 min",
   "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-3-le-val-sans-retour-7402712",
   "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0010-ITE_00159949_RSCE-25-68e9281551aeb36500c75feba0db9e04.m4a"
- },
- "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631": {
-  "titre": "Le Festin magique",
-  "serie": "Contes et merveilles de Brocéliande",
-  "date": "2026-06-16T08:02:00.000Z",
-  "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 4/6 : Le Festin magique. Une série inédite proposée par France Musique. Écoutez Le Festin magique, et découvrez nos podcasts en ligne.",
-  "duree": "8 min",
-  "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0011-ITE_00159950_RSCE-25-a909fa41fdd6bd706dced1dcb83feaf0.m4a"
  }
 }

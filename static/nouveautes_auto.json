@@ -2,86 +2,109 @@
  "genere": "2026-12-23",
  "videos": [
   {
+   "t": "Eastwood Symphonic : une affaire de famille",
+   "d": "2026-12-23",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/112249-000-A/"
+  },
+  {
    "t": "Gregory Porter — Opéra Garnier de Monte-Carlo",
-   "u": "/#videos",
-   "d": "2026-12-23"
+   "d": "2026-12-23",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135734-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/135734-000-A/"
   },
   {
    "t": "Imany — Baloise Session 2026",
-   "u": "/#videos",
-   "d": "2026-12-22"
+   "d": "2026-12-22",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135166-006-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/135166-006-A/"
   },
   {
    "t": "Benjamin Britten : War Requiem — Avec Mirga Gražinytė-Tyla",
-   "u": "/#videos",
-   "d": "2026-12-22"
+   "d": "2026-12-22",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F131033-011-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/131033-011-A/"
   },
   {
    "t": "Vivaldi et Mozart au Musée du Louvre",
-   "u": "/#videos",
-   "d": "2026-12-22"
+   "d": "2026-12-22",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F111070-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/111070-000-A/"
   },
   {
    "t": "En masse, by Circa",
-   "u": "/#videos",
-   "d": "2026-12-22"
+   "d": "2026-12-22",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127025-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/127025-000-A/"
   },
   {
    "t": "Baxter Dury — ARTE Concert Festival 2025",
-   "u": "/#videos",
-   "d": "2026-12-22"
+   "d": "2026-12-22",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127507-006-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/127507-006-A/"
   },
   {
    "t": "2026 : une année contrastée",
-   "u": "/#videos",
-   "d": "2026-12-19"
-  },
-  {
-   "t": "Hommage à David Bowie — Heroes Never Die",
-   "u": "/#videos",
-   "d": "2026-12-17"
+   "d": "2026-12-19",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126925-172-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/126925-172-A/"
   }
  ],
  "podcasts": [
   {
+   "t": "Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air",
+   "d": "2026-12-23",
+   "a": "https://media.radiofrance-podcast.net/podcast09/26625-23.12.2026-ITEMA_24804632-2026C36128S0357-NET_MFC_8670A778-0BD2-49F6-A5F3-98B4C0D96D62-25-06d2e3a55802cbd99e99d0c9835ced7c.m4a",
+   "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726"
+  },
+  {
+   "t": "ETRE ET SAVOIR, le magazine de l'éducation du mercredi 23 décembre 2026",
+   "d": "2026-12-23",
+   "x": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280"
+  },
+  {
    "t": "Les violences faites aux enfants, ça dit quoi ?",
-   "u": "/#podcast",
-   "d": "2026-12-23"
+   "d": "2026-12-23",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27027-23.12.2026-ITEMA_24804553-2026I51870S0357-NET_MFO_A93D59E2-34AD-4842-9AA3-EB2D985BEC92-21-7ae99f114e4bffaff0f9dc013f24fdf4.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5733668"
   },
   {
    "t": "Anges et démons, magie rituelle au Moyen Âge",
-   "u": "/#podcast",
-   "d": "2026-12-22"
+   "d": "2026-12-22",
+   "a": "https://media.radiofrance-podcast.net/podcast09/26625-22.12.2026-ITEMA_24803212-2026C36128S0356-NET_MFC_99995219-31DD-442F-9D1A-D4CBC66930A9-25-2177e1e86b0d874ef508552f48ab0ac4.m4a",
+   "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/anges-et-demons-magie-rituelle-au-moyen-age-1124330"
   },
   {
    "t": "Le climat en 2026, ça dit quoi ?",
-   "u": "/#podcast",
-   "d": "2026-12-22"
+   "d": "2026-12-22",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27027-22.12.2026-ITEMA_24803132-2026I51870S0356-NET_MFO_44112FBA-B6EF-43E8-8369-7418FE0C4BBC-21-e23b034d6444cac0d367d1a23f623385.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-8805335"
   },
   {
    "t": "Magie et divination, les voies surnaturelles de l'Antiquité",
-   "u": "/#podcast",
-   "d": "2026-12-21"
+   "d": "2026-12-21",
+   "a": "https://media.radiofrance-podcast.net/podcast09/26625-21.12.2026-ITEMA_24801651-2026C36128S0355-NET_MFC_30831669-466B-47D1-83AB-297E9BEF0292-25-689c9af99a32df219b90c98ff9ddd70b.m4a",
+   "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/magie-et-divination-les-voies-surnaturelles-de-l-antiquite-6438245"
   },
   {
    "t": "Le calendrier de la présidentielle, ça dit quoi ?",
-   "u": "/#podcast",
-   "d": "2026-12-21"
+   "d": "2026-12-21",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27027-21.12.2026-ITEMA_24801574-2026I51870S0355-NET_MFO_9A35D497-56BD-4DA7-ADEA-9DDFB4982C24-21-10bff8742235275d349eea7b77c5c95d.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9324380"
   },
   {
    "t": "Dans les coulisses du spectacle \"Shrek, le musical\", avec la chanteuse Anaïs Delva",
-   "u": "/#podcast",
-   "d": "2026-12-20"
-  },
-  {
-   "t": "Certains produits alimentaires sont-ils interdits sur les marchés de Noël ?",
-   "u": "/#podcast",
-   "d": "2026-12-19"
-  },
-  {
-   "t": "\"Le Château fort\" de Victor Hugo, l'ambivalence des forteresses",
-   "u": "/#podcast",
-   "d": "2026-12-18"
+   "d": "2026-12-20",
+   "a": "https://media.radiofrance-podcast.net/podcast09/26932-20.12.2026-ITEMA_24800499-2026I13915S0354-NET_MFO_09B0D628-C3A2-43CA-BF98-9A02E676999F-21-7d088ff14cf2df1e833daf1889e61b0d.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-20-decembre-2026-2229440"
   }
  ]
 }
