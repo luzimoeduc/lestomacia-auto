@@ -94,7 +94,7 @@ def titre_url(d):
     media, genre = "", ""
     emb = minus.get("embed")
     aud = minus.get("audio")
-    if isinstance(emb, str) and emb.startswith("http"):
+    if isinstance(emb, str) and emb.startswith("https://"):
         media, genre = emb, "video"
     elif isinstance(aud, str) and aud.startswith("http"):
         media, genre = aud, "audio"
@@ -115,7 +115,19 @@ def nouveautes():
             cle = f"{rub}|{ident}"
             if cle not in journal:
                 journal[cle] = today
-            out.append({"t": titre, "u": lien or PAGES[rub], "d": vraie_date(d) or journal[cle], "i": i, "m": media, "k": genre, "x": ext})
+            it = {"t": titre, "d": vraie_date(d) or journal[cle], "i": i}
+            if genre == "video":
+                it["e"] = media
+                it["v"] = 1
+            elif genre == "audio":
+                it["a"] = media
+            if lien:
+                it["u"] = lien
+            if ext:
+                it["x"] = ext
+            if not any(k in it for k in ("e", "a", "u", "x")):
+                it["u"] = PAGES[rub]
+            out.append(it)
         out.sort(key=lambda x: (x["d"], -x["i"]), reverse=True)
         sortie[rub] = [{k: v for k, v in x.items() if k != "i"} for x in out[:8]]
     ecrire("nouveautes_cache.json", journal)
