@@ -60,7 +60,13 @@
  ],
  "podcasts": [
   {
-   "t": "Ça dit quoi ?",
+   "t": "Robert-Houdin, et la magie devient spectacle",
+   "d": "2026-12-24",
+   "a": "https://media.radiofrance-podcast.net/podcast09/26625-24.12.2026-ITEMA_24805983-2026C36128E0035-NET_MFC_C32EB921-76C2-4FF9-A872-0964B5F88781-25-b33fc78904da07467ea3604efcb9f260.m4a",
+   "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/robert-houdin-et-la-magie-devient-spectacle-6925377"
+  },
+  {
+   "t": "Internet en 2026, forcément politique ? Ça dit quoi ?",
    "d": "2026-12-24",
    "a": "https://media.radiofrance-podcast.net/podcast09/27027-24.12.2026-ITEMA_24805903-2026I51870S0358-NET_MFO_F93D07AF-C744-46FA-A840-FCA66CB1FC68-21-6fbf3556dcfc28781af3b2df0e1067f5.mp3",
    "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-3190842"
@@ -100,12 +106,6 @@
    "d": "2026-12-21",
    "a": "https://media.radiofrance-podcast.net/podcast09/26625-21.12.2026-ITEMA_24801651-2026C36128S0355-NET_MFC_30831669-466B-47D1-83AB-297E9BEF0292-25-689c9af99a32df219b90c98ff9ddd70b.m4a",
    "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/magie-et-divination-les-voies-surnaturelles-de-l-antiquite-6438245"
-  },
-  {
-   "t": "Le calendrier de la présidentielle, ça dit quoi ?",
-   "d": "2026-12-21",
-   "a": "https://media.radiofrance-podcast.net/podcast09/27027-21.12.2026-ITEMA_24801574-2026I51870S0355-NET_MFO_9A35D497-56BD-4DA7-ADEA-9DDFB4982C24-21-10bff8742235275d349eea7b77c5c95d.mp3",
-   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9324380"
   }
  ]
 }

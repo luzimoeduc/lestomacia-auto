@@ -89,15 +89,6 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/n-oublie-pas-mon-petit-soulier-une-histoire-du-cadeau-de-noel-3088045",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-13.12.2026-ITEMA_24790886-2020C36128S0352-NET_MFC_8904FE85-D8D3-4AF0-8ED8-390539C0B52F-25-158b4f5954f94ea1365123bacc840ca9.m4a"
  },
- "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/napoleon-etait-il-superstitieux-9063439": {
-  "titre": "Napoléon était-il superstitieux ?",
-  "serie": "Superstition ! L'histoire touche du bois",
-  "date": "2025-10-29T08:00:00.000Z",
-  "resume": "AUDIO Superstition ! L'histoire touche du bois, épisode  : Napoléon était-il superstitieux ?. Une série inédite proposée par France Culture. Écoutez Napoléon était-il superstitieux ?, et découvrez nos podcasts en ligne.",
-  "duree": "59 min",
-  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/napoleon-etait-il-superstitieux-9063439",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-13.12.2026-ITEMA_24790886-2025C36128S0302-NET_MFC_43336B3F-EF79-4F2C-A701-E0FDA1323AF1-25-33524378da9e175e3fb6fa4a20d4473e.m4a"
- },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-de-tina/les-12-anciles-1842060": {
   "titre": "Les 12 anciles",
   "serie": "Tina et les boucliers de Mars",
@@ -1610,6 +1601,15 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-23.12.2026-ITEMA_24804632-2026C36128S0357-NET_MFC_8670A778-0BD2-49F6-A5F3-98B4C0D96D62-25-06d2e3a55802cbd99e99d0c9835ced7c.m4a"
  },
+ "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/robert-houdin-et-la-magie-devient-spectacle-6925377": {
+  "titre": "Robert-Houdin, et la magie devient spectacle",
+  "serie": "Abracadabra ! Histoire de la magie",
+  "date": "2026-12-24T08:00:00.000Z",
+  "resume": "AUDIO Abracadabra ! Histoire de la magie, épisode  : Robert-Houdin, et la magie devient spectacle. Une série inédite proposée par France Culture. Écoutez Robert-Houdin, et la magie devient spectacle, et découvrez nos podcasts en ligne.",
+  "duree": "58 min",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/robert-houdin-et-la-magie-devient-spectacle-6925377",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-24.12.2026-ITEMA_24805983-2026C36128E0035-NET_MFC_C32EB921-76C2-4FF9-A872-0964B5F88781-25-b33fc78904da07467ea3604efcb9f260.m4a"
+ },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",
   "serie": "",
@@ -2438,6 +2438,15 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/la-religion-contre-la-science-1633-le-proces-de-galilee-9478938",
   "audio": "https://media.radiofrance-podcast.net/podcast09/23068-03.05.2024-ITEMA_23729385-2024I47616S4124-25.m4a"
  },
+ "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/be-picolombo-une-mission-inedite-5374769": {
+  "titre": "Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2)",
+  "serie": "Mercure, la planète mystère",
+  "date": "2026-12-07T09:01:00.000Z",
+  "resume": "AUDIO Mercure, la planète mystère, épisode 2/2 : Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2). Une série inédite proposée par franceinfo. Écoutez Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2), et découvrez nos podcasts en ligne.",
+  "duree": "25 min",
+  "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/be-picolombo-une-mission-inedite-5374769",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/28941-08.12.2026-ITEMA_24783586-2026I43371E0002-NET_MFO_F57BC0EE-A57C-4498-9EFE-2BAA6F8FAD0A-21-eb46fa9a50c66f2048ce1228eba21bf3.mp3"
+ },
  "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/un-voyage-complique-5594175": {
   "titre": "Mercure, la planète mystère : un voyage compliqué (1/2)",
   "serie": "Mercure, la planète mystère",
@@ -2538,10 +2547,10 @@
   "audio": "https://media.radiofrance-podcast.net/podcast09/21997-23.10.2024-ITEMA_23896530-2024I43371E0005-25.m4a"
  },
  "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-3190842": {
-  "titre": "Ça dit quoi ?",
+  "titre": "Internet en 2026, forcément politique ? Ça dit quoi ?",
   "serie": "",
   "date": "2026-12-24T06:00:00.000Z",
-  "resume": "",
+  "resume": "Ce jeudi 24 décembre, d'où vient cette injonction faites aux créateurs de contenus de se positionner politiquement à chaque crise, nationale ou internationale ? Pour la présidentielle, l'Arcom demande désormais aux créateurs de contenus de respecter l'égalité des temps de parole.",
   "duree": "6 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-3190842",
   "audio": "https://media.radiofrance-podcast.net/podcast09/27027-24.12.2026-ITEMA_24805903-2026I51870S0358-NET_MFO_F93D07AF-C744-46FA-A840-FCA66CB1FC68-21-6fbf3556dcfc28781af3b2df0e1067f5.mp3"
@@ -2680,14 +2689,5 @@
   "duree": "8 min",
   "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631",
   "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0011-ITE_00159950_RSCE-25-a909fa41fdd6bd706dced1dcb83feaf0.m4a"
- },
- "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-5-la-couronne-de-domnonee-5235717": {
-  "titre": "La Couronne de Domnonée",
-  "serie": "Contes et merveilles de Brocéliande",
-  "date": "2026-06-16T08:01:00.000Z",
-  "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 5/6 : La Couronne de Domnonée. Une série inédite proposée par France Musique. Écoutez La Couronne de Domnonée, et découvrez nos podcasts en ligne.",
-  "duree": "7 min",
-  "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-5-la-couronne-de-domnonee-5235717",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0012-ITE_00159951_RSCE-25-4a28d778caebdd7002036f0ac9765a13.m4a"
  }
 }

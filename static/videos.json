@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T07:29:55+00:00",
+ "maj": "2026-12-24T13:20:41+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -961,7 +961,7 @@
    "sous_titre": "",
    "resume": "En hommage à Clint Eastwood, légendaire cinéaste et fin mélomane disparu le 22 décembre 2026, ARTE vous propose de (re)découvrir ce moment musical et complice au cours duquel son fils Kyle, jazzman et contrebassiste, revisite en version symphonique les bandes originales des films de son père. Un concert où s’exprime une touchante relation filiale, ponctué d’un échange sur leur rapport respectif à ",
    "duree": 90,
-   "image": "https://api-cdn.arte.tv/img/v2/image/EpXgrZqDEyR7hYLDhyTdba/940x530",
+   "image": "https://api-cdn.arte.tv/img/v2/image/kfiZ2PjuwNb6YxJV4rZz7L/940x530",
    "fin": "2027-06-21",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/112249-000-A/",
@@ -1026,9 +1026,9 @@
    "titre": "Haendel : Le Messie",
    "sous_titre": "Elbphilharmonie de Hambourg",
    "resume": "En 1789, le mécène viennois Gottfried van Swieten confie à Mozart le soin d’écrire un arrangement de l’oratorio \"Le Messie\" de Haendel. Fidèle au goût musical de son époque, le compositeur autrichien étoffe l’instrumentation baroque sans pour autant gommer le caractère spirituel de cette œuvre. Haendel et son sens de la dramaturgie, Mozart et la richesse des timbres… Ce concert célèbre la rencontr",
-   "duree": 141,
-   "image": "https://api-cdn.arte.tv/img/v2/image/PwC2g5awNngpZCnuct3Xt9/940x530",
-   "fin": "2027-02-06",
+   "duree": 140,
+   "image": "https://api-cdn.arte.tv/img/v2/image/dvVmZyRad4aTHzaGgujvVS/940x530",
+   "fin": "2027-02-07",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135157-000-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/135157-000-A/",
    "source": "ARTE",
