@@ -2438,15 +2438,6 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-infox-de-l-histoire/la-religion-contre-la-science-1633-le-proces-de-galilee-9478938",
   "audio": "https://media.radiofrance-podcast.net/podcast09/23068-03.05.2024-ITEMA_23729385-2024I47616S4124-25.m4a"
  },
- "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/be-picolombo-une-mission-inedite-5374769": {
-  "titre": "Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2)",
-  "serie": "Mercure, la planète mystère",
-  "date": "2026-12-07T09:01:00.000Z",
-  "resume": "AUDIO Mercure, la planète mystère, épisode 2/2 : Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2). Une série inédite proposée par franceinfo. Écoutez Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2), et découvrez nos podcasts en ligne.",
-  "duree": "25 min",
-  "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/be-picolombo-une-mission-inedite-5374769",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/28941-08.12.2026-ITEMA_24783586-2026I43371E0002-NET_MFO_F57BC0EE-A57C-4498-9EFE-2BAA6F8FAD0A-21-eb46fa9a50c66f2048ce1228eba21bf3.mp3"
- },
  "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/un-voyage-complique-5594175": {
   "titre": "Mercure, la planète mystère : un voyage compliqué (1/2)",
   "serie": "Mercure, la planète mystère",
@@ -2545,6 +2536,15 @@
   "duree": "23 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-4-des-satellites-en-orbite-5854030",
   "audio": "https://media.radiofrance-podcast.net/podcast09/21997-23.10.2024-ITEMA_23896530-2024I43371E0005-25.m4a"
+ },
+ "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-3190842": {
+  "titre": "Ça dit quoi ?",
+  "serie": "",
+  "date": "2026-12-24T06:00:00.000Z",
+  "resume": "",
+  "duree": "6 min",
+  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-3190842",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-24.12.2026-ITEMA_24805903-2026I51870S0358-NET_MFO_F93D07AF-C744-46FA-A840-FCA66CB1FC68-21-6fbf3556dcfc28781af3b2df0e1067f5.mp3"
  },
  "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5733668": {
   "titre": "Les violences faites aux enfants, ça dit quoi ?",
@@ -2645,15 +2645,6 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-7274766",
   "audio": "https://media.radiofrance-podcast.net/podcast09/27027-09.12.2026-ITEMA_24785670-2026I51870S0343-NET_MFO_A9EE498B-D853-4EB0-BAFE-CC4F7691E643-21-3395a132b401ad30d14c2ba42bb4a7a5.mp3"
  },
- "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-6763841": {
-  "titre": "Nouvelles annonces pour la jeunesse, drame malgré un appel au Samu et fromage volé : ça dit quoi ce 8 décembre ?",
-  "serie": "",
-  "date": "2026-12-08T06:00:00.000Z",
-  "resume": "Ce mardi 8 décembre, le gouvernement a fait de nouvelles annonces pour répondre au mouvement lycéen et étudiant, une Grenobloise de 28 ans est morte malgré avoir appelé le Samu et 300 kg de tomme ont été volés dans une fromagerie en Haute-Savoie.",
-  "duree": "6 min",
-  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-6763841",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-08.12.2026-ITEMA_24784140-2026I51870S0342-NET_MFO_E54EE399-2200-4E14-9C10-878224500697-21-9bbf32bb27612476e39af191d5834b92.mp3"
- },
  "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-1-la-jeune-fille-et-le-magicien-1157086": {
   "titre": "La Jeune Fille et le Magicien",
   "serie": "Contes et merveilles de Brocéliande",
@@ -2689,5 +2680,14 @@
   "duree": "8 min",
   "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631",
   "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0011-ITE_00159950_RSCE-25-a909fa41fdd6bd706dced1dcb83feaf0.m4a"
+ },
+ "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-5-la-couronne-de-domnonee-5235717": {
+  "titre": "La Couronne de Domnonée",
+  "serie": "Contes et merveilles de Brocéliande",
+  "date": "2026-06-16T08:01:00.000Z",
+  "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 5/6 : La Couronne de Domnonée. Une série inédite proposée par France Musique. Écoutez La Couronne de Domnonée, et découvrez nos podcasts en ligne.",
+  "duree": "7 min",
+  "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-5-la-couronne-de-domnonee-5235717",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0012-ITE_00159951_RSCE-25-4a28d778caebdd7002036f0ac9765a13.m4a"
  }
 }

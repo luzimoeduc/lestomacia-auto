@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T01:31:12+00:00",
+ "maj": "2026-12-24T07:36:48+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -2073,6 +2073,15 @@
      "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0011-ITE_00159950_RSCE-25-a909fa41fdd6bd706dced1dcb83feaf0.m4a"
     },
     {
+     "titre": "La Couronne de Domnonée",
+     "serie": "Contes et merveilles de Brocéliande",
+     "date": "2026-06-16T08:01:00.000Z",
+     "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 5/6 : La Couronne de Domnonée. Une série inédite proposée par France Musique. Écoutez La Couronne de Domnonée, et découvrez nos podcasts en ligne.",
+     "duree": "7 min",
+     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-5-la-couronne-de-domnonee-5235717",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0012-ITE_00159951_RSCE-25-4a28d778caebdd7002036f0ac9765a13.m4a"
+    },
+    {
      "titre": "La naissance de Rama",
      "serie": "Les aventures du Prince Rama",
      "date": "2026-01-28T15:06:00.000Z",
@@ -2098,15 +2107,6 @@
      "duree": "6 min",
      "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-3-l-exil-2518856",
      "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0003-ITE_00156642_RSCE-25-af4fe79914122e7601de56030614498e.m4a"
-    },
-    {
-     "titre": "La forêt de Dandaka",
-     "serie": "Les aventures du Prince Rama",
-     "date": "2026-01-28T15:03:00.000Z",
-     "resume": "AUDIO Les aventures du Prince Rama, épisode 4 : La forêt de Dandaka. Une série inédite proposée par France Musique. Écoutez La forêt de Dandaka, et découvrez nos podcasts en ligne.",
-     "duree": "5 min",
-     "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/les-aventures-du-prince-rama-4-la-foret-de-dandaka-7108730",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/22940-28.01.2026-ITEMA_24387944-2026M46703E0004-ITE_00156643_RSCE-25-4a75f2185be71b046d91d6ba3ecdd230.m4a"
     }
    ]
   },
@@ -3159,15 +3159,6 @@
    "description": "L’atterrissage du robot Perseverance marque une étape importante dans la recherche de traces de vie sur Mars. Olivier Emond et ses intervenants vous proposent un voyage vers la planète rouge, en partenariat avec la Cité de l’espace.",
    "episodes": [
     {
-     "titre": "Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2)",
-     "serie": "Mercure, la planète mystère",
-     "date": "2026-12-07T09:01:00.000Z",
-     "resume": "AUDIO Mercure, la planète mystère, épisode 2/2 : Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2). Une série inédite proposée par franceinfo. Écoutez Mercure, la planète mystère : BepiColombo, une mission spatiale inédite (2/2), et découvrez nos podcasts en ligne.",
-     "duree": "25 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/be-picolombo-une-mission-inedite-5374769",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/28941-08.12.2026-ITEMA_24783586-2026I43371E0002-NET_MFO_F57BC0EE-A57C-4498-9EFE-2BAA6F8FAD0A-21-eb46fa9a50c66f2048ce1228eba21bf3.mp3"
-    },
-    {
      "titre": "Mercure, la planète mystère : un voyage compliqué (1/2)",
      "serie": "Mercure, la planète mystère",
      "date": "2026-12-07T09:00:00.000Z",
@@ -3229,6 +3220,15 @@
      "duree": "20 min",
      "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-6-7823269",
      "audio": "https://media.radiofrance-podcast.net/podcast09/21997-15.12.2025-ITEMA_24338758-2025I43371E0006-NET_MFO_E9F650EE-B986-4F1D-8EDF-B042906970C0-25-976077051826bdc438150f0ffc9c78f6.m4a"
+    },
+    {
+     "titre": "Le Vaisseau Terre",
+     "serie": "Retour sur la Terre",
+     "date": "2024-10-23T03:00:00.000Z",
+     "resume": "AUDIO Retour sur la Terre, épisode 1/6 : Le Vaisseau Terre. Une série inédite proposée par franceinfo. Écoutez Le Vaisseau Terre, et découvrez nos podcasts en ligne.",
+     "duree": "24 min",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-1-le-vaisseau-terre-7564505",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/21997-23.10.2024-ITEMA_23896530-2024I43371E0002-25.m4a"
     }
    ]
   },
@@ -4063,6 +4063,15 @@
    "description": "Chaque matin, avec Sarah Calamand, retrouvez un shot d'actualité : les informations importantes du jour expliquées en 5 minutes chrono ! Pour participer, laisse-nous un vocal ici : https://voxm.io/p/uJNmI",
    "episodes": [
     {
+     "titre": "Ça dit quoi ?",
+     "serie": "",
+     "date": "2026-12-24T06:00:00.000Z",
+     "resume": "",
+     "duree": "6 min",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-3190842",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-24.12.2026-ITEMA_24805903-2026I51870S0358-NET_MFO_F93D07AF-C744-46FA-A840-FCA66CB1FC68-21-6fbf3556dcfc28781af3b2df0e1067f5.mp3"
+    },
+    {
      "titre": "Les violences faites aux enfants, ça dit quoi ?",
      "serie": "",
      "date": "2026-12-23T06:00:00.000Z",
@@ -4124,15 +4133,6 @@
      "duree": "7 min",
      "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5542279",
      "audio": "https://media.radiofrance-podcast.net/podcast09/27027-15.12.2026-ITEMA_24793887-2026I51870S0349-NET_MFO_EF12139F-E529-462D-AB0B-9A0F2611F315-21-dbc2ccdef93d92169bd8c3caafb8f827.mp3"
-    },
-    {
-     "titre": "Partiels à la fac, David Lisnard en meeting, Nekfeu sur l'album d'Alpha Wann : ça dit quoi ce lundi 14 décembre ?",
-     "serie": "",
-     "date": "2026-12-14T06:00:00.000Z",
-     "resume": "Ce lundi 14 décembre, les partiels débutent à l'université, David Lisnard envisage de dépasser Jean-Luc Mélenchon au premier tour de la présidentielle, et Alpha Wann invite Nekfeu sur son dernier album.",
-     "duree": "5 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-1222291",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-14.12.2026-ITEMA_24791925-2026I51870S0348-NET_MFO_C8340C50-AB96-4692-9E86-D5B3D025BB22-21-615866ebad9e4e0558178c5fb0f1deb9.mp3"
     }
    ]
   }
@@ -4144,6 +4144,7 @@
   "Tina et la ceinture d'Alexandre le Grand : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Le journal intime de Chopin : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Comment fonctionne le cerveau humain ? Un podcast de France Culture : aucun épisode repéré sur la page",
+  "Mars, la nouvelle odyssée : écouter le podcast et replay : épisode illisible (HTTPSConnectionPool(host='www.radiofrance.fr', port=443): Read timed out. (read timeout=25))",
   "Écouter Les Aventures du Petit Nicolas sur France Culture : aucun épisode repéré sur la page",
   "Tina et les boucliers de Mars : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Les Aventures de Tintin : huit histoires à écouter : aucun épisode repéré sur la page",

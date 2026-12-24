@@ -2,6 +2,13 @@
  "genere": "2026-12-24",
  "videos": [
   {
+   "t": "Christmas in Helsinki — Finnish National Opera",
+   "d": "2026-12-24",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133871-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/133871-000-A/"
+  },
+  {
    "t": "Les B.O. de Shirley MacLaine — Blow up",
    "d": "2026-12-23",
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-083-A&lang=fr_FR",
@@ -49,16 +56,15 @@
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127025-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/127025-000-A/"
-  },
-  {
-   "t": "Baxter Dury — ARTE Concert Festival 2025",
-   "d": "2026-12-22",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127507-006-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/127507-006-A/"
   }
  ],
  "podcasts": [
+  {
+   "t": "Ça dit quoi ?",
+   "d": "2026-12-24",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27027-24.12.2026-ITEMA_24805903-2026I51870S0358-NET_MFO_F93D07AF-C744-46FA-A840-FCA66CB1FC68-21-6fbf3556dcfc28781af3b2df0e1067f5.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-3190842"
+  },
   {
    "t": "Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air",
    "d": "2026-12-23",
@@ -100,12 +106,6 @@
    "d": "2026-12-21",
    "a": "https://media.radiofrance-podcast.net/podcast09/27027-21.12.2026-ITEMA_24801574-2026I51870S0355-NET_MFO_9A35D497-56BD-4DA7-ADEA-9DDFB4982C24-21-10bff8742235275d349eea7b77c5c95d.mp3",
    "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9324380"
-  },
-  {
-   "t": "Dans les coulisses du spectacle \"Shrek, le musical\", avec la chanteuse Anaïs Delva",
-   "d": "2026-12-20",
-   "a": "https://media.radiofrance-podcast.net/podcast09/26932-20.12.2026-ITEMA_24800499-2026I13915S0354-NET_MFO_09B0D628-C3A2-43CA-BF98-9A02E676999F-21-7d088ff14cf2df1e833daf1889e61b0d.mp3",
-   "x": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-20-decembre-2026-2229440"
   }
  ]
 }
