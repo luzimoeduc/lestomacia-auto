@@ -134,6 +134,10 @@ jobs:
         continue-on-error: true
         run: python3 inserer_videos.py inserer
 
+      - name: Preparer l'affichage du message de la classe
+        continue-on-error: true
+        run: python3 message_site.py
+
       - name: Publier sur Cloudflare Pages
         if: ${{ inputs.publier }}
         working-directory: /home/runner/projet

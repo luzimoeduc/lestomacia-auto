@@ -1,0 +1,52 @@
+name: Message a la classe
+
+on:
+  workflow_dispatch:
+    inputs:
+      ordre:
+        description: "Ajout : ajout|identifiant|classes|AAAA-MM-JJ|texte encode. Retrait : retrait|identifiant. Vide = nettoyage des messages expires"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: message
+  cancel-in-progress: false
+
+jobs:
+  message:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Appliquer l'ordre
+        env:
+          ORDRE: ${{ inputs.ordre }}
+        run: python3 message_ordre.py
+
+      - name: Enregistrer le message
+        run: |
+          git config user.name "robot-lestomacia"
+          git config user.email "robot@users.noreply.github.com"
+          git add message.json
+          git diff --cached --quiet || git commit -m "Message $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase
+          git push
+
+      - name: Premiere activation - mettre le site en ligne une fois
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ORDRE_PRESENT: ${{ inputs.ordre != '' && 'oui' || '' }}
+        run: |
+          if [ ! -f message_site_actif.txt ] && [ -n "$ORDRE_PRESENT" ]; then
+            gh workflow run publier_cours.yml -f publier=true
+            echo "Mise en ligne demandee le $(date -u +'%Y-%m-%d %H:%M') UTC" > message_site_actif.txt
+            git add message_site_actif.txt
+            git commit -m "Message : site a mettre en ligne une fois"
+            git pull --rebase
+            git push
+          fi
