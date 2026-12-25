@@ -9,6 +9,13 @@
    "x": "https://www.arte.tv/fr/videos/117187-000-A/"
   },
   {
+   "t": "Camille Saint-Saëns : Oratorio de Noël — Orchestre philharmonique de Strasbourg",
+   "d": "2026-12-25",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F123373-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/123373-000-A/"
+  },
+  {
    "t": "Christmas in Helsinki — Finnish National Opera",
    "d": "2026-12-24",
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133871-000-A&lang=fr_FR",
@@ -49,18 +56,16 @@
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135734-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/135734-000-A/"
-  },
-  {
-   "t": "Vivaldi et Mozart au Musée du Louvre",
-   "d": "2026-12-22",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F111070-000-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/111070-000-A/"
   }
  ],
  "podcasts": [
   {
-   "t": "Ça dit quoi ?",
+   "t": "Salut l'info !",
+   "d": "2026-12-25",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-2858216"
+  },
+  {
+   "t": "La Coupe du monde de foot, ça dit quoi ?",
    "d": "2026-12-25",
    "a": "https://media.radiofrance-podcast.net/podcast09/27027-25.12.2026-ITEMA_24807276-2026I51870S0359-NET_MFO_9F87BF54-4D60-4EFA-9BCA-4C60BA70EBBF-21-aaee8e97ef184b937b1f9d9d525fb112.mp3",
    "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094"
@@ -100,12 +105,6 @@
    "d": "2026-12-22",
    "a": "https://media.radiofrance-podcast.net/podcast09/26625-22.12.2026-ITEMA_24803212-2026C36128S0356-NET_MFC_99995219-31DD-442F-9D1A-D4CBC66930A9-25-2177e1e86b0d874ef508552f48ab0ac4.m4a",
    "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/anges-et-demons-magie-rituelle-au-moyen-age-1124330"
-  },
-  {
-   "t": "Le climat en 2026, ça dit quoi ?",
-   "d": "2026-12-22",
-   "a": "https://media.radiofrance-podcast.net/podcast09/27027-22.12.2026-ITEMA_24803132-2026I51870S0356-NET_MFO_44112FBA-B6EF-43E8-8369-7418FE0C4BBC-21-e23b034d6444cac0d367d1a23f623385.mp3",
-   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-8805335"
   }
  ]
 }

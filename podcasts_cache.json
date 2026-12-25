@@ -1304,15 +1304,6 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-8746622",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26745-02.10.2026-ITEMA_24695923-2026I37308S0275-NET_MFO_88CC0324-6AEC-4725-83FC-4A80394BF851-21-1e207bcaa050ccb902fcdd7c7f11cc4c.mp3"
  },
- "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-1520192": {
-  "titre": "Balade avec un forestier, le pape en France et une nouvelle espèce de chat sauvage",
-  "serie": "",
-  "date": "2026-09-25T08:00:00.000Z",
-  "resume": "L'opération \"Tous en forêt\", la visite du pape en France et une nouvelle espèce de félin : c'est le programme du nouvel épisode de \"Salut l'info !\"",
-  "duree": "19 min",
-  "url": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-1520192",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26745-25.09.2026-ITEMA_24686496-2026I37308S0268-NET_MFO_6061E8C4-D898-4F88-89D1-651808203A20-21-c009fa0fca68ec580b2550ae6a4bb6ab.mp3"
- },
  "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-19-decembre-2026-6173754": {
   "titre": "Certains produits alimentaires sont-ils interdits sur les marchés de Noël ?",
   "serie": "",
@@ -1609,6 +1600,15 @@
   "duree": "58 min",
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/robert-houdin-et-la-magie-devient-spectacle-6925377",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-24.12.2026-ITEMA_24805983-2026C36128E0035-NET_MFC_C32EB921-76C2-4FF9-A872-0964B5F88781-25-b33fc78904da07467ea3604efcb9f260.m4a"
+ },
+ "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-2858216": {
+  "titre": "Salut l'info !",
+  "serie": "",
+  "date": "2026-12-25T09:00:00.000Z",
+  "resume": "",
+  "duree": "",
+  "url": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-2858216",
+  "audio": ""
  },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",
@@ -2547,10 +2547,10 @@
   "audio": "https://media.radiofrance-podcast.net/podcast09/21997-23.10.2024-ITEMA_23896530-2024I43371E0005-25.m4a"
  },
  "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094": {
-  "titre": "Ça dit quoi ?",
+  "titre": "La Coupe du monde de foot, ça dit quoi ?",
   "serie": "",
   "date": "2026-12-25T06:00:00.000Z",
-  "resume": "",
+  "resume": "Ce vendredi 25 décembre, la Coupe du monde de football 2026 a été l'occasion de nombreuses polémiques et critiques. Le président de la FIFA, Gianni Infantino, joue sa place lors du prochain congrès en mars.",
   "duree": "6 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094",
   "audio": "https://media.radiofrance-podcast.net/podcast09/27027-25.12.2026-ITEMA_24807276-2026I51870S0359-NET_MFO_9F87BF54-4D60-4EFA-9BCA-4C60BA70EBBF-21-aaee8e97ef184b937b1f9d9d525fb112.mp3"

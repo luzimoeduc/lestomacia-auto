@@ -574,7 +574,7 @@
   }
  },
  "135157-000-A": {
-  "_ts": 1798118456.8100019,
+  "_ts": 1798204370.735198,
   "v": {
    "id": "135157-000-A",
    "titre": "Haendel : Le Messie",
@@ -1274,7 +1274,7 @@
   }
  },
  "130514-010-A": {
-  "_ts": 1798118465.9944997,
+  "_ts": 1798204383.7866583,
   "v": {
    "id": "130514-010-A",
    "titre": "\"Olé\", ce mot espagnol que les Français ont déformé",
@@ -1344,7 +1344,7 @@
   }
  },
  "126484-038-A": {
-  "_ts": 1798118467.4721692,
+  "_ts": 1798204387.2207155,
   "v": {
    "id": "126484-038-A",
    "titre": "Tracks",
@@ -1358,7 +1358,7 @@
   }
  },
  "130517-022-A": {
-  "_ts": 1798118468.2550077,
+  "_ts": 1798204388.294892,
   "v": {
    "id": "130517-022-A",
    "titre": "Tracks",
@@ -2422,7 +2422,7 @@
   }
  },
  "130043-000-A": {
-  "_ts": 1798118457.4981437,
+  "_ts": 1798204374.7847388,
   "v": {
    "id": "130043-000-A",
    "titre": "Jean-Michel Jarre",
@@ -2534,7 +2534,7 @@
   }
  },
  "075193-000-A": {
-  "_ts": 1798118462.8039844,
+  "_ts": 1798204380.0227652,
   "v": {
    "id": "075193-000-A",
    "titre": "Paris : flâner à travers la Belle Époque",
@@ -3710,7 +3710,7 @@
   }
  },
  "131575-000-A": {
-  "_ts": 1798118438.3475125,
+  "_ts": 1798204344.241231,
   "v": {
    "id": "131575-000-A",
    "titre": "François d’Assise - L’exigence de la foi",
@@ -3724,7 +3724,7 @@
   }
  },
  "106658-000-A": {
-  "_ts": 1798118439.1192324,
+  "_ts": 1798204346.1399713,
   "v": {
    "id": "106658-000-A",
    "titre": "Bon voyage camarades ! La RDA part en croisière",
@@ -3738,7 +3738,7 @@
   }
  },
  "135425-000-A": {
-  "_ts": 1798118439.9065897,
+  "_ts": 1798204347.1188293,
   "v": {
    "id": "135425-000-A",
    "titre": "Île de la cité, histoire du berceau de la France",
@@ -3752,7 +3752,7 @@
   }
  },
  "115532-000-A": {
-  "_ts": 1798118440.6870732,
+  "_ts": 1798204348.1359155,
   "v": {
    "id": "115532-000-A",
    "titre": "Machocratie - La fabrique du mâle",
@@ -3766,7 +3766,7 @@
   }
  },
  "127454-004-A": {
-  "_ts": 1798118441.4807315,
+  "_ts": 1798204349.1441307,
   "v": {
    "id": "127454-004-A",
    "titre": "Est-il vrai que les messages cryptés ont modifié l’histoire ?",
@@ -3822,7 +3822,7 @@
   }
  },
  "111070-000-A": {
-  "_ts": 1798118459.6841218,
+  "_ts": 1798204373.724132,
   "v": {
    "id": "111070-000-A",
    "titre": "Vivaldi et Mozart au Musée du Louvre",
@@ -3836,7 +3836,7 @@
   }
  },
  "127025-000-A": {
-  "_ts": 1798118460.401829,
+  "_ts": 1798204376.1768408,
   "v": {
    "id": "127025-000-A",
    "titre": "En masse, by Circa",
@@ -3850,7 +3850,7 @@
   }
  },
  "127507-006-A": {
-  "_ts": 1798118461.1923985,
+  "_ts": 1798204377.2052395,
   "v": {
    "id": "127507-006-A",
    "titre": "Baxter Dury",
@@ -3864,7 +3864,7 @@
   }
  },
  "121404-000-A": {
-  "_ts": 1798118463.5348861,
+  "_ts": 1798204381.2753263,
   "v": {
    "id": "121404-000-A",
    "titre": "Fascination bandonéon",
@@ -3878,21 +3878,21 @@
   }
  },
  "126484-036-A": {
-  "_ts": 1798118469.0959353,
+  "_ts": 1798204389.330434,
   "v": {
    "id": "126484-036-A",
    "titre": "Tracks",
    "sous_titre": "La lo-fi, condamnée à être une musique de fond ?",
    "resume": "Pas de stars, pas d’albums et pas d’artistes phares, le lo-fi hip-hop cumule pourtant des millions d’auditeurs par jour. Connue du grand public par le biais de playlists sur Spotify ou de chaînes Youtube telle que Lofi Girl, cette musique est écoutée massivement… sans l’être vraiment. À l’heure de la musique IA et des algorithmes, peut-on encore trouver de la lo-fi artisanale ?",
    "duree": 19,
-   "image": "https://api-cdn.arte.tv/img/v2/image/vjRiHvFpAUn4bMg7eZ8hC7/940x530",
+   "image": "https://api-cdn.arte.tv/img/v2/image/TgCxgYGmutSeMTb2xkHhCo/940x530",
    "fin": "2029-09-17",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-036-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/126484-036-A/"
   }
  },
  "130517-013-A": {
-  "_ts": 1798118469.9821131,
+  "_ts": 1798204390.3702118,
   "v": {
    "id": "130517-013-A",
    "titre": "Tracks",
@@ -3920,7 +3920,7 @@
   }
  },
  "126484-057-A": {
-  "_ts": 1798118470.770239,
+  "_ts": 1798204391.3796835,
   "v": {
    "id": "126484-057-A",
    "titre": "Tracks",
@@ -3934,7 +3934,7 @@
   }
  },
  "126484-035-A": {
-  "_ts": 1798118471.5677845,
+  "_ts": 1798204392.4057434,
   "v": {
    "id": "126484-035-A",
    "titre": "Tracks",
@@ -3948,7 +3948,7 @@
   }
  },
  "126484-003-A": {
-  "_ts": 1798118472.345183,
+  "_ts": 1798204393.4701047,
   "v": {
    "id": "126484-003-A",
    "titre": "Tracks",
@@ -3962,7 +3962,7 @@
   }
  },
  "126484-010-A": {
-  "_ts": 1798118473.115571,
+  "_ts": 1798204394.4977877,
   "v": {
    "id": "126484-010-A",
    "titre": "Tracks",
@@ -3976,7 +3976,7 @@
   }
  },
  "126484-011-A": {
-  "_ts": 1798118473.9085255,
+  "_ts": 1798204395.5354104,
   "v": {
    "id": "126484-011-A",
    "titre": "Tracks",
@@ -3990,7 +3990,7 @@
   }
  },
  "126484-025-A": {
-  "_ts": 1798118474.6984696,
+  "_ts": 1798204396.5566192,
   "v": {
    "id": "126484-025-A",
    "titre": "Tracks",
@@ -4004,7 +4004,7 @@
   }
  },
  "130517-008-A": {
-  "_ts": 1798118475.386453,
+  "_ts": 1798204397.6078124,
   "v": {
    "id": "130517-008-A",
    "titre": "Tracks",
@@ -4032,7 +4032,7 @@
   }
  },
  "112249-000-A": {
-  "_ts": 1798118455.9688537,
+  "_ts": 1798204368.712528,
   "v": {
    "id": "112249-000-A",
    "titre": "Eastwood Symphonic : une affaire de famille",
@@ -4141,6 +4141,20 @@
    "fin": "2027-02-28",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F117187-000-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/117187-000-A/"
+  }
+ },
+ "123373-000-A": {
+  "_ts": 1798204369.7007535,
+  "v": {
+   "id": "123373-000-A",
+   "titre": "Camille Saint-Saëns : Oratorio de Noël",
+   "sous_titre": "Orchestre philharmonique de Strasbourg",
+   "resume": "L’Orchestre philharmonique de Strasbourg, sous la direction d'Aziz Shokhakimov, présente une œuvre rare de Camille Saint-Saëns : l’Oratorio de Noël. Composée en 1858, alors que le compositeur n’avait que 23 ans, cette pièce, proche de la cantate, reste peu jouée sur scène, ce qui rend son exécution assez inédite.",
+   "duree": 45,
+   "image": "https://api-cdn.arte.tv/img/v2/image/XLuH6yAN5yJbytj4nieusg/940x530",
+   "fin": "2027-03-31",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F123373-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/123373-000-A/"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T07:30:05+00:00",
+ "maj": "2026-12-25T13:12:29+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -1022,6 +1022,28 @@
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
+   "id": "123373-000-A",
+   "titre": "Camille Saint-Saëns : Oratorio de Noël",
+   "sous_titre": "Orchestre philharmonique de Strasbourg",
+   "resume": "L’Orchestre philharmonique de Strasbourg, sous la direction d'Aziz Shokhakimov, présente une œuvre rare de Camille Saint-Saëns : l’Oratorio de Noël. Composée en 1858, alors que le compositeur n’avait que 23 ans, cette pièce, proche de la cantate, reste peu jouée sur scène, ce qui rend son exécution assez inédite.",
+   "duree": 45,
+   "image": "https://api-cdn.arte.tv/img/v2/image/XLuH6yAN5yJbytj4nieusg/940x530",
+   "fin": "2027-03-31",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F123373-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/123373-000-A/",
+   "source": "ARTE",
+   "matiere": "Musique",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Concert",
+   "serie": "Orchestre philharmonique de Strasbourg",
+   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
+  },
+  {
    "id": "133673-000-A",
    "titre": "Feu! Chatterton dans la carrière Sarragan",
    "sous_titre": "Passengers",
@@ -1107,28 +1129,6 @@
    ],
    "type": "Concert",
    "serie": "ARTE Folk You au Château d'Hérouville",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "130043-000-A",
-   "titre": "Jean-Michel Jarre",
-   "sous_titre": "Live in Sevilla",
-   "resume": "Jean-Michel Jarre dévoile un concert-spectacle immersif au cœur de la somptueuse Plaza de España de Séville, transformée en écrin scénique d’exception le temps d’une soirée.",
-   "duree": 92,
-   "image": "https://api-cdn.arte.tv/img/v2/image/dewX6XLJjVbcgkR3U2tak5/940x530",
-   "fin": "2027-12-14",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130043-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/130043-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Live in Sevilla",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
@@ -1349,6 +1349,28 @@
    ],
    "type": "Concert",
    "serie": "",
+   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
+  },
+  {
+   "id": "130043-000-A",
+   "titre": "Jean-Michel Jarre",
+   "sous_titre": "Live in Sevilla",
+   "resume": "Jean-Michel Jarre dévoile un concert-spectacle immersif au cœur de la somptueuse Plaza de España de Séville, transformée en écrin scénique d’exception le temps d’une soirée.",
+   "duree": 92,
+   "image": "https://api-cdn.arte.tv/img/v2/image/dewX6XLJjVbcgkR3U2tak5/940x530",
+   "fin": "2027-12-14",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130043-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/130043-000-A/",
+   "source": "ARTE",
+   "matiere": "Musique",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Concert",
+   "serie": "Live in Sevilla",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
