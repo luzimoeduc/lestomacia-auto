@@ -2546,6 +2546,15 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-4-des-satellites-en-orbite-5854030",
   "audio": "https://media.radiofrance-podcast.net/podcast09/21997-23.10.2024-ITEMA_23896530-2024I43371E0005-25.m4a"
  },
+ "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094": {
+  "titre": "Ça dit quoi ?",
+  "serie": "",
+  "date": "2026-12-25T06:00:00.000Z",
+  "resume": "",
+  "duree": "6 min",
+  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-25.12.2026-ITEMA_24807276-2026I51870S0359-NET_MFO_9F87BF54-4D60-4EFA-9BCA-4C60BA70EBBF-21-aaee8e97ef184b937b1f9d9d525fb112.mp3"
+ },
  "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-3190842": {
   "titre": "Internet en 2026, forcément politique ? Ça dit quoi ?",
   "serie": "",
@@ -2644,15 +2653,6 @@
   "duree": "6 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9827609",
   "audio": "https://media.radiofrance-podcast.net/podcast09/27027-10.12.2026-ITEMA_24787206-2026I51870S0344-NET_MFO_581F53B5-6DA4-43BA-AD6D-DF4FD5E2283A-21-4f2aa6595a72f1cef8e29ab0174827c0.mp3"
- },
- "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-7274766": {
-  "titre": "L'AfD officiellement au pouvoir, les IA parlent entre elles et le record d'Orelsan : ça dit quoi ce 9 décembre ?",
-  "serie": "",
-  "date": "2026-12-09T06:00:00.000Z",
-  "resume": "Ce mercredi 9 décembre, le parti d'extrême droite allemand AfD est officiellement à la tête du land de Saxe Anhalt, les agents IA communiquent entre elles via le Neuralese, langage que personne ne comprend, et Orelsan va enchaîner 15 dates à l'Accor Arena de Paris.",
-  "duree": "6 min",
-  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-7274766",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-09.12.2026-ITEMA_24785670-2026I51870S0343-NET_MFO_A9EE498B-D853-4EB0-BAFE-CC4F7691E643-21-3395a132b401ad30d14c2ba42bb4a7a5.mp3"
  },
  "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-1-la-jeune-fille-et-le-magicien-1157086": {
   "titre": "La Jeune Fille et le Magicien",

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T01:31:09+00:00",
+ "maj": "2026-12-25T07:36:06+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -4063,6 +4063,15 @@
    "description": "Chaque matin, avec Sarah Calamand, retrouvez un shot d'actualité : les informations importantes du jour expliquées en 5 minutes chrono ! Pour participer, laisse-nous un vocal ici : https://voxm.io/p/uJNmI",
    "episodes": [
     {
+     "titre": "Ça dit quoi ?",
+     "serie": "",
+     "date": "2026-12-25T06:00:00.000Z",
+     "resume": "",
+     "duree": "6 min",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-25.12.2026-ITEMA_24807276-2026I51870S0359-NET_MFO_9F87BF54-4D60-4EFA-9BCA-4C60BA70EBBF-21-aaee8e97ef184b937b1f9d9d525fb112.mp3"
+    },
+    {
      "titre": "Internet en 2026, forcément politique ? Ça dit quoi ?",
      "serie": "",
      "date": "2026-12-24T06:00:00.000Z",
@@ -4124,15 +4133,6 @@
      "duree": "7 min",
      "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4117688",
      "audio": "https://media.radiofrance-podcast.net/podcast09/27027-16.12.2026-ITEMA_24795363-2026I51870S0350-NET_MFO_E9A9EA99-192C-4CCC-9CC6-37661408C28C-21-73ace88ac1cc5c715d3e7270c8bc12d9.mp3"
-    },
-    {
-     "titre": "Mort de Raoni, Poutine vs Europe au G20 et fin de la 2G : ça dit quoi ce mardi 15 décembre ?",
-     "serie": "",
-     "date": "2026-12-15T06:00:00.000Z",
-     "resume": "Ce mardi 15 décembre, on revient sur la mort du cacique Raoni Metuktire, figure emblématique de la défense de l'Amazonie, à Miami, Donald Trump invite Vladimir Poutine en visioconférence au G20 et le réseau 2G s'éteint définitivement aujourd'hui.",
-     "duree": "7 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5542279",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-15.12.2026-ITEMA_24793887-2026I51870S0349-NET_MFO_EF12139F-E529-462D-AB0B-9A0F2611F315-21-dbc2ccdef93d92169bd8c3caafb8f827.mp3"
     }
    ]
   }

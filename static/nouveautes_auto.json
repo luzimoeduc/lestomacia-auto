@@ -2,6 +2,13 @@
  "genere": "2026-12-25",
  "videos": [
   {
+   "t": "Un chant de Noël — Un ballet d'après Charles Dickens",
+   "d": "2026-12-25",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F117187-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/117187-000-A/"
+  },
+  {
    "t": "Christmas in Helsinki — Finnish National Opera",
    "d": "2026-12-24",
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133871-000-A&lang=fr_FR",
@@ -49,16 +56,15 @@
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F111070-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/111070-000-A/"
-  },
-  {
-   "t": "En masse, by Circa",
-   "d": "2026-12-22",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127025-000-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/127025-000-A/"
   }
  ],
  "podcasts": [
+  {
+   "t": "Ça dit quoi ?",
+   "d": "2026-12-25",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27027-25.12.2026-ITEMA_24807276-2026I51870S0359-NET_MFO_9F87BF54-4D60-4EFA-9BCA-4C60BA70EBBF-21-aaee8e97ef184b937b1f9d9d525fb112.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094"
+  },
   {
    "t": "Robert-Houdin, et la magie devient spectacle",
    "d": "2026-12-24",
@@ -100,12 +106,6 @@
    "d": "2026-12-22",
    "a": "https://media.radiofrance-podcast.net/podcast09/27027-22.12.2026-ITEMA_24803132-2026I51870S0356-NET_MFO_44112FBA-B6EF-43E8-8369-7418FE0C4BBC-21-e23b034d6444cac0d367d1a23f623385.mp3",
    "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-8805335"
-  },
-  {
-   "t": "Magie et divination, les voies surnaturelles de l'Antiquité",
-   "d": "2026-12-21",
-   "a": "https://media.radiofrance-podcast.net/podcast09/26625-21.12.2026-ITEMA_24801651-2026C36128S0355-NET_MFC_30831669-466B-47D1-83AB-297E9BEF0292-25-689c9af99a32df219b90c98ff9ddd70b.m4a",
-   "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/magie-et-divination-les-voies-surnaturelles-de-l-antiquite-6438245"
   }
  ]
 }
