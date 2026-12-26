@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T01:23:02+00:00",
+ "maj": "2026-12-26T07:20:10+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -934,15 +934,15 @@
    "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
   },
   {
-   "id": "112249-000-A",
-   "titre": "Eastwood Symphonic : une affaire de famille",
-   "sous_titre": "",
-   "resume": "En hommage à Clint Eastwood, légendaire cinéaste et fin mélomane disparu le 22 décembre 2026, ARTE vous propose de (re)découvrir ce moment musical et complice au cours duquel son fils Kyle, jazzman et contrebassiste, revisite en version symphonique les bandes originales des films de son père. Un concert où s’exprime une touchante relation filiale, ponctué d’un échange sur leur rapport respectif à ",
-   "duree": 90,
-   "image": "https://api-cdn.arte.tv/img/v2/image/kfiZ2PjuwNb6YxJV4rZz7L/940x530",
-   "fin": "2027-06-21",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/112249-000-A/",
+   "id": "129956-000-A",
+   "titre": "45e Festival mondial du Cirque de Demain",
+   "sous_titre": "Présenté par Calixte de Nigremont (version intégrale)",
+   "resume": "Le Festival Mondial du Cirque de Demain revient nous faire rêver à l’occasion de sa 45ème édition. Un spectacle de haute volée, rythmé par de jeunes artistes venus du monde entier et bien sûr l’ineffable monsieur loyal Calixte de Nigremont.",
+   "duree": 149,
+   "image": "https://api-cdn.arte.tv/img/v2/image/t2Uykb9vbQPEtrzk58dkhd/940x530",
+   "fin": "2027-01-24",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F129956-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/129956-000-A/",
    "source": "ARTE",
    "matiere": "Musique",
    "niveaux": [
@@ -952,7 +952,7 @@
     "3e"
    ],
    "type": "Concert",
-   "serie": "",
+   "serie": "Présenté par Calixte de Nigremont (version intégrale)",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
@@ -978,15 +978,15 @@
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
-   "id": "117187-000-A",
-   "titre": "Un chant de Noël",
-   "sous_titre": "Un ballet d'après Charles Dickens",
-   "resume": "Sur une musique composée par Sally Beamish, tantôt festive (intégrant les thèmes de chants de Noël anglais) tantôt spectrale, le chorégraphe britannique David Bintley orchestre un ébouriffant spectacle en costumes inspiré de Dickens, créé pour l’Opéra national de Finlande à l’hiver 2023.",
-   "duree": 103,
-   "image": "https://api-cdn.arte.tv/img/v2/image/QserrHamGdtX8yzvKpm736/940x530",
-   "fin": "2027-02-28",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F117187-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/117187-000-A/",
+   "id": "112249-000-A",
+   "titre": "Eastwood Symphonic : une affaire de famille",
+   "sous_titre": "",
+   "resume": "En hommage à Clint Eastwood, légendaire cinéaste et fin mélomane disparu le 22 décembre 2026, ARTE vous propose de (re)découvrir ce moment musical et complice au cours duquel son fils Kyle, jazzman et contrebassiste, revisite en version symphonique les bandes originales des films de son père. Un concert où s’exprime une touchante relation filiale, ponctué d’un échange sur leur rapport respectif à ",
+   "duree": 90,
+   "image": "https://api-cdn.arte.tv/img/v2/image/kfiZ2PjuwNb6YxJV4rZz7L/940x530",
+   "fin": "2027-06-21",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/112249-000-A/",
    "source": "ARTE",
    "matiere": "Musique",
    "niveaux": [
@@ -996,7 +996,7 @@
     "3e"
    ],
    "type": "Concert",
-   "serie": "Un ballet d'après Charles Dickens",
+   "serie": "",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
@@ -1022,15 +1022,15 @@
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
-   "id": "123373-000-A",
-   "titre": "Camille Saint-Saëns : Oratorio de Noël",
-   "sous_titre": "Orchestre philharmonique de Strasbourg",
-   "resume": "L’Orchestre philharmonique de Strasbourg, sous la direction d'Aziz Shokhakimov, présente une œuvre rare de Camille Saint-Saëns : l’Oratorio de Noël. Composée en 1858, alors que le compositeur n’avait que 23 ans, cette pièce, proche de la cantate, reste peu jouée sur scène, ce qui rend son exécution assez inédite.",
-   "duree": 45,
-   "image": "https://api-cdn.arte.tv/img/v2/image/XLuH6yAN5yJbytj4nieusg/940x530",
-   "fin": "2027-03-31",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F123373-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/123373-000-A/",
+   "id": "117187-000-A",
+   "titre": "Un chant de Noël",
+   "sous_titre": "Un ballet d'après Charles Dickens",
+   "resume": "Sur une musique composée par Sally Beamish, tantôt festive (intégrant les thèmes de chants de Noël anglais) tantôt spectrale, le chorégraphe britannique David Bintley orchestre un ébouriffant spectacle en costumes inspiré de Dickens, créé pour l’Opéra national de Finlande à l’hiver 2023.",
+   "duree": 103,
+   "image": "https://api-cdn.arte.tv/img/v2/image/QserrHamGdtX8yzvKpm736/940x530",
+   "fin": "2027-02-28",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F117187-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/117187-000-A/",
    "source": "ARTE",
    "matiere": "Musique",
    "niveaux": [
@@ -1040,7 +1040,7 @@
     "3e"
    ],
    "type": "Concert",
-   "serie": "Orchestre philharmonique de Strasbourg",
+   "serie": "Un ballet d'après Charles Dickens",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
