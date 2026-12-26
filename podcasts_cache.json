@@ -80,15 +80,6 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/archeologie-des-depotoirs-la-poubelle-pour-aller-fouiller-6178310",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-14.12.2026-ITEMA_24792008-2026C36128S0348-NET_MFC_1A3D2EAA-4FD5-4088-9FC7-19189CD5364A-25-25a5d366242c61d0a28d6c1ce5508b48.m4a"
  },
- "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/n-oublie-pas-mon-petit-soulier-une-histoire-du-cadeau-de-noel-3088045": {
-  "titre": "\"N’oublie pas mon petit soulier\" : une histoire du cadeau de Noël",
-  "serie": "Jouer en société, d’où viennent les règles du jeu ?",
-  "date": "2020-12-17T08:06:25.000Z",
-  "resume": "AUDIO Jouer en société, d’où viennent les règles du jeu ?, épisode 4/4 : \"N’oublie pas mon petit soulier\" : une histoire du cadeau de Noël. Une série inédite proposée par France Culture. Écoutez \"N’oublie pas mon petit soulier\" : une histoire du cadeau de Noël, et découvrez nos podcasts en ligne.",
-  "duree": "51 min",
-  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/n-oublie-pas-mon-petit-soulier-une-histoire-du-cadeau-de-noel-3088045",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-13.12.2026-ITEMA_24790886-2020C36128S0352-NET_MFC_8904FE85-D8D3-4AF0-8ED8-390539C0B52F-25-158b4f5954f94ea1365123bacc840ca9.m4a"
- },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-de-tina/les-12-anciles-1842060": {
   "titre": "Les 12 anciles",
   "serie": "Tina et les boucliers de Mars",
@@ -1609,6 +1600,15 @@
   "duree": "",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-2858216",
   "audio": ""
+ },
+ "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/passion-jane-austen-la-regence-anglaise-sous-les-projecteurs-4897714": {
+  "titre": "Passion Jane Austen, la Régence anglaise sous les projecteurs",
+  "serie": "Jane Austen en son temps",
+  "date": "2025-11-27T08:00:00.000Z",
+  "resume": "AUDIO Jane Austen en son temps, épisode  : Passion Jane Austen, la Régence anglaise sous les projecteurs. Une série inédite proposée par France Culture. Écoutez Passion Jane Austen, la Régence anglaise sous les projecteurs, et découvrez nos podcasts en ligne.",
+  "duree": "58 min",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/passion-jane-austen-la-regence-anglaise-sous-les-projecteurs-4897714",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-26.12.2026-ITEMA_24808323-2025C36128S0331-NET_MFC_29F47992-1718-49C4-B1B6-B6121E13B692-25-9bcddf0d6b4c3b79fc25c44f94116eab.m4a"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",
