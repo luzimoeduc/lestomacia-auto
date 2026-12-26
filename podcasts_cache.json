@@ -1394,15 +1394,6 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-10-octobre-2026-3412511",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26951-10.10.2026-ITEMA_24706315-2026I46058S0283-NET_MFO_9D9877D9-97BF-4A4B-B440-1EF55FC45F6A-21-17567b6921c402db94ffa5c6c3a3934f.mp3"
  },
- "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-03-octobre-2026-8783585": {
-  "titre": "Un astéroïde va-t-il s'écraser sur la Terre en avril 2029 ?",
-  "serie": "",
-  "date": "2026-10-03T15:52:30.000Z",
-  "resume": "Un astéroïde va passer à proximité de la Terre, le 13 avril 2029. Certains collégiens pensent qu'il va percuter notre planète et s'inquiètent des conséquences que cela pourrait avoir.",
-  "duree": "2 min",
-  "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-03-octobre-2026-8783585",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26951-03.10.2026-ITEMA_24697112-2026I46058S0276-NET_MFO_B808ABF5-946A-418A-9251-ED668D38DF1B-21-824602591c50ef515818956aab529008.mp3"
- },
  "https://www.radiofrance.fr/ici/podcasts/les-malefiques-ces-creatures-fantastiques-qui-peuplent-les-contes-en-france/les-simiots-ces-mysterieux-et-redoutables-singes-de-catalogne-7297458": {
   "titre": "Les Simiots, ces mystérieux et redoutables singes de Catalogne",
   "serie": "",
@@ -1609,6 +1600,15 @@
   "duree": "58 min",
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/passion-jane-austen-la-regence-anglaise-sous-les-projecteurs-4897714",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-26.12.2026-ITEMA_24808323-2025C36128S0331-NET_MFC_29F47992-1718-49C4-B1B6-B6121E13B692-25-9bcddf0d6b4c3b79fc25c44f94116eab.m4a"
+ },
+ "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-26-decembre-2026-6866400": {
+  "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+  "serie": "",
+  "date": "2026-12-26T16:52:30.000Z",
+  "resume": "Si les effets de l'IA se font déjà sentir, on ne peut pas dire que tous les métiers numériques vont disparaître dans les années à venir.",
+  "duree": "3 min",
+  "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-26-decembre-2026-6866400",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/26951-26.12.2026-ITEMA_24808282-2026I46058S0360-NET_MFO_BB03FCB2-CE1B-4E8C-B860-4111DC8B4803-21-c122e1bf1622606c8c53fe14479e5705.mp3"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",

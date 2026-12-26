@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T13:13:15+00:00",
+ "maj": "2026-12-26T19:05:12+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -3676,6 +3676,15 @@
    "description": "Éducation aux médias : on vérifie ce qu'on voit et ce qu'on entend.",
    "episodes": [
     {
+     "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+     "serie": "",
+     "date": "2026-12-26T16:52:30.000Z",
+     "resume": "Si les effets de l'IA se font déjà sentir, on ne peut pas dire que tous les métiers numériques vont disparaître dans les années à venir.",
+     "duree": "3 min",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-26-decembre-2026-6866400",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/26951-26.12.2026-ITEMA_24808282-2026I46058S0360-NET_MFO_BB03FCB2-CE1B-4E8C-B860-4111DC8B4803-21-c122e1bf1622606c8c53fe14479e5705.mp3"
+    },
+    {
      "titre": "Certains produits alimentaires sont-ils interdits sur les marchés de Noël ?",
      "serie": "",
      "date": "2026-12-19T16:52:30.000Z",
@@ -3737,15 +3746,6 @@
      "duree": "3 min",
      "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-07-novembre-2026-5834390",
      "audio": "https://media.radiofrance-podcast.net/podcast09/26951-07.11.2026-ITEMA_24742994-2026I46058S0311-NET_MFO_A25918CB-C71D-4B1E-831F-4100EB9989A4-21-05cc9d0b83182b8dcda95aae56ab30d9.mp3"
-    },
-    {
-     "titre": "Les applications peuvent-elles nous géolocaliser automatiquement lorsqu'on accepte leurs conditions d'utilisation ?",
-     "serie": "",
-     "date": "2026-10-31T16:52:30.000Z",
-     "resume": "Nos déplacements sont des informations précieuses, notamment pour les entreprises publicitaires. Maram, collégienne dans l'Essonne, s'interroge sur l'utilisation de ces données et les moyens de protéger sa vie privée.",
-     "duree": "2 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-31-octobre-2026-4945095",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/26951-31.10.2026-ITEMA_24733571-2026I46058S0304-NET_MFO_A3EF5252-D4FD-4038-966E-45F5F027EF96-21-23a27ad29ca425bfe2f06e7c3189dabf.mp3"
     }
    ]
   },
