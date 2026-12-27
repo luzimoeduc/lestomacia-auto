@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T01:22:56+00:00",
+ "maj": "2026-12-27T07:18:34+00:00",
  "videos": [
   {
    "id": "130517-016-A",
@@ -11,6 +11,19 @@
    "fin": "2031-11-18",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130517-016-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/130517-016-A/",
+   "source": "ARTE",
+   "type": "Culture"
+  },
+  {
+   "id": "106277-000-A",
+   "titre": "Naples - Cité des arts",
+   "sous_titre": "",
+   "resume": "À l’ombre du Vésuve, Naples, en plein boom touristique, peut se targuer du titre de \"cité des arts\". De Pompéi, où le temps s’est figé il y a deux mille ans, aux chefs-d’oeuvre du Caravage, en passant par la chapelle Sansevero et son beau Christ voilé, la ville aujourd’hui exhibe ses trésors.",
+   "duree": 53,
+   "image": "https://api-cdn.arte.tv/img/v2/image/Y5ri4s4jmHa3HwM2bCjwuN/940x530",
+   "fin": "2027-01-31",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F106277-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/106277-000-A/",
    "source": "ARTE",
    "type": "Culture"
   },
@@ -297,19 +310,6 @@
    "fin": "2031-07-01",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130517-008-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/130517-008-A/",
-   "source": "ARTE",
-   "type": "Culture"
-  },
-  {
-   "id": "126484-060-A",
-   "titre": "Tracks",
-   "sous_titre": "Raï new gen : comment la diaspora transforme l’héritage algérien",
-   "resume": "La musique la plus emblématique de l'Algérie, c’est le raï. Symbole de liberté et musique du peuple, elle permet d’aborder les sujets les plus tabous depuis près d’un siècle. Aujourd'hui, les jeunes artistes de la diaspora s’en emparent pour faire vivre et réactualiser son héritage. \"Tracks\" part à la rencontre des visages de ce rai new gen : Losez, Zouj, Leila Moon, Mystique, 3headedmamba, Cheikh",
-   "duree": 22,
-   "image": "https://api-cdn.arte.tv/img/v2/image/T9nWGsSsYDqP52BiWfpNQk/940x530",
-   "fin": "2029-05-28",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-060-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/126484-060-A/",
    "source": "ARTE",
    "type": "Culture"
   }
