@@ -71,15 +71,6 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/abd-al-malik-faire-rimer-le-passe-9433222",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-19.12.2026-ITEMA_24799266-2026C36128E0036-NET_MFC_5DD2075A-C7DB-4315-A462-0C2CFF7D3926-25-705c63327fd9c5e6df373eb718d11dd1.m4a"
  },
- "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/archeologie-des-depotoirs-la-poubelle-pour-aller-fouiller-6178310": {
-  "titre": "Archéologie des dépotoirs, la poubelle pour aller fouiller",
-  "serie": "Ordure ! Histoire de déchets",
-  "date": "2026-12-14T08:00:00.000Z",
-  "resume": "AUDIO Ordure ! Histoire de déchets, épisode  : Archéologie des dépotoirs, la poubelle pour aller fouiller. Une série inédite proposée par France Culture. Écoutez Archéologie des dépotoirs, la poubelle pour aller fouiller, et découvrez nos podcasts en ligne.",
-  "duree": "58 min",
-  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/archeologie-des-depotoirs-la-poubelle-pour-aller-fouiller-6178310",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-14.12.2026-ITEMA_24792008-2026C36128S0348-NET_MFC_1A3D2EAA-4FD5-4088-9FC7-19189CD5364A-25-25a5d366242c61d0a28d6c1ce5508b48.m4a"
- },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-de-tina/les-12-anciles-1842060": {
   "titre": "Les 12 anciles",
   "serie": "Tina et les boucliers de Mars",
@@ -1609,6 +1600,15 @@
   "duree": "3 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-26-decembre-2026-6866400",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26951-26.12.2026-ITEMA_24808282-2026I46058S0360-NET_MFO_BB03FCB2-CE1B-4E8C-B860-4111DC8B4803-21-c122e1bf1622606c8c53fe14479e5705.mp3"
+ },
+ "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/suivre-l-etoile-polaire-histoires-d-expeditions-arctiques-3524969": {
+  "titre": "Suivre l’étoile polaire, histoires d’expéditions arctiques",
+  "serie": "Terres de glace, histoires d’explorations polaires",
+  "date": "2024-11-13T08:00:00.000Z",
+  "resume": "AUDIO Terres de glace, histoires d’explorations polaires, épisode  : Suivre l’étoile polaire, histoires d’expéditions arctiques. Une série inédite proposée par France Culture. Écoutez Suivre l’étoile polaire, histoires d’expéditions arctiques, et découvrez nos podcasts en ligne.",
+  "duree": "59 min",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/suivre-l-etoile-polaire-histoires-d-expeditions-arctiques-3524969",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-27.12.2026-ITEMA_24809106-2024C36128S0318-NET_MFC_93922404-3008-42A4-AD71-BA3D41A2D9BF-25-c3cf2074af77327a595145dac28bb019.m4a"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",
