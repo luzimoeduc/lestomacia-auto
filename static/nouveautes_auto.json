@@ -44,21 +44,27 @@
    "x": "https://www.arte.tv/fr/videos/130432-085-A/"
   },
   {
-   "t": "Eastwood Symphonic : une affaire de famille",
-   "d": "2026-12-23",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/112249-000-A/"
-  },
-  {
    "t": "Gregory Porter — Opéra Garnier de Monte-Carlo",
    "d": "2026-12-23",
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135734-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/135734-000-A/"
+  },
+  {
+   "t": "Eastwood Symphonic : une affaire de famille",
+   "d": "2026-12-23",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/112249-000-A/"
   }
  ],
  "podcasts": [
+  {
+   "t": "franceinfo junior du dimanche 27 décembre 2026",
+   "d": "2026-12-27",
+   "a": "https://media.radiofrance-podcast.net/podcast09/26932-27.12.2026-ITEMA_24809011-2026I13915S0361-NET_MFO_8B50A3EE-B8F3-4189-AF07-FB0089D5286F-21-c333baae613faac69f9000312f552773.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-27-decembre-2026-5769638"
+  },
   {
    "t": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
    "d": "2026-12-26",
@@ -99,12 +105,6 @@
    "d": "2026-12-23",
    "a": "https://media.radiofrance-podcast.net/podcast09/27436-23.12.2026-ITEMA_24804615-2026C14993E0004-NET_MFC_A8A13F46-AEB1-4770-9F52-39687F38F583-25-8da10efede9b3b0cac697d701471c910.m4a",
    "x": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280"
-  },
-  {
-   "t": "Les violences faites aux enfants, ça dit quoi ?",
-   "d": "2026-12-23",
-   "a": "https://media.radiofrance-podcast.net/podcast09/27027-23.12.2026-ITEMA_24804553-2026I51870S0357-NET_MFO_A93D59E2-34AD-4842-9AA3-EB2D985BEC92-21-7ae99f114e4bffaff0f9dc013f24fdf4.mp3",
-   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5733668"
   }
  ]
 }

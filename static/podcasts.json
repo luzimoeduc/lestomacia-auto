@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T07:25:05+00:00",
+ "maj": "2026-12-27T13:16:12+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -3498,6 +3498,15 @@
    "description": "L'actualité expliquée aux jeunes, avec des collégiens.",
    "episodes": [
     {
+     "titre": "franceinfo junior du dimanche 27 décembre 2026",
+     "serie": "",
+     "date": "2026-12-27T12:50:30.000Z",
+     "resume": "",
+     "duree": "5 min",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-27-decembre-2026-5769638",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/26932-27.12.2026-ITEMA_24809011-2026I13915S0361-NET_MFO_8B50A3EE-B8F3-4189-AF07-FB0089D5286F-21-c333baae613faac69f9000312f552773.mp3"
+    },
+    {
      "titre": "Dans les coulisses du spectacle \"Shrek, le musical\", avec la chanteuse Anaïs Delva",
      "serie": "",
      "date": "2026-12-20T12:50:30.000Z",
@@ -3559,15 +3568,6 @@
      "duree": "4 min",
      "url": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-08-novembre-2026-8820664",
      "audio": "https://media.radiofrance-podcast.net/podcast09/26932-08.11.2026-ITEMA_24743735-2026I13915S0312-NET_MFO_AC42F316-BC21-4803-9C03-9A77E1A23D02-21-9de62e77a9a243f731bc873e06c76e15.mp3"
-    },
-    {
-     "titre": "Les enfants à la découverte des peintures de Claude Monet",
-     "serie": "",
-     "date": "2026-11-01T12:50:30.000Z",
-     "resume": "Jusqu'au 25 janvier, le musée de l'Orangerie à Paris propose aux visiteurs d'explorer le rapport au temps du peintre impressionniste Claude Monet. Visite guidée avec les enfants de franceinfo junior Annie et Lise, et Sophie Eloy la co-commissaire de l'exposition.",
-     "duree": "4 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-01-novembre-2026-9334952",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/26932-01.11.2026-ITEMA_24734326-2026I13915S0305-NET_MFO_A337EFDD-88BC-4B0D-AA2B-D9841548309A-21-6ddbc7ea48f52c686d11349692babb2f.mp3"
     }
    ]
   },

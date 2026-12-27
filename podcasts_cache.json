@@ -1178,15 +1178,6 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-11-octobre-2026-5312720",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26932-11.10.2026-ITEMA_24707079-2026I13915S0284-NET_MFO_DA317D81-A62B-4B1B-AEC2-E511E2A6936B-21-06f6410ea0780bc7cf247f7e37e0a9ac.mp3"
  },
- "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-04-octobre-2026-2584606": {
-  "titre": "Pourquoi trouve-t-on des moustiques en automne ?",
-  "serie": "",
-  "date": "2026-10-04T11:50:30.000Z",
-  "resume": "Les enfants ne sont pas épargnés par les moustiques, toujours présents cet automne. Les jeunes intervieweurs de franceinfo junior en parlent avec Frédéric Simard, entomologiste médical à l'Institut de recherche pour le développement.",
-  "duree": "4 min",
-  "url": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-04-octobre-2026-2584606",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26932-04.10.2026-ITEMA_24697884-2026I13915S0277-NET_MFO_FD2EA52F-195F-40F5-801F-511C4935E25E-21-5e8d5e61803f114d25e62c463dcbacb3.mp3"
- },
  "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-9827489": {
   "titre": "Des conseils culture pour les vacances, se souvenir de Ginette Kolinka et des Pères Noël verts",
   "serie": "",
@@ -1609,6 +1600,15 @@
   "duree": "59 min",
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/suivre-l-etoile-polaire-histoires-d-expeditions-arctiques-3524969",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-27.12.2026-ITEMA_24809106-2024C36128S0318-NET_MFC_93922404-3008-42A4-AD71-BA3D41A2D9BF-25-c3cf2074af77327a595145dac28bb019.m4a"
+ },
+ "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-27-decembre-2026-5769638": {
+  "titre": "franceinfo junior du dimanche 27 décembre 2026",
+  "serie": "",
+  "date": "2026-12-27T12:50:30.000Z",
+  "resume": "",
+  "duree": "5 min",
+  "url": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-27-decembre-2026-5769638",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/26932-27.12.2026-ITEMA_24809011-2026I13915S0361-NET_MFO_8B50A3EE-B8F3-4189-AF07-FB0089D5286F-21-c333baae613faac69f9000312f552773.mp3"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",
