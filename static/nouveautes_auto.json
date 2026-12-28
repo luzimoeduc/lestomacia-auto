@@ -60,6 +60,12 @@
  ],
  "podcasts": [
   {
+   "t": "Les cyberattaques en 2026, ça dit quoi ?",
+   "d": "2026-12-28",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27027-28.12.2026-ITEMA_24810004-2026I51870S0362-NET_MFO_3C790DBE-B965-4B1D-9BFD-F7E08842BCB5-21-ceb4b63d86f6a35d53c0ef46bc8e694c.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4658851"
+  },
+  {
    "t": "franceinfo junior du dimanche 27 décembre 2026",
    "d": "2026-12-27",
    "a": "https://media.radiofrance-podcast.net/podcast09/26932-27.12.2026-ITEMA_24809011-2026I13915S0361-NET_MFO_8B50A3EE-B8F3-4189-AF07-FB0089D5286F-21-c333baae613faac69f9000312f552773.mp3",
@@ -99,12 +105,6 @@
    "d": "2026-12-23",
    "a": "https://media.radiofrance-podcast.net/podcast09/26625-23.12.2026-ITEMA_24804632-2026C36128S0357-NET_MFC_8670A778-0BD2-49F6-A5F3-98B4C0D96D62-25-06d2e3a55802cbd99e99d0c9835ced7c.m4a",
    "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726"
-  },
-  {
-   "t": "Faut-il cesser de gronder nos enfants ?/À quoi sert le Père Noël (pour les enfants et les parents)?",
-   "d": "2026-12-23",
-   "a": "https://media.radiofrance-podcast.net/podcast09/27436-23.12.2026-ITEMA_24804615-2026C14993E0004-NET_MFC_A8A13F46-AEB1-4770-9F52-39687F38F583-25-8da10efede9b3b0cac697d701471c910.m4a",
-   "x": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280"
   }
  ]
 }

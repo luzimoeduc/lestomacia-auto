@@ -2546,6 +2546,15 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-4-des-satellites-en-orbite-5854030",
   "audio": "https://media.radiofrance-podcast.net/podcast09/21997-23.10.2024-ITEMA_23896530-2024I43371E0005-25.m4a"
  },
+ "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4658851": {
+  "titre": "Les cyberattaques en 2026, ça dit quoi ?",
+  "serie": "",
+  "date": "2026-12-28T06:00:00.000Z",
+  "resume": "Ce lundi 28 novembre, entreprises, journalistes, ministères... les vols de données se sont multipliés en 2026 allant jusqu'au piratage des frigos dans les grandes enseignes.",
+  "duree": "6 min",
+  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4658851",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-28.12.2026-ITEMA_24810004-2026I51870S0362-NET_MFO_3C790DBE-B965-4B1D-9BFD-F7E08842BCB5-21-ceb4b63d86f6a35d53c0ef46bc8e694c.mp3"
+ },
  "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094": {
   "titre": "La Coupe du monde de foot, ça dit quoi ?",
   "serie": "",
@@ -2644,15 +2653,6 @@
   "duree": "6 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5704331",
   "audio": "https://media.radiofrance-podcast.net/podcast09/27027-11.12.2026-ITEMA_24788782-2026I51870S0345-NET_MFO_771BE2AB-C1FF-4ECF-B587-F879AD0D150F-21-7f17884033b9b91253ada75c33737a88.mp3"
- },
- "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9827609": {
-  "titre": "Ginette Kolinka est morte, les labos contre la soumission chimique et V2 bloqué : ça dit quoi ce 10 décembre ?",
-  "serie": "",
-  "date": "2026-12-10T06:00:00.000Z",
-  "resume": "Ce jeudi 10 décembre, la rescapée de la Shoah Ginette Kolinka est morte à 101 ans, les laboratoires sont incités à rendre leurs médicaments identifiables quand ils sont dissous dans un liquide et le compte du tiktokeur à l'origine de la manif du 17 octobre a été bloqué en France.",
-  "duree": "6 min",
-  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9827609",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-10.12.2026-ITEMA_24787206-2026I51870S0344-NET_MFO_581F53B5-6DA4-43BA-AD6D-DF4FD5E2283A-21-4f2aa6595a72f1cef8e29ab0174827c0.mp3"
  },
  "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-1-la-jeune-fille-et-le-magicien-1157086": {
   "titre": "La Jeune Fille et le Magicien",
