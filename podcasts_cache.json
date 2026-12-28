@@ -62,15 +62,6 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/cloaca-maxima-l-egout-et-les-odeurs-a-rome-9286336",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-15.12.2026-ITEMA_24793189-2026C36128S0349-NET_MFC_8ECC06BA-5384-4B27-B4F3-F79E67FADDE8-25-d7fc4b47c723bc9d8744bed5811d6626.m4a"
  },
- "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/abd-al-malik-faire-rimer-le-passe-9433222": {
-  "titre": "Abd al Malik, faire rimer le passé",
-  "serie": "Fou d'histoire",
-  "date": "2026-12-15T05:00:00.000Z",
-  "resume": "AUDIO Fou d'histoire, épisode  : Abd al Malik, faire rimer le passé. Une série inédite proposée par France Culture. Écoutez Abd al Malik, faire rimer le passé, et découvrez nos podcasts en ligne.",
-  "duree": "59 min",
-  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/abd-al-malik-faire-rimer-le-passe-9433222",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-19.12.2026-ITEMA_24799266-2026C36128E0036-NET_MFC_5DD2075A-C7DB-4315-A462-0C2CFF7D3926-25-705c63327fd9c5e6df373eb718d11dd1.m4a"
- },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-de-tina/les-12-anciles-1842060": {
   "titre": "Les 12 anciles",
   "serie": "Tina et les boucliers de Mars",
@@ -1609,6 +1600,15 @@
   "duree": "5 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-27-decembre-2026-5769638",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26932-27.12.2026-ITEMA_24809011-2026I13915S0361-NET_MFO_8B50A3EE-B8F3-4189-AF07-FB0089D5286F-21-c333baae613faac69f9000312f552773.mp3"
+ },
+ "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/maison-gauloise-c-est-la-hutte-finale-1784120": {
+  "titre": "Maison gauloise, c’est la hutte finale ?",
+  "serie": "La maison, une histoire bien charpentée",
+  "date": "2025-10-13T07:00:00.000Z",
+  "resume": "AUDIO La maison, une histoire bien charpentée, épisode  : Maison gauloise, c’est la hutte finale ?. Une série inédite proposée par France Culture. Écoutez Maison gauloise, c’est la hutte finale ?, et découvrez nos podcasts en ligne.",
+  "duree": "58 min",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/maison-gauloise-c-est-la-hutte-finale-1784120",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/10076-13.10.2025-ITEMA_24277090-2025C36128S0286-NET_MFC_CE37900D-106F-4621-82EC-78FE61E38A23-21-8ce1ab8e6ef79a1d4352abda5a29bc40.mp3"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",

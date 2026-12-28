@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T07:55:23+00:00",
+ "maj": "2026-12-28T13:33:53+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -78,13 +78,13 @@
      "audio": "https://media.radiofrance-podcast.net/podcast09/26625-15.12.2026-ITEMA_24793189-2026C36128S0349-NET_MFC_8ECC06BA-5384-4B27-B4F3-F79E67FADDE8-25-d7fc4b47c723bc9d8744bed5811d6626.m4a"
     },
     {
-     "titre": "Abd al Malik, faire rimer le passé",
-     "serie": "Fou d'histoire",
-     "date": "2026-12-15T05:00:00.000Z",
-     "resume": "AUDIO Fou d'histoire, épisode  : Abd al Malik, faire rimer le passé. Une série inédite proposée par France Culture. Écoutez Abd al Malik, faire rimer le passé, et découvrez nos podcasts en ligne.",
+     "titre": "La bûche de Noël, du rondin magique au dessert crémeux",
+     "serie": "Miam ! L’histoire en cuisine",
+     "date": "2025-12-18T08:00:00.000Z",
+     "resume": "AUDIO Miam ! L’histoire en cuisine, épisode  : La bûche de Noël, du rondin magique au dessert crémeux. Une série inédite proposée par France Culture. Écoutez La bûche de Noël, du rondin magique au dessert crémeux, et découvrez nos podcasts en ligne.",
      "duree": "59 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/abd-al-malik-faire-rimer-le-passe-9433222",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/26625-19.12.2026-ITEMA_24799266-2026C36128E0036-NET_MFC_5DD2075A-C7DB-4315-A462-0C2CFF7D3926-25-705c63327fd9c5e6df373eb718d11dd1.m4a"
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/la-buche-de-noel-du-rondin-magique-au-dessert-cremeux-9194217",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/26625-20.12.2026-ITEMA_24800601-2025C36128S0352-NET_MFC_2BDE3080-0425-48F6-B538-52237B32777A-25-bf9c2e61cf3a6560006a29b107fc1770.m4a"
     }
    ]
   },
