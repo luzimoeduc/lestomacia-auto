@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T13:33:53+00:00",
+ "maj": "2026-12-28T19:16:33+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -1279,29 +1279,6 @@
    ]
   },
   {
-   "id": "auto-president-c-est-comment",
-   "titre": "President c'est comment",
-   "chaine": "France Inter",
-   "age": "",
-   "matiere": "Histoire",
-   "niveaux": [
-    "4e",
-    "3e"
-   ],
-   "page": "https://www.radiofrance.fr/franceinter/podcasts/president-c-est-comment",
-   "description": "Podcast Radio France ajouté automatiquement.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/president-c-est-comment",
-     "audio": ""
-    }
-   ]
-  },
-  {
    "id": "bibliotheque-ados",
    "titre": "La bibliothèque des ados",
    "chaine": "France Inter",
@@ -2365,7 +2342,7 @@
   },
   {
    "id": "auto-serie-tintin-au-tibet-les-aventures-de-tintin",
-   "titre": "Tintin au Tibet : les Aventures de Tintin : un podcast à écouter en ligne",
+   "titre": "Tintin au tibet les aventures de tintin",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2374,7 +2351,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-tintin-au-tibet-les-aventures-de-tintin",
-   "description": "Un avion de ligne s'est écrasé dans l'Himalaya et Tchang, l'ami que Tintin a connu en Chine, est au nombre des disparus. Accompagné par le capitaine Haddock, il s'embarque aussitôt pour le Népal.",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2388,7 +2365,7 @@
   },
   {
    "id": "auto-serie-contes-et-merveilles-de-broceliande",
-   "titre": "Contes et merveilles de Brocéliande : un podcast à écouter en ligne",
+   "titre": "Contes et merveilles de broceliande",
    "chaine": "France Musique",
    "age": "",
    "matiere": "Français et littérature",
@@ -2397,7 +2374,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-contes-et-merveilles-de-broceliande",
-   "description": "Plongez au cœur des légendes de Brocéliande pour suivre les aventures de Merlin l'enchanteur et de Viviane, devenue fée.",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -2411,7 +2388,7 @@
   },
   {
    "id": "auto-serie-le-petit-poucet",
-   "titre": "Le Petit Poucet : un podcast à écouter en ligne",
+   "titre": "Le petit poucet",
    "chaine": "France Musique",
    "age": "",
    "matiere": "Français et littérature",
@@ -2420,7 +2397,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/francemusique/podcasts/serie-le-petit-poucet",
-   "description": "(Re) découvrez l'histoire du Petit Poucet, ce petit bonhomme très malin qui déjoua l'horrible sort que leur réservait leur parent en les abandonnant lui et ses frères dans la sombre forêt. Mais leur route sera semée d'embûches en rencontrant un ogre affamé et sa famille. Que vont-ils faire ?",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -3258,6 +3235,81 @@
    ]
   },
   {
+   "id": "auto-serie-thomas-pesquet-dans-les-p-tits-bateaux",
+   "titre": "Thomas Pesquet dans \"Les P'tits Bateaux\" : un podcast à écouter en ligne",
+   "chaine": "France Inter",
+   "age": "",
+   "matiere": "Géographie et environnement",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-thomas-pesquet-dans-les-p-tits-bateaux",
+   "description": "Étonnantes, cocasses, curieuses, les questions que les enfants posent aux \"P'tits bateaux\" le sont assurément et peut-être encore plus quand celui à qui elles s'adressent s'appelle Thomas Pesquet. Découvrez l'astronaute français à hauteur d'enfant.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-thomas-pesquet-dans-les-p-tits-bateaux",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-les-mondes-de-chloe-a-la-belle-etoile",
+   "titre": "Les Mondes de Chloé : à la belle étoile : écouter le podcast et replay",
+   "chaine": "France Culture",
+   "age": "",
+   "matiere": "Géographie et environnement",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/franceculture/podcasts/les-mondes-de-chloe-a-la-belle-etoile",
+   "description": "Repérez les constellations et voyagez dans l'espace avec Chloé, sa grand-mère un peu sorcière et l'astrophysicienne Françoise Combes. Un voyage initiatique en 12 nuits, à écouter en famille dès 8 ans.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/les-mondes-de-chloe-a-la-belle-etoile",
+     "audio": ""
+    }
+   ]
+  },
+  {
+   "id": "auto-allo-olma-ici-thomas-pesquet",
+   "titre": "\"Allô Olma ? Ici Thomas Pesquet\"  : écouter le podcast et replay",
+   "chaine": "France Inter",
+   "age": "",
+   "matiere": "Géographie et environnement",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/franceinter/podcasts/allo-olma-ici-thomas-pesquet",
+   "description": "En direct de l’espace et en exclusivité, France Inter part en mission avec Olma",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/allo-olma-ici-thomas-pesquet",
+     "audio": ""
+    }
+   ]
+  },
+  {
    "id": "auto-serie-jane-goodall-une-vie-a-observer-les-chimpanzes",
    "titre": "Jane goodall une vie a observer les chimpanzes",
    "chaine": "France Inter",
@@ -3408,31 +3460,6 @@
    ]
   },
   {
-   "id": "auto-serie-thomas-pesquet-dans-les-p-tits-bateaux",
-   "titre": "Thomas pesquet dans les p tits bateaux",
-   "chaine": "France Inter",
-   "age": "",
-   "matiere": "Géographie et environnement",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "page": "https://www.radiofrance.fr/franceinter/podcasts/serie-thomas-pesquet-dans-les-p-tits-bateaux",
-   "description": "Podcast Radio France ajouté automatiquement.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/serie-thomas-pesquet-dans-les-p-tits-bateaux",
-     "audio": ""
-    }
-   ]
-  },
-  {
    "id": "auto-serie-au-dela-de-la-planete-rouge",
    "titre": "Au dela de la planete rouge",
    "chaine": "franceinfo",
@@ -3453,31 +3480,6 @@
      "resume": "",
      "duree": "",
      "url": "https://www.radiofrance.fr/franceinfo/podcasts/serie-au-dela-de-la-planete-rouge",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-les-mondes-de-chloe-a-la-belle-etoile",
-   "titre": "Les mondes de chloe a la belle etoile",
-   "chaine": "France Culture",
-   "age": "",
-   "matiere": "Géographie et environnement",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "page": "https://www.radiofrance.fr/franceculture/podcasts/les-mondes-de-chloe-a-la-belle-etoile",
-   "description": "Podcast Radio France ajouté automatiquement.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/les-mondes-de-chloe-a-la-belle-etoile",
      "audio": ""
     }
    ]
@@ -4156,6 +4158,7 @@
   "Le livre d'histoires : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "L'escargot à lunettes : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Le gros rhume de Tintinnabule : un podcast à écouter en ligne : aucun épisode repéré sur la page",
+  "Thomas Pesquet dans \"Les P'tits Bateaux\" : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Tina et le serpent à plumes : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Tina et le trésor de Néfertiti : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Le Trésor de Rackham le Rouge : les Aventures de Tintin : un podcast à écouter en ligne : aucun épisode repéré sur la page",
@@ -4165,9 +4168,9 @@
   "Écouter Les Bijoux de la Castafiore – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
   "Écouter Les 7 Boules de cristal – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
   "Écouter Le Temple du Soleil – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
-  "Tintin au Tibet : les Aventures de Tintin : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Contes et merveilles de Brocéliande : un podcast à écouter en ligne : aucun épisode repéré sur la page",
-  "Le Petit Poucet : un podcast à écouter en ligne : aucun épisode repéré sur la page",
+  "Tintin au tibet les aventures de tintin : aucun épisode repéré sur la page",
+  "Contes et merveilles de broceliande : aucun épisode repéré sur la page",
+  "Le petit poucet : aucun épisode repéré sur la page",
   "Le voyage d'ulysse : aucun épisode repéré sur la page",
   "Neuf contes d'andersen : aucun épisode repéré sur la page",
   "Belle belle ou le chevalier fortune un conte de madame d'aulnoy : aucun épisode repéré sur la page",
@@ -4203,9 +4206,7 @@
   "Au centre le soleil : aucun épisode repéré sur la page",
   "La collection vivante du zoo : aucun épisode repéré sur la page",
   "La grande galerie de l'evolution : aucun épisode repéré sur la page",
-  "Thomas pesquet dans les p tits bateaux : aucun épisode repéré sur la page",
-  "Au dela de la planete rouge : aucun épisode repéré sur la page",
-  "President c'est comment : aucun épisode repéré sur la page"
+  "Au dela de la planete rouge : aucun épisode repéré sur la page"
  ],
  "lecteur": {
   "avec": 225,
