@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T13:20:49+00:00",
+ "maj": "2026-12-29T19:14:34+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -932,6 +932,28 @@
    "type": "Magazine",
    "serie": "Blow up",
    "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
+  },
+  {
+   "id": "129956-000-A",
+   "titre": "45e Festival mondial du Cirque de Demain",
+   "sous_titre": "Présenté par Calixte de Nigremont (version intégrale)",
+   "resume": "Le Festival Mondial du Cirque de Demain revient nous faire rêver à l’occasion de sa 45ème édition. Un spectacle de haute volée, rythmé par de jeunes artistes venus du monde entier et bien sûr l’ineffable monsieur loyal Calixte de Nigremont.",
+   "duree": 149,
+   "image": "https://api-cdn.arte.tv/img/v2/image/t2Uykb9vbQPEtrzk58dkhd/940x530",
+   "fin": "2027-01-24",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F129956-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/129956-000-A/",
+   "source": "ARTE",
+   "matiere": "Musique",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Concert",
+   "serie": "Présenté par Calixte de Nigremont (version intégrale)",
+   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
    "id": "133871-000-A",

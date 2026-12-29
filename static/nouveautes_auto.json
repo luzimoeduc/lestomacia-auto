@@ -2,6 +2,13 @@
  "genere": "2026-12-29",
  "videos": [
   {
+   "t": "45e Festival mondial du Cirque de Demain — Présenté par Calixte de Nigremont (version intégrale)",
+   "d": "2026-12-26",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F129956-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/129956-000-A/"
+  },
+  {
    "t": "Un chant de Noël — Un ballet d'après Charles Dickens",
    "d": "2026-12-25",
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F117187-000-A&lang=fr_FR",
@@ -49,13 +56,6 @@
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/112249-000-A/"
-  },
-  {
-   "t": "Vivaldi et Mozart au Musée du Louvre",
-   "d": "2026-12-22",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F111070-000-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/111070-000-A/"
   }
  ],
  "podcasts": [
