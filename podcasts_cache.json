@@ -2546,6 +2546,15 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-4-des-satellites-en-orbite-5854030",
   "audio": "https://media.radiofrance-podcast.net/podcast09/21997-23.10.2024-ITEMA_23896530-2024I43371E0005-25.m4a"
  },
+ "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-8719139": {
+  "titre": "La guerre en Iran, ça dit quoi ?",
+  "serie": "",
+  "date": "2026-12-29T06:00:00.000Z",
+  "resume": "Ce mardi 29 décembre, retour sur un conflit qui a marqué 2026. En février dernier, Donald Trump annonce des frappes sur le sol iranien. Une guerre entre les Etats-Unis et Israël d'un côté, et l'Iran de l'autre et qui aura des conséquences économiques planétaires.",
+  "duree": "6 min",
+  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-8719139",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-29.12.2026-ITEMA_24811436-2026I51870S0363-NET_MFO_2906F515-BA6F-40A7-8DD4-C616CFD03738-21-8150313b7da98ff07decd18daebb6f5a.mp3"
+ },
  "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4658851": {
   "titre": "Les cyberattaques en 2026, ça dit quoi ?",
   "serie": "",
@@ -2644,15 +2653,6 @@
   "duree": "5 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-1222291",
   "audio": "https://media.radiofrance-podcast.net/podcast09/27027-14.12.2026-ITEMA_24791925-2026I51870S0348-NET_MFO_C8340C50-AB96-4692-9E86-D5B3D025BB22-21-615866ebad9e4e0558178c5fb0f1deb9.mp3"
- },
- "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5704331": {
-  "titre": "343 000 sans-domicile, saisie record dans les Antilles et pas de surprise pour le GOTY : ça dit quoi ce 11 décembre ?",
-  "serie": "",
-  "date": "2026-12-11T06:00:00.000Z",
-  "resume": "Ce vendredi 11 décembre, le nombre de personnes sans domicile a plus que doublé depuis 2012, plus de 7 tonnes de cocaïne ont été récupérées par l'armée française et GTA est le jeu de l'année 2026.",
-  "duree": "6 min",
-  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5704331",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-11.12.2026-ITEMA_24788782-2026I51870S0345-NET_MFO_771BE2AB-C1FF-4ECF-B587-F879AD0D150F-21-7f17884033b9b91253ada75c33737a88.mp3"
  },
  "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-1-la-jeune-fille-et-le-magicien-1157086": {
   "titre": "La Jeune Fille et le Magicien",

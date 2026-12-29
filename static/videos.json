@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T02:06:16+00:00",
+ "maj": "2026-12-29T07:40:29+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -1049,7 +1049,7 @@
    "sous_titre": "Passengers",
    "resume": "Feu! Chatterton ajoute sa patte rock-pop, poétique et électrique à la collection \"Passengers\" : une session live unique, sans public, filmée au cœur de la carrière Sarragan, aux Baux-de-Provence.",
    "duree": 48,
-   "image": "https://api-cdn.arte.tv/img/v2/image/KCbiuUaTkYg2CCPeeS6Cbj/940x530",
+   "image": "https://api-cdn.arte.tv/img/v2/image/DTCWXj9gNcEsFJz5pBWSZi/940x530",
    "fin": "2028-12-08",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133673-000-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/133673-000-A/",
@@ -1107,6 +1107,28 @@
    ],
    "type": "Concert",
    "serie": "Heroes Never Die",
+   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
+  },
+  {
+   "id": "133230-000-A",
+   "titre": "Angus & Julia Stone",
+   "sous_titre": "ARTE Folk You au Château d'Hérouville",
+   "resume": "Propulsé par le tube “Big Jet Plane” au mi-temps des années 2000, le duo australien Angus & Julia Stone a profité du cadre luxuriant du château d’Hérouville pour un concert sensible et plein de vie au cœur du domaine.",
+   "duree": 64,
+   "image": "https://api-cdn.arte.tv/img/v2/image/mQ6Wm9SceynucpWtW8tthc/940x530",
+   "fin": "2028-12-13",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133230-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/133230-000-A/",
+   "source": "ARTE",
+   "matiere": "Musique",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Concert",
+   "serie": "ARTE Folk You au Château d'Hérouville",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {
