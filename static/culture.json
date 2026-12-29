@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T07:40:29+00:00",
+ "maj": "2026-12-29T13:20:49+00:00",
  "videos": [
   {
    "id": "130517-016-A",
@@ -132,6 +132,32 @@
    "type": "Culture"
   },
   {
+   "id": "132149-001-A",
+   "titre": "Ici, chez nous : Noel Robinson",
+   "sous_titre": "",
+   "resume": "Noel Robinson a grandi entre les cultures allemande et nigériane. Le film retrace le parcours qui a fait de lui une star internationale des réseaux sociaux et montre pourquoi, à ses yeux, la danse rapproche les gens par-delà les frontières culturelles et nationales.",
+   "duree": 16,
+   "image": "https://api-cdn.arte.tv/img/v2/image/DwKXPc5DfJYhL2va7N2AQd/940x530",
+   "fin": "2031-12-27",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F132149-001-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/132149-001-A/",
+   "source": "ARTE",
+   "type": "Culture"
+  },
+  {
+   "id": "132149-002-A",
+   "titre": "Ici, chez nous : Amina Muaddi",
+   "sous_titre": "",
+   "resume": "La créatrice Amina Muaddi a grandi entre la Roumanie, la Jordanie, l’Italie et la France. Le film la suit à Paris et montre comment cette diversité culturelle a façonné son regard sur le monde, sa manière de créer et le parcours qui a fait d’elle l’une des voix les plus influentes de la mode.",
+   "duree": 14,
+   "image": "https://api-cdn.arte.tv/img/v2/image/2ijdEWyyFEM9bzyE9BNNU7/940x530",
+   "fin": "2031-12-27",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F132149-002-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/132149-002-A/",
+   "source": "ARTE",
+   "type": "Culture"
+  },
+  {
    "id": "057123-031-A",
    "titre": "Marc Molk",
    "sous_titre": "l'atelier A",
@@ -167,19 +193,6 @@
    "fin": "2029-12-13",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130514-012-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/130514-012-A/",
-   "source": "ARTE",
-   "type": "Culture"
-  },
-  {
-   "id": "130514-010-A",
-   "titre": "\"Olé\", ce mot espagnol que les Français ont déformé",
-   "sous_titre": "Karambolage España",
-   "resume": "« Olé ! » est sans doute l'exclamation la plus espagnole qui soit. Mais pour Inás Ananou Ibrahim, une Espagnole installée à Paris, la manière dont les Français utilisent son expression préférée la déconcerte quelque peu. Cela mérite bien une explication.",
-   "duree": 4,
-   "image": "https://api-cdn.arte.tv/img/v2/image/CNkcQZbecwyAZmyXu5YkQY/940x530",
-   "fin": "2029-11-29",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130514-010-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/130514-010-A/",
    "source": "ARTE",
    "type": "Culture"
   },
@@ -297,19 +310,6 @@
    "fin": "2028-10-12",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126484-010-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/126484-010-A/",
-   "source": "ARTE",
-   "type": "Culture"
-  },
-  {
-   "id": "130517-008-A",
-   "titre": "Tracks",
-   "sous_titre": "La musique microtonale l'avenir de la musique",
-   "resume": "La microtonalité a le vent en poupe ! En quête d’harmonies et de rythmes nouveaux, des artistes s’affranchissent du système tonal occidental pour s’inspirer des traditions extra-européennes, où les micro-intervalles sont omniprésents. Une façon de se démarquer des titres hyper-formatés générés par IA. Au risque de l’appropriation culturelle ?",
-   "duree": 18,
-   "image": "https://api-cdn.arte.tv/img/v2/image/ptZ9m6rcd8t443rawUacyf/940x530",
-   "fin": "2031-07-01",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130517-008-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/130517-008-A/",
    "source": "ARTE",
    "type": "Culture"
   }

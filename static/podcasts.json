@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T07:46:24+00:00",
+ "maj": "2026-12-29T13:26:20+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -69,15 +69,6 @@
      "audio": "https://media.radiofrance-podcast.net/podcast09/26625-16.12.2026-ITEMA_24795447-2026C36128S0350-NET_MFC_48B2B909-6CBB-4036-8753-68895B760330-25-06240cba285a9bc0681f00fde3255ae7.m4a"
     },
     {
-     "titre": "Cloaca Maxima, l'égout et les odeurs à Rome",
-     "serie": "Ordure ! Histoire de déchets",
-     "date": "2026-12-15T08:00:00.000Z",
-     "resume": "AUDIO Ordure ! Histoire de déchets, épisode  : Cloaca Maxima, l'égout et les odeurs à Rome. Une série inédite proposée par France Culture. Écoutez Cloaca Maxima, l'égout et les odeurs à Rome, et découvrez nos podcasts en ligne.",
-     "duree": "59 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/cloaca-maxima-l-egout-et-les-odeurs-a-rome-9286336",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/26625-15.12.2026-ITEMA_24793189-2026C36128S0349-NET_MFC_8ECC06BA-5384-4B27-B4F3-F79E67FADDE8-25-d7fc4b47c723bc9d8744bed5811d6626.m4a"
-    },
-    {
      "titre": "La bûche de Noël, du rondin magique au dessert crémeux",
      "serie": "Miam ! L’histoire en cuisine",
      "date": "2025-12-18T08:00:00.000Z",
@@ -85,6 +76,15 @@
      "duree": "59 min",
      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/la-buche-de-noel-du-rondin-magique-au-dessert-cremeux-9194217",
      "audio": "https://media.radiofrance-podcast.net/podcast09/26625-20.12.2026-ITEMA_24800601-2025C36128S0352-NET_MFC_2BDE3080-0425-48F6-B538-52237B32777A-25-bf9c2e61cf3a6560006a29b107fc1770.m4a"
+    },
+    {
+     "titre": "Passion Jane Austen, la Régence anglaise sous les projecteurs",
+     "serie": "Jane Austen en son temps",
+     "date": "2025-11-27T08:00:00.000Z",
+     "resume": "AUDIO Jane Austen en son temps, épisode  : Passion Jane Austen, la Régence anglaise sous les projecteurs. Une série inédite proposée par France Culture. Écoutez Passion Jane Austen, la Régence anglaise sous les projecteurs, et découvrez nos podcasts en ligne.",
+     "duree": "58 min",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/passion-jane-austen-la-regence-anglaise-sous-les-projecteurs-4897714",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/26625-26.12.2026-ITEMA_24808323-2025C36128S0331-NET_MFC_29F47992-1718-49C4-B1B6-B6121E13B692-25-9bcddf0d6b4c3b79fc25c44f94116eab.m4a"
     }
    ]
   },

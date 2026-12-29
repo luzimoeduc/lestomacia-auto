@@ -53,15 +53,6 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/chiffonniers-et-gadouilleurs-rien-ne-se-perd-tout-se-transforme-6993622",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-16.12.2026-ITEMA_24795447-2026C36128S0350-NET_MFC_48B2B909-6CBB-4036-8753-68895B760330-25-06240cba285a9bc0681f00fde3255ae7.m4a"
  },
- "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/cloaca-maxima-l-egout-et-les-odeurs-a-rome-9286336": {
-  "titre": "Cloaca Maxima, l'égout et les odeurs à Rome",
-  "serie": "Ordure ! Histoire de déchets",
-  "date": "2026-12-15T08:00:00.000Z",
-  "resume": "AUDIO Ordure ! Histoire de déchets, épisode  : Cloaca Maxima, l'égout et les odeurs à Rome. Une série inédite proposée par France Culture. Écoutez Cloaca Maxima, l'égout et les odeurs à Rome, et découvrez nos podcasts en ligne.",
-  "duree": "59 min",
-  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/cloaca-maxima-l-egout-et-les-odeurs-a-rome-9286336",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-15.12.2026-ITEMA_24793189-2026C36128S0349-NET_MFC_8ECC06BA-5384-4B27-B4F3-F79E67FADDE8-25-d7fc4b47c723bc9d8744bed5811d6626.m4a"
- },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-de-tina/les-12-anciles-1842060": {
   "titre": "Les 12 anciles",
   "serie": "Tina et les boucliers de Mars",
@@ -1609,6 +1600,15 @@
   "duree": "58 min",
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/maison-gauloise-c-est-la-hutte-finale-1784120",
   "audio": "https://media.radiofrance-podcast.net/podcast09/10076-13.10.2025-ITEMA_24277090-2025C36128S0286-NET_MFC_CE37900D-106F-4621-82EC-78FE61E38A23-21-8ce1ab8e6ef79a1d4352abda5a29bc40.mp3"
+ },
+ "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/au-coin-du-feu-histoires-de-foyers-medievaux-7938346": {
+  "titre": "Au coin du feu, histoires de foyers médiévaux",
+  "serie": "La maison, une histoire bien charpentée",
+  "date": "2025-10-14T07:00:00.000Z",
+  "resume": "AUDIO La maison, une histoire bien charpentée, épisode  : Au coin du feu, histoires de foyers médiévaux. Une série inédite proposée par France Culture. Écoutez Au coin du feu, histoires de foyers médiévaux, et découvrez nos podcasts en ligne.",
+  "duree": "59 min",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/au-coin-du-feu-histoires-de-foyers-medievaux-7938346",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/10076-14.10.2025-ITEMA_24278297-2025C36128S0287-NET_MFC_ACCFA8E1-7043-4C37-91AB-C811A6527005-21-1a639a3f2f2d97cb435cbd00d37f1914.mp3"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",
