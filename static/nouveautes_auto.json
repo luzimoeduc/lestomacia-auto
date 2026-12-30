@@ -9,6 +9,13 @@
    "x": "https://www.arte.tv/fr/videos/117187-000-A/"
   },
   {
+   "t": "Christmas in Helsinki — Finnish National Opera",
+   "d": "2026-12-24",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133871-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/133871-000-A/"
+  },
+  {
    "t": "Les B.O. de Shirley MacLaine — Blow up",
    "d": "2026-12-23",
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130432-083-A&lang=fr_FR",
@@ -49,13 +56,6 @@
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F111070-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/111070-000-A/"
-  },
-  {
-   "t": "En masse, by Circa",
-   "d": "2026-12-22",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127025-000-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/127025-000-A/"
   }
  ],
  "podcasts": [

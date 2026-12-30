@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T07:37:40+00:00",
+ "maj": "2026-12-30T13:22:44+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -60,15 +60,6 @@
      "audio": "https://media.radiofrance-podcast.net/podcast09/26625-17.12.2026-ITEMA_24796812-2026C36128S0351-NET_MFC_73265176-3687-47C1-B51C-788BF78FE59E-25-3f9a3340a3bb357d154ff8a42c3e562b.m4a"
     },
     {
-     "titre": "Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme",
-     "serie": "Ordure ! Histoire de déchets",
-     "date": "2026-12-16T08:00:00.000Z",
-     "resume": "AUDIO Ordure ! Histoire de déchets, épisode  : Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme. Une série inédite proposée par France Culture. Écoutez Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme, et découvrez nos podcasts en ligne.",
-     "duree": "59 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/chiffonniers-et-gadouilleurs-rien-ne-se-perd-tout-se-transforme-6993622",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/26625-16.12.2026-ITEMA_24795447-2026C36128S0350-NET_MFC_48B2B909-6CBB-4036-8753-68895B760330-25-06240cba285a9bc0681f00fde3255ae7.m4a"
-    },
-    {
      "titre": "La bûche de Noël, du rondin magique au dessert crémeux",
      "serie": "Miam ! L’histoire en cuisine",
      "date": "2025-12-18T08:00:00.000Z",
@@ -85,6 +76,15 @@
      "duree": "58 min",
      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/passion-jane-austen-la-regence-anglaise-sous-les-projecteurs-4897714",
      "audio": "https://media.radiofrance-podcast.net/podcast09/26625-26.12.2026-ITEMA_24808323-2025C36128S0331-NET_MFC_29F47992-1718-49C4-B1B6-B6121E13B692-25-9bcddf0d6b4c3b79fc25c44f94116eab.m4a"
+    },
+    {
+     "titre": "File dans ta chambre ! Histoire d’une pièce à soi",
+     "serie": "La maison, une histoire bien charpentée",
+     "date": "2025-10-15T07:00:00.000Z",
+     "resume": "AUDIO La maison, une histoire bien charpentée, épisode  : File dans ta chambre ! Histoire d’une pièce à soi. Une série inédite proposée par France Culture. Écoutez File dans ta chambre ! Histoire d’une pièce à soi, et découvrez nos podcasts en ligne.",
+     "duree": "59 min",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/file-dans-ta-chambre-histoire-d-une-piece-a-soi-4880160",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/10076-15.10.2025-ITEMA_24279448-2025C36128S0288-NET_MFC_8081E4D5-E78C-44D2-826D-69F79BEC4B33-21-6cf041cefb7ba2c8149a5de32ac72338.mp3"
     }
    ]
   },
