@@ -2015,6 +2015,15 @@
   "url": "https://www.radiofrance.fr/franceinter/podcasts/les-explorateurs-de-l-univers/episode-8-c-est-quoi-un-trou-noir-6724960",
   "audio": "https://media.radiofrance-podcast.net/podcast09/25670-22.05.2025-ITEMA_24144573-2025F54301E0008-NET_MFI_B9E9D1D6-E285-4F89-930E-74F77FBFFDB5-27.m4a"
  },
+ "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/un-automne-lyceen-deja-historique-8808824": {
+  "titre": "Lycéennes et lycéens : l'automne 2026 est-il entré dans l'histoire ?",
+  "serie": "",
+  "date": "2026-12-30T13:00:00.000Z",
+  "resume": "De la Révolution française à Mai 68, les lycéens et étudiants mobilisés depuis l'automne 2026 multiplient les références historiques. Que disent-elles de leurs revendications ? Et qu'est-ce qui permet à un mouvement social de marquer durablement l'histoire ?",
+  "duree": "59 min",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/un-automne-lyceen-deja-historique-8808824",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/27436-30.12.2026-ITEMA_24812693-2026C14993E0005-NET_MFC_4D1CA55D-AA32-435D-8DE9-522367CA4716-25-a10a27bfabafeae3d51a7adf13c42c7a.m4a"
+ },
  "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/etre-et-savoir-le-magazine-de-l-education-du-mercredi-23-decembre-2026-1834280": {
   "titre": "Faut-il cesser de gronder nos enfants ?/À quoi sert le Père Noël (pour les enfants et les parents)?",
   "serie": "",
@@ -2680,14 +2689,5 @@
   "duree": "7 min",
   "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-3-le-val-sans-retour-7402712",
   "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0010-ITE_00159949_RSCE-25-68e9281551aeb36500c75feba0db9e04.m4a"
- },
- "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631": {
-  "titre": "Le Festin magique",
-  "serie": "Contes et merveilles de Brocéliande",
-  "date": "2026-06-16T08:02:00.000Z",
-  "resume": "AUDIO Contes et merveilles de Brocéliande, épisode 4/6 : Le Festin magique. Une série inédite proposée par France Musique. Écoutez Le Festin magique, et découvrez nos podcasts en ligne.",
-  "duree": "8 min",
-  "url": "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-4-le-festin-magique-4817631",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/28034-16.06.2026-ITEMA_24555434-2026M46703E0011-ITE_00159950_RSCE-25-a909fa41fdd6bd706dced1dcb83feaf0.m4a"
  }
 }

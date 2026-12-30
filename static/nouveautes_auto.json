@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-30",
+ "genere": "2026-12-31",
  "videos": [
   {
    "t": "Un chant de Noël — Un ballet d'après Charles Dickens",
@@ -60,6 +60,12 @@
  ],
  "podcasts": [
   {
+   "t": "Lycéennes et lycéens : l'automne 2026 est-il entré dans l'histoire ?",
+   "d": "2026-12-30",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27436-30.12.2026-ITEMA_24812693-2026C14993E0005-NET_MFC_4D1CA55D-AA32-435D-8DE9-522367CA4716-25-a10a27bfabafeae3d51a7adf13c42c7a.m4a",
+   "x": "https://www.radiofrance.fr/franceculture/podcasts/etre-et-savoir/un-automne-lyceen-deja-historique-8808824"
+  },
+  {
    "t": "Les mobilisations sociales et lycéennes, ça dit quoi ?",
    "d": "2026-12-30",
    "a": "https://media.radiofrance-podcast.net/podcast09/27027-30.12.2026-ITEMA_24812631-2026I51870S0364-NET_MFO_FCDA8E76-29B2-4A33-972B-16AEEFC5E941-21-516b3a63a7ac99c255f41437c58ad9ae.mp3",
@@ -99,12 +105,6 @@
    "d": "2026-12-25",
    "a": "https://media.radiofrance-podcast.net/podcast09/27027-25.12.2026-ITEMA_24807276-2026I51870S0359-NET_MFO_9F87BF54-4D60-4EFA-9BCA-4C60BA70EBBF-21-aaee8e97ef184b937b1f9d9d525fb112.mp3",
    "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094"
-  },
-  {
-   "t": "Robert-Houdin, et la magie devient spectacle",
-   "d": "2026-12-24",
-   "a": "https://media.radiofrance-podcast.net/podcast09/26625-24.12.2026-ITEMA_24805983-2026C36128E0035-NET_MFC_C32EB921-76C2-4FF9-A872-0964B5F88781-25-b33fc78904da07467ea3604efcb9f260.m4a",
-   "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/robert-houdin-et-la-magie-devient-spectacle-6925377"
   }
  ]
 }
