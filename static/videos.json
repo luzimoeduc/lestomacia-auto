@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T01:24:08+00:00",
+ "maj": "2026-12-30T07:30:54+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -27,7 +27,7 @@
    "sous_titre": "Extrême droite : une tendance européenne",
    "resume": "Giorgia Meloni en Italie, Marine Le Pen en France ou encore Alice Weidel en Allemagne, voici trois femmes devenues des figures emblématiques de l’extrême droite européenne. Des leaders et des partis, héritiers d’une longue histoire politique que \"Le dessous des cartes\" a voulu vous raconter.",
    "duree": 12,
-   "image": "https://api-cdn.arte.tv/img/v2/image/XrTvyVrjALD3RFfxeyh8Vo/940x530",
+   "image": "https://api-cdn.arte.tv/img/v2/image/2Szv93QNsocZU5SfQoeXMN/940x530",
    "fin": "2033-11-17",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133177-010-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/133177-010-A/",
@@ -934,56 +934,12 @@
    "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
   },
   {
-   "id": "129956-000-A",
-   "titre": "45e Festival mondial du Cirque de Demain",
-   "sous_titre": "Présenté par Calixte de Nigremont (version intégrale)",
-   "resume": "Le Festival Mondial du Cirque de Demain revient nous faire rêver à l’occasion de sa 45ème édition. Un spectacle de haute volée, rythmé par de jeunes artistes venus du monde entier et bien sûr l’ineffable monsieur loyal Calixte de Nigremont.",
-   "duree": 149,
-   "image": "https://api-cdn.arte.tv/img/v2/image/t2Uykb9vbQPEtrzk58dkhd/940x530",
-   "fin": "2027-01-24",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F129956-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/129956-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Présenté par Calixte de Nigremont (version intégrale)",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "133871-000-A",
-   "titre": "Christmas in Helsinki",
-   "sous_titre": "Finnish National Opera",
-   "resume": "Sur la scène de l’Opéra d’Helsinki, les chants de Noël les plus populaires de Finlande et du monde entier créent une ambiance féerique. Au programme des festivités : chant, danse et numéros de patinage à roulettes. Le Père Noël en personne compte faire le voyage depuis le Korvatunturi, dans le nord de la Finlande, pour se joindre aux musiciens, chanteurs et danseurs de l’Opéra.",
-   "duree": 73,
-   "image": "https://api-cdn.arte.tv/img/v2/image/NPJSMGHm4ybetWQm6tvwRh/940x530",
-   "fin": "2028-03-24",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133871-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/133871-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Finnish National Opera",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
    "id": "135734-000-A",
    "titre": "Gregory Porter",
    "sous_titre": "Opéra Garnier de Monte-Carlo",
    "resume": "Le crooner Gregory Porter, voix de velours de la soul et du jazz, fait halte au Monte-Carlo Jazz Festival.",
    "duree": 84,
-   "image": "https://api-cdn.arte.tv/img/v2/image/f2svKoyCkApJBRnntej5Gg/940x530",
+   "image": "https://api-cdn.arte.tv/img/v2/image/Txbh8h9uxoMP9jFDnLg5wW/940x530",
    "fin": "2029-12-16",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135734-000-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/135734-000-A/",

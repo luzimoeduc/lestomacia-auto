@@ -2,25 +2,11 @@
  "genere": "2026-12-30",
  "videos": [
   {
-   "t": "45e Festival mondial du Cirque de Demain — Présenté par Calixte de Nigremont (version intégrale)",
-   "d": "2026-12-26",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F129956-000-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/129956-000-A/"
-  },
-  {
    "t": "Un chant de Noël — Un ballet d'après Charles Dickens",
    "d": "2026-12-25",
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F117187-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/117187-000-A/"
-  },
-  {
-   "t": "Christmas in Helsinki — Finnish National Opera",
-   "d": "2026-12-24",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F133871-000-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/133871-000-A/"
   },
   {
    "t": "Les B.O. de Shirley MacLaine — Blow up",
@@ -56,9 +42,29 @@
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/112249-000-A/"
+  },
+  {
+   "t": "Vivaldi et Mozart au Musée du Louvre",
+   "d": "2026-12-22",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F111070-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/111070-000-A/"
+  },
+  {
+   "t": "En masse, by Circa",
+   "d": "2026-12-22",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F127025-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/127025-000-A/"
   }
  ],
  "podcasts": [
+  {
+   "t": "Les mobilisations sociales et lycéennes, ça dit quoi ?",
+   "d": "2026-12-30",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27027-30.12.2026-ITEMA_24812631-2026I51870S0364-NET_MFO_FCDA8E76-29B2-4A33-972B-16AEEFC5E941-21-516b3a63a7ac99c255f41437c58ad9ae.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-7496750"
+  },
   {
    "t": "La guerre en Iran, ça dit quoi ?",
    "d": "2026-12-29",
@@ -99,12 +105,6 @@
    "d": "2026-12-24",
    "a": "https://media.radiofrance-podcast.net/podcast09/26625-24.12.2026-ITEMA_24805983-2026C36128E0035-NET_MFC_C32EB921-76C2-4FF9-A872-0964B5F88781-25-b33fc78904da07467ea3604efcb9f260.m4a",
    "x": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/robert-houdin-et-la-magie-devient-spectacle-6925377"
-  },
-  {
-   "t": "Internet en 2026, forcément politique ? Ça dit quoi ?",
-   "d": "2026-12-24",
-   "a": "https://media.radiofrance-podcast.net/podcast09/27027-24.12.2026-ITEMA_24805903-2026I51870S0358-NET_MFO_F93D07AF-C744-46FA-A840-FCA66CB1FC68-21-6fbf3556dcfc28781af3b2df0e1067f5.mp3",
-   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-3190842"
   }
  ]
 }
