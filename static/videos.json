@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T07:33:44+00:00",
+ "maj": "2026-12-31T13:16:11+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -934,28 +934,6 @@
    "note": "L'émission de cinéma d'ARTE : un regard ludique et décalé sur le cinéma, épisode après épisode."
   },
   {
-   "id": "135734-000-A",
-   "titre": "Gregory Porter",
-   "sous_titre": "Opéra Garnier de Monte-Carlo",
-   "resume": "Le crooner Gregory Porter, voix de velours de la soul et du jazz, fait halte au Monte-Carlo Jazz Festival.",
-   "duree": 84,
-   "image": "https://api-cdn.arte.tv/img/v2/image/Txbh8h9uxoMP9jFDnLg5wW/940x530",
-   "fin": "2029-12-16",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135734-000-A&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/135734-000-A/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Opéra Garnier de Monte-Carlo",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
    "id": "135892-000-A",
    "titre": "Concert du Nouvel An à Paris",
    "sous_titre": "Les classiques de Broadway avec Enrique Mazzola",
@@ -975,6 +953,28 @@
    ],
    "type": "Concert",
    "serie": "Les classiques de Broadway avec Enrique Mazzola",
+   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
+  },
+  {
+   "id": "135734-000-A",
+   "titre": "Gregory Porter",
+   "sous_titre": "Opéra Garnier de Monte-Carlo",
+   "resume": "Le crooner Gregory Porter, voix de velours de la soul et du jazz, fait halte au Monte-Carlo Jazz Festival.",
+   "duree": 84,
+   "image": "https://api-cdn.arte.tv/img/v2/image/Txbh8h9uxoMP9jFDnLg5wW/940x530",
+   "fin": "2029-12-16",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135734-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/135734-000-A/",
+   "source": "ARTE",
+   "matiere": "Musique",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Concert",
+   "serie": "Opéra Garnier de Monte-Carlo",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {

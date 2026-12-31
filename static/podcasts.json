@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T07:40:34+00:00",
+ "maj": "2026-12-31T13:22:26+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -51,15 +51,6 @@
      "audio": "https://media.radiofrance-podcast.net/podcast09/26625-21.12.2026-ITEMA_24801651-2026C36128S0355-NET_MFC_30831669-466B-47D1-83AB-297E9BEF0292-25-689c9af99a32df219b90c98ff9ddd70b.m4a"
     },
     {
-     "titre": "Déchets nucléaires, une histoire radioactive",
-     "serie": "Ordure ! Histoire de déchets",
-     "date": "2026-12-17T08:00:00.000Z",
-     "resume": "AUDIO Ordure ! Histoire de déchets, épisode  : Déchets nucléaires, une histoire radioactive. Une série inédite proposée par France Culture. Écoutez Déchets nucléaires, une histoire radioactive, et découvrez nos podcasts en ligne.",
-     "duree": "59 min",
-     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/dechets-nucleaires-une-histoire-radioactive-2318400",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/26625-17.12.2026-ITEMA_24796812-2026C36128S0351-NET_MFC_73265176-3687-47C1-B51C-788BF78FE59E-25-3f9a3340a3bb357d154ff8a42c3e562b.m4a"
-    },
-    {
      "titre": "La bûche de Noël, du rondin magique au dessert crémeux",
      "serie": "Miam ! L’histoire en cuisine",
      "date": "2025-12-18T08:00:00.000Z",
@@ -76,6 +67,15 @@
      "duree": "58 min",
      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/passion-jane-austen-la-regence-anglaise-sous-les-projecteurs-4897714",
      "audio": "https://media.radiofrance-podcast.net/podcast09/26625-26.12.2026-ITEMA_24808323-2025C36128S0331-NET_MFC_29F47992-1718-49C4-B1B6-B6121E13B692-25-9bcddf0d6b4c3b79fc25c44f94116eab.m4a"
+    },
+    {
+     "titre": "Meubler son intérieur, une histoire utile et agréable",
+     "serie": "La maison, une histoire bien charpentée",
+     "date": "2025-10-16T07:00:00.000Z",
+     "resume": "AUDIO La maison, une histoire bien charpentée, épisode  : Meubler son intérieur, une histoire utile et agréable. Une série inédite proposée par France Culture. Écoutez Meubler son intérieur, une histoire utile et agréable, et découvrez nos podcasts en ligne.",
+     "duree": "59 min",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/meubler-son-interieur-une-histoire-utile-et-agreable-6029562",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/10076-16.10.2025-ITEMA_24280661-2025C36128S0289-NET_MFC_C4A30A44-ABCB-48D0-AC87-D6AC0D8AF071-21-83d2a62a9dc8fb7f741e5f1c76082273.mp3"
     },
     {
      "titre": "File dans ta chambre ! Histoire d’une pièce à soi",

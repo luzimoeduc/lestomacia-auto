@@ -35,15 +35,6 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/ce-jour-la-l-esclavage-est-aboli-2577990",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-20.12.2026-ITEMA_24800601-2022C36128S0188-NET_MFC_B0EBED10-0C86-410D-9C77-E65E9FBF81E3-25-ad655ec8b3548148d4b9f1451cabc1df.m4a"
  },
- "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/dechets-nucleaires-une-histoire-radioactive-2318400": {
-  "titre": "Déchets nucléaires, une histoire radioactive",
-  "serie": "Ordure ! Histoire de déchets",
-  "date": "2026-12-17T08:00:00.000Z",
-  "resume": "AUDIO Ordure ! Histoire de déchets, épisode  : Déchets nucléaires, une histoire radioactive. Une série inédite proposée par France Culture. Écoutez Déchets nucléaires, une histoire radioactive, et découvrez nos podcasts en ligne.",
-  "duree": "59 min",
-  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/dechets-nucleaires-une-histoire-radioactive-2318400",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-17.12.2026-ITEMA_24796812-2026C36128S0351-NET_MFC_73265176-3687-47C1-B51C-788BF78FE59E-25-3f9a3340a3bb357d154ff8a42c3e562b.m4a"
- },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-de-tina/les-12-anciles-1842060": {
   "titre": "Les 12 anciles",
   "serie": "Tina et les boucliers de Mars",
@@ -1609,6 +1600,15 @@
   "duree": "59 min",
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/file-dans-ta-chambre-histoire-d-une-piece-a-soi-4880160",
   "audio": "https://media.radiofrance-podcast.net/podcast09/10076-15.10.2025-ITEMA_24279448-2025C36128S0288-NET_MFC_8081E4D5-E78C-44D2-826D-69F79BEC4B33-21-6cf041cefb7ba2c8149a5de32ac72338.mp3"
+ },
+ "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/meubler-son-interieur-une-histoire-utile-et-agreable-6029562": {
+  "titre": "Meubler son intérieur, une histoire utile et agréable",
+  "serie": "La maison, une histoire bien charpentée",
+  "date": "2025-10-16T07:00:00.000Z",
+  "resume": "AUDIO La maison, une histoire bien charpentée, épisode  : Meubler son intérieur, une histoire utile et agréable. Une série inédite proposée par France Culture. Écoutez Meubler son intérieur, une histoire utile et agréable, et découvrez nos podcasts en ligne.",
+  "duree": "59 min",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/meubler-son-interieur-une-histoire-utile-et-agreable-6029562",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/10076-16.10.2025-ITEMA_24280661-2025C36128S0289-NET_MFC_C4A30A44-ABCB-48D0-AC87-D6AC0D8AF071-21-83d2a62a9dc8fb7f741e5f1c76082273.mp3"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",
