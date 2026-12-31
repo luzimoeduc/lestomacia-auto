@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T13:22:26+00:00",
+ "maj": "2026-12-31T19:08:36+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -865,6 +865,29 @@
    ]
   },
   {
+   "id": "auto-serie-trois-histoires-de-mark-twain",
+   "titre": "Trois histoires de Mark Twain : un podcast à écouter en ligne",
+   "chaine": "France Culture",
+   "age": "",
+   "matiere": "Histoire",
+   "niveaux": [
+    "4e",
+    "3e"
+   ],
+   "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-trois-histoires-de-mark-twain",
+   "description": "Le Mississippi, des bandits, d'intrépides enfants à l'imagination débordante... Trois histoires pour comprendre et explorer l'univers de Mark Twain, d'Huckleberry Finn à Tom Sawyer.",
+   "episodes": [
+    {
+     "titre": "Écouter les derniers épisodes",
+     "date": "",
+     "resume": "",
+     "duree": "",
+     "url": "https://www.radiofrance.fr/franceculture/podcasts/serie-trois-histoires-de-mark-twain",
+     "audio": ""
+    }
+   ]
+  },
+  {
    "id": "auto-serie-les-odyssees-a-l-ecole-des-sorciers",
    "titre": "Les Odyssées à l'école des sorciers : un podcast à écouter en ligne",
    "chaine": "France Inter",
@@ -1251,29 +1274,6 @@
      "resume": "",
      "duree": "",
      "url": "https://www.radiofrance.fr/francemusique/podcasts/serie-l-histoire-du-petit-tailleur",
-     "audio": ""
-    }
-   ]
-  },
-  {
-   "id": "auto-l-amerique-pour-les-kids",
-   "titre": "L'amerique pour les kids",
-   "chaine": "France Inter",
-   "age": "",
-   "matiere": "Histoire",
-   "niveaux": [
-    "4e",
-    "3e"
-   ],
-   "page": "https://www.radiofrance.fr/franceinter/podcasts/l-amerique-pour-les-kids",
-   "description": "Podcast Radio France ajouté automatiquement.",
-   "episodes": [
-    {
-     "titre": "Écouter les derniers épisodes",
-     "date": "",
-     "resume": "",
-     "duree": "",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-amerique-pour-les-kids",
      "audio": ""
     }
    ]
@@ -2319,7 +2319,7 @@
   },
   {
    "id": "auto-serie-les-aventures-de-tintin-le-temple-du-soleil",
-   "titre": "Écouter Le Temple du Soleil – Podcast Les Aventures de Tintin",
+   "titre": "Les aventures de tintin le temple du soleil",
    "chaine": "France Culture",
    "age": "",
    "matiere": "Français et littérature",
@@ -2328,7 +2328,7 @@
     "5e"
    ],
    "page": "https://www.radiofrance.fr/franceculture/podcasts/serie-les-aventures-de-tintin-le-temple-du-soleil",
-   "description": "PODCAST. Les Aventures de Tintin : Le Temple du Soleil. Écoutez gratuitement sur France Culture une série audio qui plaira à toute la famille !",
+   "description": "Podcast Radio France ajouté automatiquement.",
    "episodes": [
     {
      "titre": "Écouter les derniers épisodes",
@@ -4160,6 +4160,7 @@
   "Tina et les boucliers de Mars : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Les Aventures de Tintin : huit histoires à écouter : aucun épisode repéré sur la page",
   "\"Les Malheurs de Sophie, une comédie musicale\" de Sabine Zovighian et Michael Liot - Saison 2 : un podcast à écouter en ligne : aucun épisode repéré sur la page",
+  "Trois histoires de Mark Twain : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Les Odyssées à l'école des sorciers : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "Concert-fiction : \"Cendrillon\" de Guillaume Poix, d’après le conte de Charles Perrault : un podcast à écouter en ligne : aucun épisode repéré sur la page",
   "\"Conte de Noël\" de Charles Dickens : un podcast à écouter en ligne : aucun épisode repéré sur la page",
@@ -4176,7 +4177,7 @@
   "Écouter Le Lotus bleu – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
   "Écouter Les Bijoux de la Castafiore – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
   "Écouter Les 7 Boules de cristal – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
-  "Écouter Le Temple du Soleil – Podcast Les Aventures de Tintin : aucun épisode repéré sur la page",
+  "Les aventures de tintin le temple du soleil : aucun épisode repéré sur la page",
   "Tintin au tibet les aventures de tintin : aucun épisode repéré sur la page",
   "Contes et merveilles de broceliande : aucun épisode repéré sur la page",
   "Le petit poucet : aucun épisode repéré sur la page",
