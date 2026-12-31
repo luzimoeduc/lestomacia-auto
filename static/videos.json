@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T01:20:47+00:00",
+ "maj": "2026-12-31T07:33:44+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -419,7 +419,7 @@
    "sous_titre": "Gadi Eisenkot : politique et géopolitique d'Israël",
    "resume": "En Israël, Gadi Eisenkot a annoncé être en mesure de former un gouvernement minoritaire. Mais un homme veut empêcher coûte que coûte cette coalition de se former : le sortant Benyamin Netanyahou. Lui et son clan accusent Eisenkot de vouloir diriger le pays avec les \"ennemis d’Israël\" (les partis arabes) et de chercher à empêcher la reprise de la guerre contre l’Iran. Sortons nos cartes.",
    "duree": 4,
-   "image": "https://api-cdn.arte.tv/img/v2/image/3VAj48xbfa4CvcmJ3oUpJi/940x530",
+   "image": "https://api-cdn.arte.tv/img/v2/image/Q9TUZaTNdZLV9UeoFVnPYX/940x530",
    "fin": "2028-01-04",
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F126925-166-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/126925-166-A/",
@@ -953,6 +953,28 @@
    ],
    "type": "Concert",
    "serie": "Opéra Garnier de Monte-Carlo",
+   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
+  },
+  {
+   "id": "135892-000-A",
+   "titre": "Concert du Nouvel An à Paris",
+   "sous_titre": "Les classiques de Broadway avec Enrique Mazzola",
+   "resume": "Le chef Enrique Mazzola, l’Orchestre National de France et leurs invités disent au revoir à 2026 et bonjour à 2027 depuis la Maison de la Radio et de la Musique ! D’\"Annie Get Your Gun\" à \"West Side Story\", un concert des plus festifs qui nous transporte de Paris à Broadway le temps d’une soirée.",
+   "duree": 123,
+   "image": "https://api-cdn.arte.tv/img/v2/image/sUPsbbNuf9FAZgUQ55gjGG/940x530",
+   "fin": "2027-12-29",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135892-000-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/135892-000-A/",
+   "source": "ARTE",
+   "matiere": "Musique",
+   "niveaux": [
+    "6e",
+    "5e",
+    "4e",
+    "3e"
+   ],
+   "type": "Concert",
+   "serie": "Les classiques de Broadway avec Enrique Mazzola",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {

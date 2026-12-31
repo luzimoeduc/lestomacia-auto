@@ -2,6 +2,13 @@
  "genere": "2026-12-31",
  "videos": [
   {
+   "t": "Concert du Nouvel An à Paris — Les classiques de Broadway avec Enrique Mazzola",
+   "d": "2026-12-31",
+   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F135892-000-A&lang=fr_FR",
+   "v": 1,
+   "x": "https://www.arte.tv/fr/videos/135892-000-A/"
+  },
+  {
    "t": "Un chant de Noël — Un ballet d'après Charles Dickens",
    "d": "2026-12-25",
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F117187-000-A&lang=fr_FR",
@@ -49,16 +56,15 @@
    "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F112249-000-A&lang=fr_FR",
    "v": 1,
    "x": "https://www.arte.tv/fr/videos/112249-000-A/"
-  },
-  {
-   "t": "Vivaldi et Mozart au Musée du Louvre",
-   "d": "2026-12-22",
-   "e": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F111070-000-A&lang=fr_FR",
-   "v": 1,
-   "x": "https://www.arte.tv/fr/videos/111070-000-A/"
   }
  ],
  "podcasts": [
+  {
+   "t": "Le jeu vidéo en 2026, ça dit quoi ?",
+   "d": "2026-12-31",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27027-31.12.2026-ITEMA_24813892-2026I51870S0365-NET_MFO_B1E9C072-FCB8-41CB-8DC8-78590333A76F-21-73a8959af13f8cf6ae7abe9018bfbe5b.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4179696"
+  },
   {
    "t": "Lycéennes et lycéens : l'automne 2026 est-il entré dans l'histoire ?",
    "d": "2026-12-30",
@@ -99,12 +105,6 @@
    "t": "Salut l'info !",
    "d": "2026-12-25",
    "x": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-2858216"
-  },
-  {
-   "t": "La Coupe du monde de foot, ça dit quoi ?",
-   "d": "2026-12-25",
-   "a": "https://media.radiofrance-podcast.net/podcast09/27027-25.12.2026-ITEMA_24807276-2026I51870S0359-NET_MFO_9F87BF54-4D60-4EFA-9BCA-4C60BA70EBBF-21-aaee8e97ef184b937b1f9d9d525fb112.mp3",
-   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9226094"
   }
  ]
 }

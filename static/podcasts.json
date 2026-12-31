@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T01:26:53+00:00",
+ "maj": "2026-12-31T07:40:34+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -4075,6 +4075,15 @@
    "description": "Chaque matin, avec Sarah Calamand, retrouvez un shot d'actualité : les informations importantes du jour expliquées en 5 minutes chrono ! Pour participer, laisse-nous un vocal ici : https://voxm.io/p/uJNmI",
    "episodes": [
     {
+     "titre": "Le jeu vidéo en 2026, ça dit quoi ?",
+     "serie": "",
+     "date": "2026-12-31T06:00:00.000Z",
+     "resume": "Ce jeudi 31 décembre, retour sur une année riche en actualité gaming, entre sortie du très attendu de GTA VI, les 40 ans de la licence \"The Legend of Zelda\", la crise de l'industrie et la fin programmé du support physique.",
+     "duree": "6 min",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4179696",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-31.12.2026-ITEMA_24813892-2026I51870S0365-NET_MFO_B1E9C072-FCB8-41CB-8DC8-78590333A76F-21-73a8959af13f8cf6ae7abe9018bfbe5b.mp3"
+    },
+    {
      "titre": "Les mobilisations sociales et lycéennes, ça dit quoi ?",
      "serie": "",
      "date": "2026-12-30T06:00:00.000Z",
@@ -4136,15 +4145,6 @@
      "duree": "6 min",
      "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-8805335",
      "audio": "https://media.radiofrance-podcast.net/podcast09/27027-22.12.2026-ITEMA_24803132-2026I51870S0356-NET_MFO_44112FBA-B6EF-43E8-8369-7418FE0C4BBC-21-e23b034d6444cac0d367d1a23f623385.mp3"
-    },
-    {
-     "titre": "Le calendrier de la présidentielle, ça dit quoi ?",
-     "serie": "",
-     "date": "2026-12-21T06:00:00.000Z",
-     "resume": "Ce lundi 21 décembre, un épisode pratique pour l'élection présidentielle qui arrive : quelles sont les prochaines étapes avant le scrutin de 2027 ?",
-     "duree": "6 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9324380",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/27027-21.12.2026-ITEMA_24801574-2026I51870S0355-NET_MFO_9A35D497-56BD-4DA7-ADEA-9DDFB4982C24-21-10bff8742235275d349eea7b77c5c95d.mp3"
     }
    ]
   }
