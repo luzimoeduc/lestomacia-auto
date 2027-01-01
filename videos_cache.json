@@ -4254,5 +4254,19 @@
    "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F128855-005-A&lang=fr_FR",
    "page": "https://www.arte.tv/fr/videos/128855-005-A/"
   }
+ },
+ "130517-019-A": {
+  "_ts": 1798830390.674002,
+  "v": {
+   "id": "130517-019-A",
+   "titre": "Tracks",
+   "sous_titre": "Drum and Bass : l’underground à l’épreuve du succès",
+   "resume": "170 BPM, des drops qui claquent et des festivals bondés : la drum and bass est passée de l’underground britannique à la scène mondiale. Le jump-up et le dancefloor ont depuis longtemps conquis le grand public. Mais que reste-t-il de l’underground ? À Manchester et à Hambourg, \"Tracks\" donne la parole à des figures historiques et à de nouveaux talents.",
+   "duree": 16,
+   "image": "https://api-cdn.arte.tv/img/v2/image/74L5qCBWLt3sbP3YHPifhD/940x530",
+   "fin": "2031-12-31",
+   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F130517-019-A&lang=fr_FR",
+   "page": "https://www.arte.tv/fr/videos/130517-019-A/"
+  }
  }
 }
