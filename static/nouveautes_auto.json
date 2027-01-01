@@ -60,6 +60,12 @@
  ],
  "podcasts": [
   {
+   "t": "Pour ou contre le vote des enfants, attaque contre Cuba et des cartes Pokémon chez le dentiste",
+   "d": "2027-01-01",
+   "a": "https://media.radiofrance-podcast.net/podcast09/26745-01.01.2027-ITEMA_24815266-2027I37308S0001-NET_MFO_50E6A4F9-B9FA-4AD3-AC62-3F8472206F70-21-a523cccc9ec42169ab94083d0bce33c7.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-5360182"
+  },
+  {
    "t": "L'espace en 2026, ça dit quoi ?",
    "d": "2027-01-01",
    "a": "https://media.radiofrance-podcast.net/podcast09/27027-01.01.2027-ITEMA_24815287-2027I51870S0001-NET_MFO_53DBE80B-6D45-4422-A239-928533825168-21-cdd100841b7ca15d64a7277c3987b1e6.mp3",
@@ -100,12 +106,6 @@
    "d": "2026-12-27",
    "a": "https://media.radiofrance-podcast.net/podcast09/26932-27.12.2026-ITEMA_24809011-2026I13915S0361-NET_MFO_8B50A3EE-B8F3-4189-AF07-FB0089D5286F-21-c333baae613faac69f9000312f552773.mp3",
    "x": "https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-junior/franceinfo-junior-du-dimanche-27-decembre-2026-5769638"
-  },
-  {
-   "t": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
-   "d": "2026-12-26",
-   "a": "https://media.radiofrance-podcast.net/podcast09/26951-26.12.2026-ITEMA_24808282-2026I46058S0360-NET_MFO_BB03FCB2-CE1B-4E8C-B860-4111DC8B4803-21-c122e1bf1622606c8c53fe14479e5705.mp3",
-   "x": "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-26-decembre-2026-6866400"
   }
  ]
 }

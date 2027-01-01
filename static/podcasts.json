@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T07:40:06+00:00",
+ "maj": "2027-01-01T13:20:51+00:00",
  "emissions": [
   {
    "id": "cours-histoire",
@@ -3587,6 +3587,15 @@
    "description": "L'actualité de la semaine racontée aux enfants, avec le magazine Astrapi.",
    "episodes": [
     {
+     "titre": "Pour ou contre le vote des enfants, attaque contre Cuba et des cartes Pokémon chez le dentiste",
+     "serie": "",
+     "date": "2027-01-01T09:00:00.000Z",
+     "resume": "Un débat entre élèves sur le droit de vote des enfants, l’armée américaine qui attaque Cuba et un dentiste qui adore les cartes Pokémon : c’est le menu du nouvel épisode de Salut l’info !, le podcast d’actualités des 7-11 ans.",
+     "duree": "19 min",
+     "url": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-5360182",
+     "audio": "https://media.radiofrance-podcast.net/podcast09/26745-01.01.2027-ITEMA_24815266-2027I37308S0001-NET_MFO_50E6A4F9-B9FA-4AD3-AC62-3F8472206F70-21-a523cccc9ec42169ab94083d0bce33c7.mp3"
+    },
+    {
      "titre": "Salut l'info !",
      "serie": "",
      "date": "2026-12-25T09:00:00.000Z",
@@ -3649,15 +3658,6 @@
      "duree": "19 min",
      "url": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-2042796",
      "audio": "https://media.radiofrance-podcast.net/podcast09/26745-13.11.2026-ITEMA_24751063-2026I37308S0317-NET_MFO_B39C493D-FD46-4C72-86A4-2593A0A5F56C-21-d5d7e9644451085a1fc72e8b2ee987ba.mp3"
-    },
-    {
-     "titre": "Questions sur la cigarette, la déroute de Donald Trump et des dauphins connectés",
-     "serie": "",
-     "date": "2026-11-06T09:00:00.000Z",
-     "resume": "Questionnaire sur les violences sexuelles à l'école, lutte contre le tabac et défaite de Donald Trump : c'est le menu de la semaine pour le podcast \"Salut l'info !\", l'actualité à portée des 7-10 ans.",
-     "duree": "19 min",
-     "url": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-9878848",
-     "audio": "https://media.radiofrance-podcast.net/podcast09/26745-06.11.2026-ITEMA_24741725-2026I37308S0310-NET_MFO_AA48338A-261B-4F90-9BCB-09326948B6EA-21-68dc0308be3743de929ea557f8b1ef6f.mp3"
     }
    ]
   },
