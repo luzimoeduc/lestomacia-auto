@@ -60,6 +60,12 @@
  ],
  "podcasts": [
   {
+   "t": "L'espace en 2026, ça dit quoi ?",
+   "d": "2027-01-01",
+   "a": "https://media.radiofrance-podcast.net/podcast09/27027-01.01.2027-ITEMA_24815287-2027I51870S0001-NET_MFO_53DBE80B-6D45-4422-A239-928533825168-21-cdd100841b7ca15d64a7277c3987b1e6.mp3",
+   "x": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9633576"
+  },
+  {
    "t": "Le jeu vidéo en 2026, ça dit quoi ?",
    "d": "2026-12-31",
    "a": "https://media.radiofrance-podcast.net/podcast09/27027-31.12.2026-ITEMA_24813892-2026I51870S0365-NET_MFO_B1E9C072-FCB8-41CB-8DC8-78590333A76F-21-73a8959af13f8cf6ae7abe9018bfbe5b.mp3",
@@ -100,11 +106,6 @@
    "d": "2026-12-26",
    "a": "https://media.radiofrance-podcast.net/podcast09/26951-26.12.2026-ITEMA_24808282-2026I46058S0360-NET_MFO_BB03FCB2-CE1B-4E8C-B860-4111DC8B4803-21-c122e1bf1622606c8c53fe14479e5705.mp3",
    "x": "https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux-junior/le-vrai-ou-faux-junior-du-samedi-26-decembre-2026-6866400"
-  },
-  {
-   "t": "Salut l'info !",
-   "d": "2026-12-25",
-   "x": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-2858216"
   }
  ]
 }

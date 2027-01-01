@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T01:28:41+00:00",
+ "maj": "2027-01-01T07:33:51+00:00",
  "videos": [
   {
    "id": "133177-011-A",
@@ -1195,28 +1195,6 @@
    ],
    "type": "Concert",
    "serie": "Europavox Sessions 2026",
-   "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
-  },
-  {
-   "id": "088454-001-F",
-   "titre": "Le \"Requiem\" de Mozart",
-   "sous_titre": "Festival d'Aix-en-Provence 2019",
-   "resume": "Au Festival d'Aix-en-Provence 2019, le chef d'orchestre Raphaël Pichon et le metteur en scène Romeo Castellucci proposent une vision ensorcelante de l'ultime chef-d'œuvre de Mozart : un rituel pour le repos des morts, mais aussi une célébration des forces de vie.",
-   "duree": 99,
-   "image": "https://api-cdn.arte.tv/img/v2/image/s8pTpC9tLr8JGhTurL295C/940x530",
-   "fin": "2027-01-01",
-   "embed": "https://www.arte.tv/player/v5/index.php?json_url=https%3A%2F%2Fapi.arte.tv%2Fapi%2Fplayer%2Fv2%2Fconfig%2Ffr%2F088454-001-F&lang=fr_FR",
-   "page": "https://www.arte.tv/fr/videos/088454-001-F/",
-   "source": "ARTE",
-   "matiere": "Musique",
-   "niveaux": [
-    "6e",
-    "5e",
-    "4e",
-    "3e"
-   ],
-   "type": "Concert",
-   "serie": "Festival d'Aix-en-Provence 2019",
    "note": "Sélection automatique ARTE Concert. À vérifier avant de le proposer à une classe."
   },
   {

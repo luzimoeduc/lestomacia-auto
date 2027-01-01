@@ -2555,6 +2555,15 @@
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/mars-la-nouvelle-odyssee/episode-4-des-satellites-en-orbite-5854030",
   "audio": "https://media.radiofrance-podcast.net/podcast09/21997-23.10.2024-ITEMA_23896530-2024I43371E0005-25.m4a"
  },
+ "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9633576": {
+  "titre": "L'espace en 2026, ça dit quoi ?",
+  "serie": "",
+  "date": "2027-01-01T06:00:00.000Z",
+  "resume": "Ce 1er janvier, bye-bye la terre, focus sur les actualités spatiales qui ont marqué l'année. Mission de Sophie Adenot sur la Station Spatiale Internationale, Sonde Voyager au confins du système solaire et éclipse solaire.",
+  "duree": "6 min",
+  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-9633576",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-01.01.2027-ITEMA_24815287-2027I51870S0001-NET_MFO_53DBE80B-6D45-4422-A239-928533825168-21-cdd100841b7ca15d64a7277c3987b1e6.mp3"
+ },
  "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4179696": {
   "titre": "Le jeu vidéo en 2026, ça dit quoi ?",
   "serie": "",
@@ -2653,15 +2662,6 @@
   "duree": "7 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-5119546",
   "audio": "https://media.radiofrance-podcast.net/podcast09/27027-17.12.2026-ITEMA_24796728-2026I51870S0351-NET_MFO_7ED2CAE6-D28F-41B8-8453-8C38473DE89E-21-2a49f02aab48f6b6b49e1a9a63b1efb3.mp3"
- },
- "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4117688": {
-  "titre": "Fin du G20, voitures autonomes et “Dunesday” : ça dit quoi ce 16 décembre ?",
-  "serie": "",
-  "date": "2026-12-16T06:00:00.000Z",
-  "resume": "Ce mercredi 16 décembre, on revient sur la fin d’un G20 très Trumpien, l’Union européenne donne son feu vert aux voitures qui se conduisent presque toutes seules et “Dunesday” : Dune contre Avengers au cinéma.",
-  "duree": "7 min",
-  "url": "https://www.radiofrance.fr/franceinfo/podcasts/ca-dit-quoi/ca-dit-quoi-4117688",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/27027-16.12.2026-ITEMA_24795363-2026I51870S0350-NET_MFO_E9A9EA99-192C-4CCC-9CC6-37661408C28C-21-73ace88ac1cc5c715d3e7270c8bc12d9.mp3"
  },
  "https://www.radiofrance.fr/francemusique/podcasts/les-contes-de-la-maison-ronde/contes-et-merveilles-de-broceliande-1-la-jeune-fille-et-le-magicien-1157086": {
   "titre": "La Jeune Fille et le Magicien",
