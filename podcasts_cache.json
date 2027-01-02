@@ -26,15 +26,6 @@
   "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/la-buche-de-noel-du-rondin-magique-au-dessert-cremeux-9194217",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26625-20.12.2026-ITEMA_24800601-2025C36128S0352-NET_MFC_2BDE3080-0425-48F6-B538-52237B32777A-25-bf9c2e61cf3a6560006a29b107fc1770.m4a"
  },
- "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/ce-jour-la-l-esclavage-est-aboli-2577990": {
-  "titre": "Ce jour-là, l’esclavage est aboli",
-  "serie": "Cinq jours où le monde a basculé",
-  "date": "2022-07-07T07:00:00.000Z",
-  "resume": "AUDIO Cinq jours où le monde a basculé, épisode  : Ce jour-là, l’esclavage est aboli. Une série inédite proposée par France Culture. Écoutez Ce jour-là, l’esclavage est aboli, et découvrez nos podcasts en ligne.",
-  "duree": "59 min",
-  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/ce-jour-la-l-esclavage-est-aboli-2577990",
-  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-20.12.2026-ITEMA_24800601-2022C36128S0188-NET_MFC_B0EBED10-0C86-410D-9C77-E65E9FBF81E3-25-ad655ec8b3548148d4b9f1451cabc1df.m4a"
- },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-de-tina/les-12-anciles-1842060": {
   "titre": "Les 12 anciles",
   "serie": "Tina et les boucliers de Mars",
@@ -1609,6 +1600,15 @@
   "duree": "19 min",
   "url": "https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-5360182",
   "audio": "https://media.radiofrance-podcast.net/podcast09/26745-01.01.2027-ITEMA_24815266-2027I37308S0001-NET_MFO_50E6A4F9-B9FA-4AD3-AC62-3F8472206F70-21-a523cccc9ec42169ab94083d0bce33c7.mp3"
+ },
+ "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/crise-de-foi-et-querelles-intestines-histoire-d-un-debat-sur-l-estomac-9809097": {
+  "titre": "Crise de foi et querelles intestines, histoire d'un débat sur l'estomac",
+  "serie": "Histoires de controverses médicales",
+  "date": "2025-09-29T07:00:00.000Z",
+  "resume": "AUDIO Histoires de controverses médicales, épisode  : Crise de foi et querelles intestines, histoire d'un débat sur l'estomac. Une série inédite proposée par France Culture. Écoutez Crise de foi et querelles intestines, histoire d'un débat sur l'estomac, et découvrez nos podcasts en ligne.",
+  "duree": "58 min",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/crise-de-foi-et-querelles-intestines-histoire-d-un-debat-sur-l-estomac-9809097",
+  "audio": "https://media.radiofrance-podcast.net/podcast09/26625-02.01.2027-ITEMA_24816355-2025C36128S0272-NET_MFC_B5F04551-48D5-41D5-A308-92A2D17B44D5-25-37c96161e4c13676ab5a90d1ea8691aa.m4a"
  },
  "https://www.radiofrance.fr/franceinter/podcasts/les-aventures-du-professeur-caillou/le-tungstene-8569915": {
   "titre": "Le tungstène",
